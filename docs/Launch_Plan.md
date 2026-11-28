@@ -250,6 +250,20 @@ On Natural Earth the plan scored 81.6% (run 034). The plan's approach passes abo
 - **Holding upwind of the Lizard hold doesn't help.** 20 km SW or W of 49.70N 5.20W, 0.2% and 1.2% go aground in 14 days, against 0.4% holding on the point. The Cornwall hold stays where it is.
 - **Recommendation, for Randolph to decide:** move B's approach out to the B90 waypoints (48.90N 7.20W, 49.10N 6.20W). It keeps the hold and the pickup the same, and it clears Scilly by the widest margin (3 Scilly groundings in 1,000 against 15). B60 does as well on arrivals, so either is reasonable.
 
+**Rev F, and the 90 km approach checked (run 043c, 28 Nov 2026).** Same seeds, Rev F (adopted 27 Nov). Analysis: [`collab/runs_043c/analysis.py`](../collab/runs_043c/analysis.py).
+
+| Run 043c, Rev F | Arrive (95% range) | Compared with | Aground | Median days | Storm within 200 km |
+|---|---|---|---|---|---|
+| Plan B | 82.2% (79.8-84.5) | Rev E3 B: +1.1 (-1.6 to +3.7), paired | 1.2% | 122.0 | 4.3% |
+| B90 | 81.7% (79.4-84.0) | Rev E3 B90: -0.1 (-2.7 to +2.7), paired | **0.4%** | 122.0 | 4.3% |
+| B90, April launch | 79.7% (77.1-82.2) | B90 in May: 81.7% | 1.1% | 120.9 | 1.8% |
+| B90, launched 21 May-15 Jun | 81.6% (79.1-84.0) | B90 in May: 81.7% | 0.8% | 117.0 | **12.7%** |
+| B90 from the 70 km drop | 79.6% (77.1-82.0) | B90 from 45 km: -2.1 (-5.3 to +0.9), paired | 0.8% | 120.6 | 5.1% |
+
+- **Rev F sails the same as Rev E3**, as the 60-day check said: the differences are within the noise both ways.
+- **The 90 km approach holds up.** On Rev F it cuts the groundings from 1.2% to 0.4% (3 at Scilly against 6). Its launch windows come out as B's did in 043a: April a little lower, and late May as good but with three times the storm exposure. The 70 km drop is a little worse (-2.1, within the noise), so it stays only a fallback for a rough Gulf Stream edge on launch day.
+- The recommendation stands: B90, launched 1-20 May from the 45 km drop.
+
 ## Launch window on four years of weather (15 Nov 2026, runs 019a–c)
 
 Rev E1, 45 km off Hatteras → Cornwall, 500 voyages per window on 2021–2024 weather. The same seeds were used in each window, so the differences are paired. Analysis: [`window_analysis.py`](data/window_analysis.py).

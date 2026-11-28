@@ -296,6 +296,27 @@ No crossing went aground on the way in to any point. A dead boat at any point dr
 - The 11 Jan-5 Feb window didn't run, because its voyages reach July 2022 and July 2023, which the east-west weather download doesn't cover yet. It will run with the five-year re-runs.
 - **Recommendation, for Randolph to decide:** hold 20 km ESE of the Norman offing (18.10N 64.41W) and leave Mindelo between 15 Nov and 10 Dec. Keep Anegada W, held 30 km north, as the alternative.
 
+**Fine-tuning the hold, on Rev F (run 043c, 28 Nov 2026).** Same method, distances from the pickup point. P(pickup) here uses the Rev F crossing from Mindelo (15 Nov-10 Dec) to the holding point: 89.0% to the Norman offing's, 83.0% to Anegada W's. Analysis: [`collab/runs_043c/analysis.py`](../collab/runs_043c/analysis.py).
+
+| 14 days station-keeping, 500 holds | Aground | Afloat and with us after 3 / 7 / 14 days | Ends from the pickup point, median (p90) | Pickup 3 / 7 days after arrival |
+|---|---|---|---|---|
+| Norman offing, on the point (043a, Rev E3) | 35.0% | 95 / 77 / 53% | 29 (77) km | 84 / 69% |
+| Norman offing, 20 km ESE (Rev F) | 23.4% | 98 / 87 / 65% | 22 (74) km | 87 / 77% |
+| Norman offing, 30 km E | 26.4% | 96 / 84 / 59% | 27 (56) km | 86 / 74% |
+| **Norman offing, 30 km ESE (18.07N 64.32W)** | **11.8%** | 98 / **93 / 78%** | 29 (69) km | **87 / 82%** |
+| Norman offing, 40 km ESE | 10.6% | 98 / 90 / 76% | 39 (62) km | 87 / 80% |
+| Norman offing, 20 km SE | 14.6% | 97 / 89 / 71% | 25 (80) km | 87 / 79% |
+| Norman offing, 40 km SE | 20.8% (all but 3 on St Croix) | 97 / 84 / 70% | 39 (50) km | 86 / 74% |
+| Anegada W, 30 km N (043b, Rev E3) | 3.8% | 98 / 94 / 85% | 44 (152) km | 82 / 78% |
+| Anegada W, 45 km N | **0%** | 98 / 94 / **89%** | 63 (185) km | 81 / 78% |
+| Anegada W, 30 km NE | 7.6% | 96 / 90 / 80% | 31 (89) km | 80 / 74% |
+
+- **30 km ESE of the Norman offing is the best hold found.** It cuts two-week groundings to 11.8%, a third of holding on the point (35%) and half of 20 km ESE. It lifts the chance of a pickup a week after arrival to 82%. Going on to 40 km gains nothing and sends more boats onto St Croix.
+- **The Norman offing is now ahead of Anegada W at every horizon** (87% / 82% at 3 / 7 days, against 81% / 78%). Anegada W held 45 km north never went aground in 500 holds, but the boat ends up a long way out (median 63 km, p90 185 km).
+- Rev F at 20 km ESE sails as Rev E3 did (aground -1.0 points, -2.6 to +0.8, paired).
+- **Mindelo 15 Nov-10 Dec on Rev F:** 89.0% (87.0-91.0) reach the Norman offing's holding point in a median 83 days, and 83.0% (80.6-85.5) reach Anegada W's. None went aground on the way, and storm exposure was 0.4-0.5%.
+- **Recommendation, for Randolph to decide (replaces the one above):** hold 30 km ESE of the Norman offing (18.07N 64.32W) and leave Mindelo between 15 Nov and 10 Dec. Keep Anegada W, held 45 km north, as the alternative for a pickup that may slip past a week.
+
 ## 8. Earlier questions (14 Nov)
 
 1. **Is westbound a second option or a candidate for the first attempt?** The answer decides how much of the build plan's test schedule should cover downwind sailing and weed.

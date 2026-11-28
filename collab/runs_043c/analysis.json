@@ -1,0 +1,687 @@
+{
+ "east": {
+  "F_B": {
+   "n": 1000,
+   "arrive": [
+    82.2,
+    79.8,
+    84.5
+   ],
+   "aground": 1.2,
+   "groundings": {
+    "Isles of Scilly / west of Land's End": 6,
+    "east Atlantic (38.72N 28.24W)": 1,
+    "east Atlantic (36.95N 25.13W)": 1,
+    "east Atlantic (38.79N 27.14W)": 1,
+    "Devon / Dorset": 1,
+    "Lizard peninsula": 1,
+    "east Atlantic (38.80N 27.29W)": 1
+   },
+   "days_median": 121.95,
+   "storm_p_any": 0.0432,
+   "vs_twin": [
+    1.1,
+    -1.6,
+    3.7
+   ]
+  },
+  "F_B90": {
+   "n": 1000,
+   "arrive": [
+    81.7,
+    79.4,
+    84.0
+   ],
+   "aground": 0.4,
+   "groundings": {
+    "Isles of Scilly / west of Land's End": 3,
+    "Devon / Dorset": 1
+   },
+   "days_median": 121.98,
+   "storm_p_any": 0.0433,
+   "vs_twin": [
+    -0.1,
+    -2.7,
+    2.7
+   ]
+  },
+  "F_B90_vs_F_B": {
+   "n": 1000,
+   "arrive": [
+    81.7,
+    79.4,
+    84.0
+   ],
+   "aground": 0.4,
+   "groundings": {
+    "Isles of Scilly / west of Land's End": 3,
+    "Devon / Dorset": 1
+   },
+   "days_median": 121.98,
+   "storm_p_any": 0.0433,
+   "vs_twin": [
+    -0.5,
+    -2.8,
+    1.9
+   ]
+  },
+  "F_B90_april": {
+   "n": 1000,
+   "arrive": [
+    79.7,
+    77.1,
+    82.2
+   ],
+   "aground": 1.1,
+   "groundings": {
+    "Lizard peninsula": 4,
+    "Isles of Scilly / west of Land's End": 4,
+    "east Atlantic (38.63N 28.68W)": 1,
+    "east Atlantic (39.40N 31.28W)": 1,
+    "Land's End to Penzance (west of Mount's Bay)": 1
+   },
+   "days_median": 120.89,
+   "storm_p_any": 0.0176,
+   "twin_arrive": [
+    81.7,
+    79.4,
+    84.0
+   ]
+  },
+  "F_B90_latemay": {
+   "n": 1000,
+   "arrive": [
+    81.6,
+    79.1,
+    84.0
+   ],
+   "aground": 0.8,
+   "groundings": {
+    "Land's End to Penzance (west of Mount's Bay)": 2,
+    "east Atlantic (38.57N 27.81W)": 1,
+    "east Atlantic (39.48N 31.14W)": 1,
+    "Lizard peninsula": 1,
+    "Manacles to Falmouth": 1,
+    "Devon / Dorset": 1,
+    "east Atlantic (38.43N 28.10W)": 1
+   },
+   "days_median": 117.01,
+   "storm_p_any": 0.1268,
+   "twin_arrive": [
+    81.7,
+    79.4,
+    84.0
+   ]
+  },
+  "F_B90_drop70": {
+   "n": 1000,
+   "arrive": [
+    79.6,
+    77.1,
+    82.0
+   ],
+   "aground": 0.8,
+   "groundings": {
+    "Devon / Dorset": 2,
+    "Hatteras": 2,
+    "Lizard peninsula": 1,
+    "Isles of Scilly / west of Land's End": 1,
+    "east Atlantic (38.63N 28.72W)": 1,
+    "Manacles to Falmouth": 1
+   },
+   "days_median": 120.59,
+   "storm_p_any": 0.0506,
+   "vs_twin": [
+    -2.1,
+    -5.3,
+    0.9
+   ]
+  }
+ },
+ "holds": {
+  "norman_offing E3 on point 043a": {
+   "percent": {
+    "at_sea_timeout": 53.4,
+    "aground": 35.0,
+    "lost": 11.6
+   },
+   "afloat": {
+    "1": 99.2,
+    "3": 94.8,
+    "7": 77.4,
+    "14": 53.4
+   },
+   "groundings": {
+    "St Thomas": 86,
+    "St John": 52,
+    "Culebra / Vieques": 33,
+    "St Croix": 2,
+    "Jost Van Dyke": 1,
+    "Norman / Peter Islands": 1
+   },
+   "end_km_from_pickup": {
+    "median": 29.2,
+    "p90": 77.3
+   },
+   "max_km_from_pickup": {
+    "median": 32.3,
+    "p90": 77.7
+   },
+   "days_to_aground": {
+    "p10": 3.3,
+    "median": 7.4,
+    "p90": 12.5
+   }
+  },
+  "norman_offing E3 ESE20 043b": {
+   "percent": {
+    "at_sea_timeout": 64.6,
+    "lost": 11.0,
+    "aground": 24.4
+   },
+   "afloat": {
+    "1": 99.0,
+    "3": 98.2,
+    "7": 87.2,
+    "14": 64.6
+   },
+   "groundings": {
+    "St Thomas": 65,
+    "St John": 34,
+    "Culebra / Vieques": 10,
+    "St Croix": 8,
+    "Norman / Peter Islands": 4,
+    "Jost Van Dyke": 1
+   },
+   "end_km_from_pickup": {
+    "median": 21.2,
+    "p90": 68.7
+   },
+   "max_km_from_pickup": {
+    "median": 26.8,
+    "p90": 74.6
+   },
+   "days_to_aground": {
+    "p10": 4.6,
+    "median": 9.6,
+    "p90": 12.5
+   }
+  },
+  "norman_offing E3 E40 043b": {
+   "percent": {
+    "at_sea_timeout": 64.6,
+    "lost": 12.8,
+    "aground": 22.6
+   },
+   "afloat": {
+    "1": 98.8,
+    "3": 97.4,
+    "7": 86.0,
+    "14": 64.6
+   },
+   "groundings": {
+    "St Thomas": 35,
+    "St John": 35,
+    "Norman / Peter Islands": 32,
+    "Culebra / Vieques": 5,
+    "Cooper / Salt / Ginger": 3,
+    "St Croix": 2,
+    "Tortola": 1
+   },
+   "end_km_from_pickup": {
+    "median": 29.3,
+    "p90": 52.0
+   },
+   "max_km_from_pickup": {
+    "median": 39.9,
+    "p90": 53.1
+   },
+   "days_to_aground": {
+    "p10": 3.8,
+    "median": 9.0,
+    "p90": 13.1
+   }
+  },
+  "norman_offing F ESE20": {
+   "percent": {
+    "at_sea_timeout": 65.4,
+    "aground": 23.4,
+    "lost": 11.2
+   },
+   "afloat": {
+    "1": 99.0,
+    "3": 98.0,
+    "7": 87.0,
+    "14": 65.4
+   },
+   "groundings": {
+    "St Thomas": 65,
+    "St John": 30,
+    "Culebra / Vieques": 11,
+    "St Croix": 9,
+    "Norman / Peter Islands": 2
+   },
+   "end_km_from_pickup": {
+    "median": 21.9,
+    "p90": 74.3
+   },
+   "max_km_from_pickup": {
+    "median": 27.3,
+    "p90": 76.9
+   },
+   "days_to_aground": {
+    "p10": 4.5,
+    "median": 9.6,
+    "p90": 12.9
+   }
+  },
+  "norman_offing F E30": {
+   "percent": {
+    "at_sea_timeout": 59.2,
+    "lost": 14.4,
+    "aground": 26.4
+   },
+   "afloat": {
+    "1": 98.6,
+    "3": 96.4,
+    "7": 83.6,
+    "14": 59.2
+   },
+   "groundings": {
+    "St Thomas": 54,
+    "St John": 32,
+    "Norman / Peter Islands": 30,
+    "Culebra / Vieques": 12,
+    "Cooper / Salt / Ginger": 3,
+    "St Croix": 1
+   },
+   "end_km_from_pickup": {
+    "median": 27.0,
+    "p90": 56.3
+   },
+   "max_km_from_pickup": {
+    "median": 30.4,
+    "p90": 59.7
+   },
+   "days_to_aground": {
+    "p10": 4.0,
+    "median": 9.0,
+    "p90": 12.7
+   }
+  },
+  "norman_offing F ESE30": {
+   "percent": {
+    "at_sea_timeout": 78.4,
+    "aground": 11.8,
+    "lost": 9.8
+   },
+   "afloat": {
+    "1": 99.4,
+    "3": 98.2,
+    "7": 92.6,
+    "14": 78.4
+   },
+   "groundings": {
+    "St Thomas": 23,
+    "St John": 20,
+    "Norman / Peter Islands": 9,
+    "St Croix": 4,
+    "Culebra / Vieques": 3
+   },
+   "end_km_from_pickup": {
+    "median": 28.9,
+    "p90": 68.6
+   },
+   "max_km_from_pickup": {
+    "median": 31.7,
+    "p90": 73.5
+   },
+   "days_to_aground": {
+    "p10": 5.8,
+    "median": 10.4,
+    "p90": 13.1
+   }
+  },
+  "norman_offing F ESE40": {
+   "percent": {
+    "at_sea_timeout": 76.4,
+    "lost": 13.0,
+    "aground": 10.6
+   },
+   "afloat": {
+    "1": 98.8,
+    "3": 98.2,
+    "7": 90.4,
+    "14": 76.4
+   },
+   "groundings": {
+    "St Croix": 25,
+    "St Thomas": 13,
+    "St John": 10,
+    "Norman / Peter Islands": 3,
+    "Tortola": 1,
+    "Culebra / Vieques": 1
+   },
+   "end_km_from_pickup": {
+    "median": 38.7,
+    "p90": 62.1
+   },
+   "max_km_from_pickup": {
+    "median": 41.0,
+    "p90": 64.6
+   },
+   "days_to_aground": {
+    "p10": 5.2,
+    "median": 10.1,
+    "p90": 13.2
+   }
+  },
+  "norman_offing F SE20": {
+   "percent": {
+    "at_sea_timeout": 70.6,
+    "lost": 14.8,
+    "aground": 14.6
+   },
+   "afloat": {
+    "1": 99.0,
+    "3": 97.4,
+    "7": 89.0,
+    "14": 70.6
+   },
+   "groundings": {
+    "St Thomas": 32,
+    "St Croix": 17,
+    "St John": 16,
+    "Culebra / Vieques": 5,
+    "Jost Van Dyke": 3
+   },
+   "end_km_from_pickup": {
+    "median": 25.1,
+    "p90": 79.5
+   },
+   "max_km_from_pickup": {
+    "median": 33.7,
+    "p90": 84.3
+   },
+   "days_to_aground": {
+    "p10": 5.5,
+    "median": 9.8,
+    "p90": 12.6
+   }
+  },
+  "norman_offing F SE40": {
+   "percent": {
+    "at_sea_timeout": 70.2,
+    "lost": 9.0,
+    "aground": 20.8
+   },
+   "afloat": {
+    "1": 99.8,
+    "3": 96.6,
+    "7": 83.6,
+    "14": 70.2
+   },
+   "groundings": {
+    "St Croix": 101,
+    "St Thomas": 3
+   },
+   "end_km_from_pickup": {
+    "median": 39.2,
+    "p90": 50.3
+   },
+   "max_km_from_pickup": {
+    "median": 43.0,
+    "p90": 57.5
+   },
+   "days_to_aground": {
+    "p10": 3.2,
+    "median": 7.2,
+    "p90": 12.6
+   }
+  },
+  "anegada_west E3 on point 043a": {
+   "percent": {
+    "at_sea_timeout": 77.6,
+    "lost": 13.8,
+    "aground": 8.6
+   },
+   "afloat": {
+    "1": 98.2,
+    "3": 95.4,
+    "7": 90.8,
+    "14": 77.6
+   },
+   "groundings": {
+    "Virgin Gorda": 12,
+    "St Thomas": 11,
+    "St John": 7,
+    "Anegada / Horseshoe Reef": 6,
+    "Jost Van Dyke": 4,
+    "Tortola": 3
+   },
+   "end_km_from_pickup": {
+    "median": 19.9,
+    "p90": 58.7
+   },
+   "max_km_from_pickup": {
+    "median": 29.6,
+    "p90": 61.5
+   },
+   "days_to_aground": {
+    "p10": 2.5,
+    "median": 9.2,
+    "p90": 12.9
+   }
+  },
+  "anegada_west E3 N30 043b": {
+   "percent": {
+    "at_sea_timeout": 84.6,
+    "lost": 11.6,
+    "aground": 3.8
+   },
+   "afloat": {
+    "1": 99.2,
+    "3": 98.2,
+    "7": 93.8,
+    "14": 84.6
+   },
+   "groundings": {
+    "Anegada / Horseshoe Reef": 18,
+    "Jost Van Dyke": 1
+   },
+   "end_km_from_pickup": {
+    "median": 43.6,
+    "p90": 151.8
+   },
+   "max_km_from_pickup": {
+    "median": 58.6,
+    "p90": 152.0
+   },
+   "days_to_aground": {
+    "p10": 2.8,
+    "median": 7.5,
+    "p90": 12.8
+   }
+  },
+  "anegada_west F N45": {
+   "percent": {
+    "at_sea_timeout": 88.8,
+    "lost": 11.2
+   },
+   "afloat": {
+    "1": 99.4,
+    "3": 98.0,
+    "7": 94.2,
+    "14": 88.8
+   },
+   "groundings": {},
+   "end_km_from_pickup": {
+    "median": 63.3,
+    "p90": 184.9
+   },
+   "max_km_from_pickup": {
+    "median": 72.3,
+    "p90": 184.9
+   },
+   "days_to_aground": null
+  },
+  "anegada_west F NE30": {
+   "percent": {
+    "at_sea_timeout": 80.4,
+    "lost": 12.0,
+    "aground": 7.6
+   },
+   "afloat": {
+    "1": 98.6,
+    "3": 96.0,
+    "7": 89.6,
+    "14": 80.4
+   },
+   "groundings": {
+    "Virgin Gorda": 23,
+    "Anegada / Horseshoe Reef": 12,
+    "St Thomas": 2,
+    "Tortola": 1
+   },
+   "end_km_from_pickup": {
+    "median": 31.1,
+    "p90": 89.4
+   },
+   "max_km_from_pickup": {
+    "median": 40.1,
+    "p90": 94.8
+   },
+   "days_to_aground": {
+    "p10": 2.8,
+    "median": 5.1,
+    "p90": 12.3
+   }
+  },
+  "ESE20 F minus E3, aground (paired)": [
+   -1.0,
+   -2.6,
+   0.8
+  ]
+ },
+ "pickup": {
+  "norman_offing E3 on point 043a": {
+   "1": 88.3,
+   "3": 84.4,
+   "7": 68.9
+  },
+  "norman_offing E3 ESE20 043b": {
+   "1": 88.1,
+   "3": 87.4,
+   "7": 77.6
+  },
+  "norman_offing E3 E40 043b": {
+   "1": 87.9,
+   "3": 86.7,
+   "7": 76.5
+  },
+  "norman_offing F ESE20": {
+   "1": 88.1,
+   "3": 87.2,
+   "7": 77.4
+  },
+  "norman_offing F E30": {
+   "1": 87.8,
+   "3": 85.8,
+   "7": 74.4
+  },
+  "norman_offing F ESE30": {
+   "1": 88.5,
+   "3": 87.4,
+   "7": 82.4
+  },
+  "norman_offing F ESE40": {
+   "1": 87.9,
+   "3": 87.4,
+   "7": 80.5
+  },
+  "norman_offing F SE20": {
+   "1": 88.1,
+   "3": 86.7,
+   "7": 79.2
+  },
+  "norman_offing F SE40": {
+   "1": 88.8,
+   "3": 86.0,
+   "7": 74.4
+  },
+  "anegada_west E3 on point 043a": {
+   "1": 81.5,
+   "3": 79.2,
+   "7": 75.4
+  },
+  "anegada_west E3 N30 043b": {
+   "1": 82.3,
+   "3": 81.5,
+   "7": 77.9
+  },
+  "anegada_west F N45": {
+   "1": 82.5,
+   "3": 81.3,
+   "7": 78.2
+  },
+  "anegada_west F NE30": {
+   "1": 81.8,
+   "3": 79.7,
+   "7": 74.4
+  }
+ },
+ "mindelo": {
+  "F_nov__norman_offing_upwind": {
+   "n": 1000,
+   "arrive": [
+    89.0,
+    87.0,
+    91.0
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 82.82,
+   "storm_p_any": 0.0041
+  },
+  "E3_nov__norman_offing_on_point": {
+   "n": 1000,
+   "arrive": [
+    88.1,
+    86.0,
+    90.1
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 82.92,
+   "storm_p_any": 0.0038
+  },
+  "F_nov__anegada_west_upwind": {
+   "n": 1000,
+   "arrive": [
+    83.0,
+    80.6,
+    85.5
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 83.08,
+   "storm_p_any": 0.0053
+  },
+  "E3_nov__anegada_west_on_point": {
+   "n": 1000,
+   "arrive": [
+    84.1,
+    81.8,
+    86.4
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 84.29,
+   "storm_p_any": 0.0048
+  }
+ },
+ "arrival_used": {
+  "norman_offing": 89.0,
+  "anegada_west": 83.0
+ }
+}

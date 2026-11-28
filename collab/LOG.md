@@ -2,6 +2,14 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-28, 18:40 UTC (13:40 local): run 043c analysed
+
+- 043c ran 05:06-13:17, 15 of 15 runs. Analysis: collab/runs_043c/analysis.py and .json.
+- Rev F = Rev E3: B 82.2% (+1.1, -1.6 to +3.7), B90 81.7% (-0.1). B90 on Rev F: aground 0.4% (B 1.2%). B90 April 79.7%, late May 81.6% (storms 12.7%), 70 km drop 79.6% (-2.1, -5.3 to +0.9).
+- Holds: Norman ESE30 (18.07N 64.32W) 11.8% aground, pickup 3/7 days 87/82%; ESE40 10.6%, 87/80%; SE20 14.6%; E30 26.4%; SE40 20.8% (St Croix). Anegada N45 0% aground but far out (p90 185 km), 81/78%; NE30 7.6%. Rev F ESE20 vs E3: -1.0 (-2.6 to +0.8).
+- Mindelo 15 Nov-10 Dec, Rev F: to Norman ESE20 89.0%, to Anegada N30 83.0%; no groundings.
+- Recommendations to Randolph (no decision changed): B90 approach; hold 30 km ESE of the Norman offing; Mindelo 15 Nov-10 Dec; Anegada W 45 km N as the alternative.
+
 ## 2026-11-28, 11:00 UTC (06:00 local): Rev F software started
 
 - software/ (see software/README.md): protocol v1 (PROTOCOL.md, dronemsg.py, shared vectors); shore server (Cloudloop webhook, SQLite, photos, dashboard, HMAC-signed commands, dry run by default); boat C++ codec (byte-identical to Python), camera link framing, session logic (daily photo, parts, immediate reply to PHOTO/DIAG, replay and bad-signature rejection); companion and camera firmware (syntax-checked only).
