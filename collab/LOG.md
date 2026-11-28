@@ -2,6 +2,10 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-28, 23:05 UTC (18:05 local): #50 post: Rev F, 043b/c, software, science question
+
+- Randolph: post an update to #50 and ask John's team for their thoughts on the science options and for an analysis of them. Posted (collab/post_2026-11-28_science.md; issuecomment-7247188487): Rev F adopted, 043b/043c results as recommendations, software, the payload options table and 043d running; asks which to add, NOAA/GTS, and a Bluewater analysis (drag, weed catch, payload failures, odds).
+
 ## 2026-11-28, 20:55 UTC (15:55 local): run 043d queued (science payload, test only)
 
 - Randolph: "Don't commit to the additions but let's run them in the sim". Test designs in collab/runs_043d only; designs/revF_design.json unchanged.
