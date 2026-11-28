@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-28, 23:10 UTC (18:10 local): evening check
+
+- No reply from John on #50 (last his: before 24 Nov) and no email from John or Liz.
+- 041: 10 of 14 ERA5 months done (202505-202602); 202603-202606 left, about 16 h, CDS connection errors being retried. Queue fix and the five-year re-runs wait for it.
+- 043d running since 15:47 (analysis at 19:15). Next check 29 Nov 14:05.
+
 ## 2026-11-28, 23:05 UTC (18:05 local): #50 post: Rev F, 043b/c, software, science question
 
 - Randolph: post an update to #50 and ask John's team for their thoughts on the science options and for an analysis of them. Posted (collab/post_2026-11-28_science.md; issuecomment-7247188487): Rev F adopted, 043b/043c results as recommendations, software, the payload options table and 043d running; asks which to add, NOAA/GTS, and a Bluewater analysis (drag, weed catch, payload failures, odds).
