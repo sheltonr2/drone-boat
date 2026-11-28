@@ -2,6 +2,11 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-28, 20:55 UTC (15:55 local): run 043d queued (science payload, test only)
+
+- Randolph: "Don't commit to the additions but let's run them in the sim". Test designs in collab/runs_043d only; designs/revF_design.json unchanged.
+- 4 runs, about 3 h: Rev F + core (+0.12 kg, +1.2 Wh/day), full (+0.30 kg, +1.6 Wh/day) and limit (+0.5 kg, +5 Wh/day) payloads on B90, paired with 043c Rev F B90; core payload Mindelo 15 Nov-10 Dec to Norman ESE20, paired with 043c.
+
 ## 2026-11-28, 21:00 UTC (16:00 local): meet-the-boat page; science payload study
 
 - Randolph asked how he'd bring the boat to him from shore, then "Yes build that" and a deep dive on scientific instruments.
