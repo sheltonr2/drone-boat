@@ -13,7 +13,7 @@ class Shore(unittest.TestCase):
     def setUpClass(cls):
         cls.tmp = tempfile.mkdtemp()
         cls.cfg = dict(boat_id=1, data_dir=cls.tmp, send=False, boat_key_hex=KEY, dashboard_password="pw", webhook_secret="hook123")
-        cls.store = S.Store(cls.tmp); cls.cmds = S.Commands(cls.store, cls.cfg)
+        cls.store = S.Store(cls.tmp); cls.mask = S.load_mask(cls.cfg); cls.cmds = S.Commands(cls.store, cls.cfg, cls.mask)
         cls.srv = ThreadingHTTPServer(("127.0.0.1", 0), S.make_handler(cls.store, cls.cmds, cls.cfg))
         cls.base = f"http://127.0.0.1:{cls.srv.server_address[1]}"
         threading.Thread(target=cls.srv.serve_forever, daemon=True).start()
@@ -58,6 +58,29 @@ class Shore(unittest.TestCase):
         self.assertEqual(d["commands"][0][0], "HOLD")
         F.main(["--url", self.base + "/cloudloop/hook123", "--reports", "1", "--photo-every", "0", "--ack", str(seq)])
         self.assertEqual(self.store.q("select status from command where seq=?", (seq,))[0][0], "applied")
+
+    def post(self, path, body):
+        req = urllib.request.Request(self.base + path, data=body.encode(), method="POST",
+                                     headers={"Authorization": "Basic " + base64.b64encode(b"x:pw").decode()})
+        with urllib.request.urlopen(req, timeout=30) as r: return r.read().decode()
+
+    def test_6_meet_me_here(self):
+        page = self.get("/meet?lat=18.4265&lon=-64.6605&clear=1.5").decode()  # Cane Garden Bay beach, Tortola
+        self.assertIn("Meeting point", page); self.assertIn("arrival about", page)
+        p = S.meet.plan(self.mask, self.store, 18.4265, -64.6605, 1.5)["point"]
+        self.assertFalse(self.mask.on_land(p["lat"], p["lon"])); self.assertGreaterEqual(self.mask.km_to_land(p["lat"], p["lon"], 3), 1.5)
+        out = self.post("/meet", f"lat={p['lat']}&lon={p['lon']}&radius=1000&minutes=60&photo=1")
+        self.assertIn("Sent as command message", out)
+        hx = self.store.q("select hex from command order by seq desc limit 1")[0][0]
+        d = M.decode_mt(bytes.fromhex(KEY), bytes.fromhex(hx))
+        self.assertEqual([c[0] for c in d["commands"]], ["SET_REPORT", "HOLD", "PHOTO"])
+        self.assertEqual(d["commands"][0][1]["minutes"], 60)
+        self.assertAlmostEqual(d["commands"][1][1]["lat"], p["lat"], places=5)
+
+    def test_7_land_refused_and_no_coverage(self):
+        with self.assertRaises(urllib.error.HTTPError) as e: self.post("/command", "name=HOLD&lat=18.43&lon=-64.62&radius_m=1000")  # inland Tortola
+        self.assertIn("on land", e.exception.read().decode())
+        self.assertIn("No detailed coastline here", self.get("/meet?lat=35&lon=-40").decode())
 
     def test_5_out_of_range_command_refused(self):
         with self.assertRaises(M.ProtocolError): self.cmds.queue([("SET_REPORT", dict(minutes=5))])

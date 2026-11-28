@@ -25,6 +25,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "protocol"))
 import dronemsg as M  # noqa: E402
+import meet  # noqa: E402
+from seamask import SeaMask  # noqa: E402
 
 SCHEMA = """
 create table if not exists raw(id integer primary key, received real, body text, ok integer, error text);
@@ -171,9 +173,19 @@ def parse_form(name, f):
     return a
 
 
+def land_check(mask, items):
+    """Refuse a command whose point is on land (or a reef or hazard) where the shore has a detailed coastline."""
+    if mask is None: return
+    for name, a in items:
+        pts = a.get("points", []) if name == "SET_ROUTE" else ([(a["lat"], a["lon"])] if name in ("GOTO", "HOLD") else [])
+        for la, lo in pts:
+            if mask.covered(la, lo) and mask.on_land(la, lo):
+                raise M.ProtocolError(f"{name}: {la:.5f}, {lo:.5f} is on land, a reef or a charted hazard. Use /meet to find a point at sea.")
+
+
 class Commands:
-    def __init__(self, store, cfg):
-        self.s, self.c = store, cfg
+    def __init__(self, store, cfg, mask=None):
+        self.s, self.c, self.mask = store, cfg, mask
 
     def key(self):
         k = self.c.get("boat_key_hex")
@@ -182,6 +194,7 @@ class Commands:
 
     def queue(self, items):
         """items: [(name, args)]. Signs one MT message with the next sequence number; sends it if configured."""
+        land_check(self.mask, items)
         last = self.s.q("select max(seq) from command")[0][0] or 0
         seq = max(last, int(self.c.get("first_seq", 0))) + 1
         msg = M.encode_mt(self.key(), self.c["boat_id"], seq, int(time.time()), items)
@@ -235,7 +248,7 @@ def dashboard(store):
     rep = store.q("select * from report order by id desc limit 1")
     cols = [r[1] for r in store.db.execute("pragma table_info(report)")]
     out = [f"<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Drone boat</title><style>{CSS}</style>",
-           "<h1>Drone boat: shore dashboard</h1>"]
+           "<h1>Drone boat: shore dashboard</h1><p><a href='/meet'><b>Meet the boat</b></a>: bring it to a point at sea near you</p>"]
     if rep:
         r = dict(zip(cols, rep[0])); age = (time.time() - r["time"]) / 3600
         out.append(f"<p>Last report {fmt_t(r['time'])} ({age:.1f} h ago), session {r['session']}, {r['size']} bytes. "
@@ -323,6 +336,14 @@ def make_handler(store, cmds, cfg):
                 except Exception as ex:
                     return self.reply(400, f"<p>Not sent: {html.escape(str(ex))}</p><p><a href='/'>Back</a></p>")
                 return self.redirect()
+            if path == "/meet":
+                if not self.authed(): return
+                f = {k: v[0] for k, v in urllib.parse.parse_qs(self.body().decode(), keep_blank_values=True).items()}
+                try:
+                    seq, st = cmds.queue(meet.commands(f))
+                except Exception as ex:
+                    return self.reply(400, f"<p>Not sent: {html.escape(str(ex))}</p><p><a href='/meet'>Back</a></p>")
+                return self.reply(200, meet.page(sent=(seq, st), css=CSS))
             self.reply(404, "not found")
 
         def redirect(self):
@@ -332,6 +353,17 @@ def make_handler(store, cmds, cfg):
             path = urllib.parse.urlparse(self.path).path
             if not self.authed(): return
             if path == "/": return self.reply(200, dashboard(store))
+            if path == "/meet":
+                q = {k: v[0] for k, v in urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query).items()}
+                pl = None
+                if q.get("lat") and q.get("lon") and cmds.mask is not None:
+                    try:
+                        pl = meet.plan(cmds.mask, store, float(q["lat"]), float(q["lon"]), float(q.get("clear", 1.5)))
+                    except ValueError:
+                        pl = dict(error="Latitude and longitude must be numbers, e.g. 18.4265 and -64.6605.")
+                elif cmds.mask is None:
+                    pl = dict(error="The shore server has no coastline files (coast_dir in the config).")
+                return self.reply(200, meet.page(pl, css=CSS))
             if path.startswith("/photo/"):
                 fn = os.path.basename(path)
                 p = os.path.join(store.dir, "photos", fn)
@@ -343,6 +375,13 @@ def make_handler(store, cmds, cfg):
     return H
 
 
+def load_mask(cfg):
+    try:
+        return SeaMask(cfg.get("coast_dir") or os.path.normpath(os.path.join(HERE, "..", "..", "docs", "data", "coast")))
+    except Exception as e:
+        print(f"note: no coastline mask ({e}); /meet and the land check are off"); return None
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--config", default=os.path.join(HERE, "config.json")); ap.add_argument("--port", type=int, default=8080)
@@ -350,7 +389,8 @@ def main(argv=None):
     a = ap.parse_args(argv); cfg = load_config(a.config); store = Store(cfg["data_dir"])
     if a.replay: store.replay(); return
     if not cfg.get("webhook_secret"): print("note: no webhook_secret set, so the webhook is off")
-    srv = ThreadingHTTPServer((a.host, a.port), make_handler(store, Commands(store, cfg), cfg))
+    mask = load_mask(cfg)
+    srv = ThreadingHTTPServer((a.host, a.port), make_handler(store, Commands(store, cfg, mask), cfg))
     print(f"shore server on http://{a.host}:{a.port}/  (data in {cfg['data_dir']}; send={'on' if cfg.get('send') else 'off, dry run'})")
     srv.serve_forever()
 

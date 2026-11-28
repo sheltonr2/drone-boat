@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-28, 21:00 UTC (16:00 local): meet-the-boat page; science payload study
+
+- Randolph asked how he'd bring the boat to him from shore, then "Yes build that" and a deep dive on scientific instruments.
+- software/shore: /meet page (phone location, nearest point at sea with 1.5 km clearance from land, reefs and charted hazards using the v2 coast files, distance and ETA from the last report, warning if islands are in the way, one signed message: SET_REPORT 60 + HOLD + PHOTO). seamask.py; land check on HOLD/GOTO/route from the dashboard. Tests pass.
+- docs/Science_Payload.md (proposed): barometer (BMP390 vented on the stern post), waves from the IMU, SST on the transom, camera survey every 10 min to SD (sargassum, litter), optional HydroMoth and AIS; rules: no new holes, nothing to catch weed, own fuse and switch, <5 Wh/day. Core package ~120 g, ~1.2 Wh/day, ~$130.
+
 ## 2026-11-28, 18:40 UTC (13:40 local): run 043c analysed
 
 - 043c ran 05:06-13:17, 15 of 15 runs. Analysis: collab/runs_043c/analysis.py and .json.

@@ -9,7 +9,7 @@ Started 28 Nov 2026 while the simulator ran on the PC. This is the comms half of
 | Folder | What it is | Runs on | Tested |
 |---|---|---|---|
 | [`protocol/`](protocol) | The message format ([PROTOCOL.md](protocol/PROTOCOL.md)) and its reference codec, `dronemsg.py` | Anywhere | `test_dronemsg.py` |
-| [`shore/`](shore) | Shore server: Cloudloop webhook, SQLite store, photos, dashboard, signed commands. Python standard library only | A small always-on computer or cloud host, behind HTTPS | `test_shore.py`, with `fake_boat.py` |
+| [`shore/`](shore) | Shore server: Cloudloop webhook, SQLite store, photos, dashboard, signed commands, "meet the boat" with a coastline check. Python standard library only | A small always-on computer or cloud host, behind HTTPS | `test_shore.py`, with `fake_boat.py` |
 | [`boat/lib/dronemsg`](boat/lib/dronemsg) | The boat's codec in portable C++, with its own SHA-256/HMAC and CRC | Companion ESP32 | Byte-for-byte against the Python codec's vectors |
 | [`boat/lib/camlink`](boat/lib/camlink) | Framing for the UART between the companion and the camera | Both ESP32s | `test_camlink.cpp` |
 | [`boat/lib/comms_core`](boat/lib/comms_core) | The session logic: report, daily photo, photo parts, sending, receiving and checking commands | Companion ESP32 | `test_comms.cpp`, with a fake boat, camera and modem |
@@ -26,6 +26,17 @@ Run every test: `python software/run_tests.py` (the C++ tests need g++ or clang+
 4. It listens for a minute for commands that the shore has queued. It checks each command message's signature and sequence number and every value. If any check fails it applies none of them. Route, mode and hold go to the mission manager. Photo, report-interval and camera commands are handled in the comms code.
 5. If a command asks for a photo, a clip or diagnostics, a second session follows at once, so the answer doesn't wait 4 hours.
 6. The shore server stores the report and saves the photo. The dashboard shows them with the track and each command's status.
+
+## Meet the boat (`/meet`)
+
+On a phone, open the dashboard's **Meet the boat** page and tap **Use my location**. The browser asks first, and this only works over HTTPS. The server then:
+
+- finds the nearest point at sea with 1.5 km (or a clearance you choose) between it and any land, reef, charted hazard or shallow, using the same detailed coastlines as the simulator (`seamask.py`);
+- shows how far that point is from you, and how far from the boat at its last report;
+- gives a rough straight-line arrival time (2.5 km/h typical, 1.5-3.5 km/h range), and warns if the direct line crosses land or reefs;
+- on **Send to the boat**, signs one message with three commands: hourly reports, HOLD at the point within 1 km, and a photo now.
+
+Go out to the boat by small boat; don't bring it in to the shore. The coastlines cover the Virgin Islands, Cornwall and Scilly, and Hatteras. Anywhere else, the page says so, and a HOLD has to be picked on a chart. Every HOLD, GOTO and route point sent from the dashboard is now checked the same way, and a point on land is refused before it is signed.
 
 ## Setting up (when the hardware is here)
 
