@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-29, 12:10 UTC (07:10 local): check before Randolph shuts the PC down
+
+- 041 FINISHED 05:43: all 14 ERA5 months (2025-05 to 2026-06) stored, 0 source-months missing, 87 GB free. Queue idle; nothing running.
+- No reply from John on #50 (last two comments are ours, 28-29 Nov) and no email from John or Liz.
+- Next, while the PC is off: write the queue-race fix and the five-year re-runs (Rev F, v2 coasts, plus the Mindelo 11 Jan-5 Feb window); copy and queue them when Randolph says the PC is back on.
+
 ## 2026-11-29, 00:55 UTC (19:55 local): run 043d analysed (science payload, test only)
 
 - 043d ran 15:47-19:50, 4 of 4 runs. collab/runs_043d/analysis.py and .json; docs/Science_Payload.md "Simulator check".
