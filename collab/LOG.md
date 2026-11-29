@@ -2,6 +2,11 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-29, 23:06 UTC (18:06 local): evening check (PC still off)
+
+- The PC is still off (bridge not connected). No reply from John on #50 (our 043d results, comment 7248375003, is still the last of 91) and no email from John or Liz.
+- The queue fix and run 044 are committed and waiting; copy and queue them when Randolph says the PC is back on.
+
 ## 2026-11-29, 19:20 UTC (14:20 local): queue fix and run 044 written (PC off)
 
 - Afternoon check: the PC is off (bridge not connected), as Randolph said. No reply from John on #50 (read through the public API) and no email from John or Liz.
