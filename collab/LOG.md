@@ -8,6 +8,7 @@ Newest first. Each check of boat-sim records what was new and what we did.
 - Arrival vs Rev F B90 (81.7%): core 83.2% (+1.5, -1.2 to +4.1), full 80.7% (-1.0), limit 81.2% (-0.5). Days unchanged. Westbound core 88.2% (-0.8, -2.5 to +0.9).
 - Battery below SAFE (25%): 32 / 36 / 51 / 50 boats (full and limit +1.9 / +1.8 paired, real), all long late-season voyages at 50N; 4-5 of their groundings followed a dip. Core's extra groundings (10 vs 4) all with battery >50%: chance.
 - Recommendation (not adopted): core package; any more only with science shed below 50% charge.
+- Posted the results to #50 (issuecomment-7248375003; collab/post_2026-11-28_science_results.md), as Randolph approved at 18:10.
 - Label fix in collab/runs_043b/analysis.py place(): groundings north of 45N and west of 40W are Newfoundland (were given Cornish names); Azores named. 043b/043c re-run: B/B60/B90 Scilly groundings 14/9/2 (were reported 15/10/3); Launch_Plan corrected.
 
 ## 2026-11-28, 23:10 UTC (18:10 local): evening check
