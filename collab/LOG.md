@@ -2,6 +2,13 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-29, 19:20 UTC (14:20 local): queue fix and run 044 written (PC off)
+
+- Afternoon check: the PC is off (bridge not connected), as Randolph said. No reply from John on #50 (read through the public API) and no email from John or Liz.
+- Queue fix (simulator/run_queue.bat): the lock is now a folder, queue\running.lock.d, made in one step, so only one copy can take it; the holder writes its id and removes the lock only if it is still its own; the request is re-checked after locking; while the window runs a job a hidden helper keeps window.lock fresh; unlock.run still clears a stale lock, and a lock over 5 days old clears itself. run_queue_window.bat unchanged. queue/README.txt updated.
+- Run 044 (collab/runs_044, run_044.bat), the five-year re-runs on Rev F and the v2 coasts, about 9 h, 12 runs: B and B90 (1,250 each, 2021-2025), B90 21 May-15 Jun, Cornwall hold on the point; Mindelo 15 Nov-10 Dec and 11 Dec-10 Jan to Norman ESE30, 11 Jan-5 Feb to Norman ESE30 capped at 119 days (the data stops each June), 15 Nov-10 Dec to Anegada N45; BVI holds 2022-2026 at Norman on the point and ESE30, Anegada W on the point and N45. No April run: April 2025 was not downloaded (041 fetched May-Nov 2025 for the North Atlantic). Every run's data months checked against what is on the PC.
+- To do when Randolph says the PC is back on: copy run_queue.bat, queue/README.txt and the 044 files (no job is running, so the swap is safe), then queue run_044.bat.
+
 ## 2026-11-29, 12:10 UTC (07:10 local): check before Randolph shuts the PC down
 
 - 041 FINISHED 05:43: all 14 ERA5 months (2025-05 to 2026-06) stored, 0 source-months missing, 87 GB free. Queue idle; nothing running.
