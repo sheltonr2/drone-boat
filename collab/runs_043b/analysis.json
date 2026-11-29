@@ -9,14 +9,13 @@
    ],
    "aground": 2.4,
    "groundings": {
-    "Isles of Scilly / west of Land's End": 15,
+    "Isles of Scilly / west of Land's End": 14,
+    "Azores": 3,
     "Lizard peninsula": 2,
     "Land's End to Penzance (west of Mount's Bay)": 2,
-    "east Atlantic (37.83N 25.18W)": 1,
     "Manacles to Falmouth": 1,
-    "east Atlantic (38.65N 27.19W)": 1,
-    "east Atlantic (39.40N 31.28W)": 1,
-    "Devon / Dorset": 1
+    "Devon / Dorset": 1,
+    "Newfoundland": 1
    },
    "days_median": 120.5,
    "storm_p_any": 0.0436
@@ -30,8 +29,9 @@
    ],
    "aground": 1.1,
    "groundings": {
-    "Isles of Scilly / west of Land's End": 10,
-    "Lizard peninsula": 1
+    "Isles of Scilly / west of Land's End": 9,
+    "Lizard peninsula": 1,
+    "Newfoundland": 1
    },
    "days_median": 120.77,
    "storm_p_any": 0.044,
@@ -50,10 +50,11 @@
    ],
    "aground": 0.9,
    "groundings": {
-    "Isles of Scilly / west of Land's End": 3,
     "Lizard peninsula": 3,
     "Devon / Dorset": 2,
-    "east Atlantic (38.70N 27.36W)": 1
+    "Isles of Scilly / west of Land's End": 2,
+    "Azores": 1,
+    "Newfoundland": 1
    },
    "days_median": 120.83,
    "storm_p_any": 0.0435,

@@ -105,7 +105,24 @@ Satellite data is not a constraint on Rev F. A 40-byte science block in each of 
 
 The core package adds 0.4% to the mass and 4% to the daily energy. It opens no hole and catches no weed. Most of it is code that runs on hardware the boat already carries.
 
-**To check rather than assume:** one paired simulator run with the core package's mass and energy (+0.12 kg, +1.2 Wh a day) against Rev F B90 would put a number on "no measurable change". The PC is free while the weather download finishes.
+## Simulator check (run 043d, 28 Nov 2026)
+
+Randolph: "Don't commit to the additions but let's run them in the sim." The payloads exist only as test designs (`collab/runs_043d/revF_science_*_design.json`); Rev F is unchanged. Each one sailed the same 1,000 launches as Rev F's own run on the 90 km approach (043c), with energy added as a constant load. Analysis: [`collab/runs_043d/analysis.py`](../collab/runs_043d/analysis.py).
+
+| Rev F with | Arrive (95% range) | Paired vs Rev F | Aground | Median days | Battery below 25% at some point (SAFE) |
+|---|---|---|---|---|---|
+| nothing (043c) | 81.7% (79.4-84.0) | | 0.4% | 122.0 | 32 boats |
+| core: +0.12 kg, +1.2 Wh/day | 83.2% (80.9-85.5) | +1.5 (-1.2 to +4.1) | 1.0% | 120.7 | 36 (+0.4, -1.0 to +1.8) |
+| full: +0.30 kg, +1.6 Wh/day | 80.7% (78.4-83.1) | -1.0 (-3.9 to +2.0) | 1.7% | 121.5 | 51 (+1.9, +0.3 to +3.6) |
+| limit: +0.5 kg, +5 Wh/day | 81.2% (78.8-83.6) | -0.5 (-3.4 to +2.4) | 1.0% | 122.2 | 50 (+1.8, +0.3 to +3.5) |
+| core, Mindelo 15 Nov-10 Dec to the Norman offing's hold | 88.2% (86.1-90.2) | -0.8 (-2.5 to +0.9), against 89.0% | 0% | 82.8 | battery unchanged (lowest 5%: 81% against 81%) |
+
+- **No payload changes the arrival odds or the speed measurably.** All the differences are within the noise. Paired median crossing times change by less than 0.1 day.
+- **The core package costs nothing we can see.** Its battery dips match Rev F's. Its extra groundings (10 against 4, half of them on the Lizard) each followed a steering or electronics failure with the battery above 50%, so they are chance, not the payload. The simulator's failure draws aren't matched voyage by voyage, so a paired run is noisier than it looks.
+- **The bigger loads show one real effect.** With +1.6 or +5 Wh a day, about 2 boats in 100 more run the battery down to the 25% SAFE level (no steering). All of them are long voyages (150-210 days) still out, or holding off Cornwall, in October and November, when the sun at 50°N is weak. 4 or 5 of their groundings came after such a dip.
+- **Fix, if anything beyond the core is fitted:** the payload sheds first. Science switches off below 50% charge and back on above 70%, so it never draws the battery towards SAFE. That rule would cost the data only on those late-season voyages.
+- **Westbound, the core package changes nothing.** The battery is the same in the trades.
+- Nothing is adopted. The recommendation stands: the core package (barometer, waves, SST, camera survey) if Randolph wants science, with load-shedding as a rule for anything more.
 
 ## Sources
 

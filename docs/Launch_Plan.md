@@ -242,13 +242,13 @@ On Natural Earth the plan scored 81.6% (run 034). The plan's approach passes abo
 
 | Run 043b | Arrive (95% range) | Paired vs B | Aground (Scilly) | Aground, paired vs B | Median days |
 |---|---|---|---|---|---|
-| B (the plan): about 40-45 km south of Scilly | 81.1% (78.7-83.5) | | 2.4% (15) | | 120.5 |
-| B60: about 60 km south (49.15N 7.20W, 49.35N 6.30W) | **82.1%** (79.7-84.4) | +1.0 (-1.5 to +3.4) | **1.1%** (10) | **-1.3** (-2.4 to -0.2) | 120.8 |
-| B90: about 90 km south (48.90N 7.20W, 49.10N 6.20W) | 81.8% (79.4-84.1) | +0.7 (-1.8 to +3.1) | **0.9%** (3) | **-1.5** (-2.5 to -0.5) | 120.8 |
+| B (the plan): about 40-45 km south of Scilly | 81.1% (78.7-83.5) | | 2.4% (14) | | 120.5 |
+| B60: about 60 km south (49.15N 7.20W, 49.35N 6.30W) | **82.1%** (79.7-84.4) | +1.0 (-1.5 to +3.4) | **1.1%** (9) | **-1.3** (-2.4 to -0.2) | 120.8 |
+| B90: about 90 km south (48.90N 7.20W, 49.10N 6.20W) | 81.8% (79.4-84.1) | +0.7 (-1.8 to +3.1) | **0.9%** (2) | **-1.5** (-2.5 to -0.5) | 120.8 |
 
 - Going wider halves the groundings, and that difference is real (its range stays below zero). It costs no time. The gain in arrivals (+0.7 to +1.0) is within the noise, because some of the boats saved from the rocks fail in other ways.
 - **Holding upwind of the Lizard hold doesn't help.** 20 km SW or W of 49.70N 5.20W, 0.2% and 1.2% go aground in 14 days, against 0.4% holding on the point. The Cornwall hold stays where it is.
-- **Recommendation, for Randolph to decide:** move B's approach out to the B90 waypoints (48.90N 7.20W, 49.10N 6.20W). It keeps the hold and the pickup the same, and it clears Scilly by the widest margin (3 Scilly groundings in 1,000 against 15). B60 does as well on arrivals, so either is reasonable.
+- **Recommendation, for Randolph to decide:** move B's approach out to the B90 waypoints (48.90N 7.20W, 49.10N 6.20W). It keeps the hold and the pickup the same, and it clears Scilly by the widest margin (2 Scilly groundings in 1,000 against 14; corrected 28 Nov, when one grounding in each run turned out to be in Newfoundland, not Scilly). B60 does as well on arrivals, so either is reasonable.
 
 **Rev F, and the 90 km approach checked (run 043c, 28 Nov 2026).** Same seeds, Rev F (adopted 27 Nov). Analysis: [`collab/runs_043c/analysis.py`](../collab/runs_043c/analysis.py).
 

@@ -10,12 +10,9 @@
    "aground": 1.2,
    "groundings": {
     "Isles of Scilly / west of Land's End": 6,
-    "east Atlantic (38.72N 28.24W)": 1,
-    "east Atlantic (36.95N 25.13W)": 1,
-    "east Atlantic (38.79N 27.14W)": 1,
+    "Azores": 4,
     "Devon / Dorset": 1,
-    "Lizard peninsula": 1,
-    "east Atlantic (38.80N 27.29W)": 1
+    "Lizard peninsula": 1
    },
    "days_median": 121.95,
    "storm_p_any": 0.0432,
@@ -76,8 +73,7 @@
    "groundings": {
     "Lizard peninsula": 4,
     "Isles of Scilly / west of Land's End": 4,
-    "east Atlantic (38.63N 28.68W)": 1,
-    "east Atlantic (39.40N 31.28W)": 1,
+    "Azores": 2,
     "Land's End to Penzance (west of Mount's Bay)": 1
    },
    "days_median": 120.89,
@@ -97,13 +93,11 @@
    ],
    "aground": 0.8,
    "groundings": {
+    "Azores": 3,
     "Land's End to Penzance (west of Mount's Bay)": 2,
-    "east Atlantic (38.57N 27.81W)": 1,
-    "east Atlantic (39.48N 31.14W)": 1,
     "Lizard peninsula": 1,
     "Manacles to Falmouth": 1,
-    "Devon / Dorset": 1,
-    "east Atlantic (38.43N 28.10W)": 1
+    "Devon / Dorset": 1
    },
    "days_median": 117.01,
    "storm_p_any": 0.1268,
@@ -123,10 +117,10 @@
    "aground": 0.8,
    "groundings": {
     "Devon / Dorset": 2,
-    "Hatteras": 2,
+    "US coast (Hatteras to New Jersey)": 2,
     "Lizard peninsula": 1,
     "Isles of Scilly / west of Land's End": 1,
-    "east Atlantic (38.63N 28.72W)": 1,
+    "Azores": 1,
     "Manacles to Falmouth": 1
    },
    "days_median": 120.59,

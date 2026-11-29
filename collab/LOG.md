@@ -2,6 +2,14 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-29, 00:55 UTC (19:55 local): run 043d analysed (science payload, test only)
+
+- 043d ran 15:47-19:50, 4 of 4 runs. collab/runs_043d/analysis.py and .json; docs/Science_Payload.md "Simulator check".
+- Arrival vs Rev F B90 (81.7%): core 83.2% (+1.5, -1.2 to +4.1), full 80.7% (-1.0), limit 81.2% (-0.5). Days unchanged. Westbound core 88.2% (-0.8, -2.5 to +0.9).
+- Battery below SAFE (25%): 32 / 36 / 51 / 50 boats (full and limit +1.9 / +1.8 paired, real), all long late-season voyages at 50N; 4-5 of their groundings followed a dip. Core's extra groundings (10 vs 4) all with battery >50%: chance.
+- Recommendation (not adopted): core package; any more only with science shed below 50% charge.
+- Label fix in collab/runs_043b/analysis.py place(): groundings north of 45N and west of 40W are Newfoundland (were given Cornish names); Azores named. 043b/043c re-run: B/B60/B90 Scilly groundings 14/9/2 (were reported 15/10/3); Launch_Plan corrected.
+
 ## 2026-11-28, 23:10 UTC (18:10 local): evening check
 
 - No reply from John on #50 (last his: before 24 Nov) and no email from John or Liz.

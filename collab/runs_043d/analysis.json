@@ -1,0 +1,704 @@
+{
+ "base": {
+  "n": 1000,
+  "arrive": [
+   81.7,
+   79.4,
+   84.0
+  ],
+  "aground": 0.4,
+  "groundings": {
+   "Isles of Scilly / west of Land's End": 3,
+   "Devon / Dorset": 1
+  },
+  "days_median": 121.98,
+  "storm_p_any": 0.0433
+ },
+ "core": {
+  "n": 1000,
+  "arrive": [
+   83.2,
+   80.9,
+   85.5
+  ],
+  "aground": 1.0,
+  "groundings": {
+   "Lizard peninsula": 5,
+   "Isles of Scilly / west of Land's End": 3,
+   "Newfoundland": 1,
+   "Azores": 1
+  },
+  "days_median": 120.68,
+  "storm_p_any": 0.0414,
+  "vs_twin": [
+   1.5,
+   -1.2,
+   4.1
+  ],
+  "min_soc_p5": 0.645,
+  "min_soc_p50": 0.851,
+  "base_min_soc_p5": 0.712,
+  "base_min_soc_p50": 0.858,
+  "aground_vs_base": [
+   0.6,
+   -0.1,
+   1.3
+  ],
+  "days_vs_base_median": 0.0,
+  "days_vs_base_mean": 0.19,
+  "failures_changed": {
+   "Rudder servo jammed at -22 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at 31 deg": [
+    1,
+    2
+   ],
+   "Limp-home controller failed": [
+    14,
+    13
+   ],
+   "Collision damage": [
+    18,
+    19
+   ],
+   "Rudder servo jammed at -15 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at 6 deg": [
+    1,
+    0
+   ],
+   "Electronics failure": [
+    167,
+    192
+   ],
+   "Tail servo failed": [
+    11,
+    13
+   ],
+   "Rudder servo jammed at -32 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 11 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 4 deg": [
+    0,
+    1
+   ],
+   "Struck by a vessel": [
+    31,
+    37
+   ],
+   "Rudder servo jammed at 7 deg": [
+    1,
+    0
+   ],
+   "Keel fin or its joint broke in a knockdown": [
+    1,
+    2
+   ],
+   "Rudder servo jammed at 24 deg": [
+    0,
+    1
+   ],
+   "Satellite modem or antenna failed": [
+    84,
+    65
+   ],
+   "Backup tracker failed": [
+    81,
+    86
+   ],
+   "Rudder servo jammed at -28 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at -18 deg": [
+    1,
+    2
+   ],
+   "Rudder servo jammed at -17 deg": [
+    0,
+    1
+   ],
+   "Rudder servo stripped by a wave strike": [
+    2,
+    0
+   ],
+   "Rudder servo jammed at -33 deg": [
+    2,
+    0
+   ],
+   "One rudder servo failed limp": [
+    112,
+    103
+   ],
+   "Rudder servo jammed at 33 deg": [
+    2,
+    1
+   ],
+   "Bilge pump failed": [
+    3,
+    10
+   ],
+   "One rudder servo jammed": [
+    179,
+    167
+   ],
+   "Rudder servo jammed at 2 deg": [
+    2,
+    1
+   ],
+   "Rudder servo failed limp": [
+    14,
+    12
+   ],
+   "Rudder servo jammed at -16 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 18 deg": [
+    0,
+    1
+   ],
+   "One rudder servo stripped by a wave strike": [
+    3,
+    4
+   ],
+   "Companion computer hung": [
+    99,
+    109
+   ],
+   "Fouled by weed or fishing line": [
+    290,
+    299
+   ],
+   "Wing damaged in a knockdown": [
+    16,
+    10
+   ],
+   "Capsized by a breaking wave": [
+    12,
+    9
+   ],
+   "Leak started": [
+    227,
+    229
+   ]
+  }
+ },
+ "full": {
+  "n": 1000,
+  "arrive": [
+   80.7,
+   78.4,
+   83.1
+  ],
+  "aground": 1.7,
+  "groundings": {
+   "Lizard peninsula": 5,
+   "Azores": 4,
+   "Isles of Scilly / west of Land's End": 3,
+   "Devon / Dorset": 3,
+   "Land's End to Penzance (west of Mount's Bay)": 1,
+   "US coast (Hatteras to New Jersey)": 1
+  },
+  "days_median": 121.48,
+  "storm_p_any": 0.0427,
+  "vs_twin": [
+   -1.0,
+   -3.9,
+   2.0
+  ],
+  "min_soc_p5": 0.248,
+  "min_soc_p50": 0.847,
+  "base_min_soc_p5": 0.712,
+  "base_min_soc_p50": 0.858,
+  "aground_vs_base": [
+   1.3,
+   0.4,
+   2.2
+  ],
+  "days_vs_base_median": 0.04,
+  "days_vs_base_mean": 0.68,
+  "failures_changed": {
+   "Rudder servo jammed at 31 deg": [
+    1,
+    2
+   ],
+   "Limp-home controller failed": [
+    12,
+    13
+   ],
+   "Collision damage": [
+    13,
+    19
+   ],
+   "Rudder servo jammed at 14 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -6 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -7 deg": [
+    1,
+    0
+   ],
+   "Electronics failure": [
+    166,
+    192
+   ],
+   "Tail servo failed": [
+    15,
+    13
+   ],
+   "Rudder servo jammed at -5 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -2 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at -32 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 20 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at 11 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 4 deg": [
+    0,
+    1
+   ],
+   "Struck by a vessel": [
+    34,
+    37
+   ],
+   "Picked up by a fishing boat or passer-by": [
+    56,
+    53
+   ],
+   "Tail servo jammed": [
+    135,
+    118
+   ],
+   "Keel fin or its joint broke in a knockdown": [
+    3,
+    2
+   ],
+   "Rudder servo jammed at -3 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at 30 deg": [
+    1,
+    0
+   ],
+   "Satellite modem or antenna failed": [
+    73,
+    65
+   ],
+   "Backup tracker failed": [
+    83,
+    86
+   ],
+   "Rudder servo jammed at -27 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -18 deg": [
+    0,
+    2
+   ],
+   "Rudder servo jammed at -25 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -17 deg": [
+    0,
+    1
+   ],
+   "Rudder servo stripped by a wave strike": [
+    1,
+    0
+   ],
+   "One rudder servo failed limp": [
+    99,
+    103
+   ],
+   "Bilge pump failed": [
+    8,
+    10
+   ],
+   "One rudder servo jammed": [
+    178,
+    167
+   ],
+   "Rudder servo failed limp": [
+    10,
+    12
+   ],
+   "Rudder servo jammed at -16 deg": [
+    0,
+    1
+   ],
+   "One rudder servo stripped by a wave strike": [
+    7,
+    4
+   ],
+   "Companion computer hung": [
+    106,
+    109
+   ],
+   "Rudder servo jammed at 19 deg": [
+    0,
+    1
+   ],
+   "Fouled by weed or fishing line": [
+    254,
+    299
+   ],
+   "Wing damaged in a knockdown": [
+    13,
+    10
+   ],
+   "Rudder servo jammed at -24 deg": [
+    2,
+    0
+   ],
+   "Capsized by a breaking wave": [
+    13,
+    9
+   ],
+   "Leak started": [
+    237,
+    229
+   ]
+  }
+ },
+ "limit": {
+  "n": 1000,
+  "arrive": [
+   81.2,
+   78.8,
+   83.6
+  ],
+  "aground": 1.0,
+  "groundings": {
+   "Isles of Scilly / west of Land's End": 3,
+   "Lizard peninsula": 3,
+   "Azores": 1,
+   "Manacles to Falmouth": 1,
+   "US coast (Hatteras to New Jersey)": 1,
+   "Newfoundland": 1
+  },
+  "days_median": 122.24,
+  "storm_p_any": 0.0414,
+  "vs_twin": [
+   -0.5,
+   -3.4,
+   2.4
+  ],
+  "min_soc_p5": 0.295,
+  "min_soc_p50": 0.83,
+  "base_min_soc_p5": 0.712,
+  "base_min_soc_p50": 0.858,
+  "aground_vs_base": [
+   0.6,
+   -0.1,
+   1.4
+  ],
+  "days_vs_base_median": 0.05,
+  "days_vs_base_mean": 1.27,
+  "failures_changed": {
+   "Rudder servo jammed at 31 deg": [
+    0,
+    2
+   ],
+   "Rudder servo jammed at 1 deg": [
+    2,
+    0
+   ],
+   "Limp-home controller failed": [
+    16,
+    13
+   ],
+   "Rudder servo jammed at 12 deg": [
+    2,
+    0
+   ],
+   "Electronics failure": [
+    173,
+    192
+   ],
+   "Rudder servo jammed at -5 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -2 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at -32 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 11 deg": [
+    0,
+    1
+   ],
+   "Picked up by a fishing boat or passer-by": [
+    72,
+    53
+   ],
+   "Tail servo jammed": [
+    124,
+    118
+   ],
+   "Keel fin or its joint broke in a knockdown": [
+    1,
+    2
+   ],
+   "Backup tracker failed": [
+    69,
+    86
+   ],
+   "Rudder servo jammed at -18 deg": [
+    0,
+    2
+   ],
+   "Rudder servo jammed at 15 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at -17 deg": [
+    0,
+    1
+   ],
+   "Rudder servo stripped by a wave strike": [
+    1,
+    0
+   ],
+   "One rudder servo failed limp": [
+    104,
+    103
+   ],
+   "Rudder servo jammed at 33 deg": [
+    0,
+    1
+   ],
+   "One rudder servo jammed": [
+    149,
+    167
+   ],
+   "One rudder servo stripped by a wave strike": [
+    7,
+    4
+   ],
+   "Fouled by weed or fishing line": [
+    284,
+    299
+   ],
+   "Leak started": [
+    217,
+    229
+   ],
+   "Rudder servo jammed at 32 deg": [
+    1,
+    0
+   ],
+   "Collision damage": [
+    16,
+    19
+   ],
+   "Rudder servo jammed at -15 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at 4 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 21 deg": [
+    0,
+    1
+   ],
+   "Struck by a vessel": [
+    29,
+    37
+   ],
+   "Rudder servo jammed at 24 deg": [
+    0,
+    1
+   ],
+   "Satellite modem or antenna failed": [
+    86,
+    65
+   ],
+   "Rudder servo jammed at -28 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at -25 deg": [
+    1,
+    0
+   ],
+   "Bilge pump failed": [
+    11,
+    10
+   ],
+   "Rudder servo jammed at 5 deg": [
+    2,
+    0
+   ],
+   "Rudder servo failed limp": [
+    10,
+    12
+   ],
+   "Rudder servo jammed at -16 deg": [
+    0,
+    1
+   ],
+   "Rudder servo jammed at 18 deg": [
+    0,
+    1
+   ],
+   "Companion computer hung": [
+    100,
+    109
+   ],
+   "Wing damaged in a knockdown": [
+    14,
+    10
+   ]
+  }
+ },
+ "base_ew": {
+  "n": 1000,
+  "arrive": [
+   89.0,
+   87.0,
+   91.0
+  ],
+  "aground": 0.0,
+  "groundings": {},
+  "days_median": 82.82,
+  "storm_p_any": 0.0041
+ },
+ "core_ew": {
+  "n": 1000,
+  "arrive": [
+   88.2,
+   86.1,
+   90.2
+  ],
+  "aground": 0.0,
+  "groundings": {},
+  "days_median": 82.8,
+  "storm_p_any": 0.0038,
+  "vs_twin": [
+   -0.8,
+   -2.5,
+   0.9
+  ],
+  "min_soc_p5": 0.806,
+  "min_soc_p50": 0.869,
+  "base_min_soc_p5": 0.809,
+  "base_min_soc_p50": 0.871,
+  "aground_vs_base": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "days_vs_base_median": 0.03,
+  "days_vs_base_mean": -0.07,
+  "failures_changed": {
+   "Limp-home controller failed": [
+    7,
+    5
+   ],
+   "Collision damage": [
+    20,
+    24
+   ],
+   "Rudder servo jammed at 29 deg": [
+    1,
+    0
+   ],
+   "Rudder servo jammed at 6 deg": [
+    0,
+    1
+   ],
+   "Electronics failure": [
+    127,
+    125
+   ],
+   "Tail servo failed": [
+    11,
+    12
+   ],
+   "Picked up by a fishing boat or passer-by": [
+    57,
+    47
+   ],
+   "Tail servo jammed": [
+    120,
+    117
+   ],
+   "Rudder servo jammed at -3 deg": [
+    0,
+    1
+   ],
+   "Satellite modem or antenna failed": [
+    72,
+    75
+   ],
+   "Backup tracker failed": [
+    65,
+    67
+   ],
+   "Rudder servo jammed at -25 deg": [
+    1,
+    0
+   ],
+   "One rudder servo failed limp": [
+    87,
+    83
+   ],
+   "One rudder servo jammed": [
+    117,
+    116
+   ],
+   "Companion computer hung": [
+    70,
+    74
+   ],
+   "Fouled by weed or fishing line": [
+    426,
+    438
+   ],
+   "Capsized by a breaking wave": [
+    1,
+    2
+   ],
+   "Leak started": [
+    177,
+    174
+   ]
+  }
+ }
+}

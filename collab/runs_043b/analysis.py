@@ -26,9 +26,11 @@ def boot(x, n=3000):
 
 
 def place(e):
-    if e["lon"] < -60 and e["lat"] > 30: return "Hatteras"
+    if e["lon"] < -60 and e["lat"] > 30: return "US coast (Hatteras to New Jersey)"
     if e["lon"] < -60: return where_bvi(e["lat"], e["lon"])
+    if e["lat"] > 45 and e["lon"] < -40: return "Newfoundland"  # fixed 28 Nov: these were labelled with Cornish names
     if e["lat"] > 45: return where(e["lat"], e["lon"])
+    if 36 < e["lat"] < 40.5 and -32 < e["lon"] < -24: return "Azores"
     return f"east Atlantic ({e['lat']:.2f}N {-e['lon']:.2f}W)"
 
 
