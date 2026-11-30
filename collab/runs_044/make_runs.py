@@ -55,6 +55,15 @@ holds = {"norman_offing": "collab/runs_043a/hold_station_norman_offing.json",
          "anegada_west_N45": "collab/runs_043c/hold_station_anegada_west_N45.json"}
 ew += [(f"BVI hold {k}", sc, 625, "2022-02-01", "2022-04-30", Y5W, f"hold044_2022-2026_revF_station_{k}_v2", None) for k, sc in holds.items()]
 
+# Labels go into echo lines, some inside ( ) blocks: a ")" ends the block early (a cmd syntax error
+# that aborts the whole batch; this stopped the first try of 044 on 30 Nov) and ">" redirects.
+def safe(label):
+    label = label.replace("->", "to").replace(" (", ", ").replace("(", "").replace(")", "")
+    assert not any(c in label for c in '<>()&|^!%"'), label
+    return label
+east = [(safe(r[0]),) + tuple(r[1:]) for r in east]
+ew = [(safe(r[0]),) + tuple(r[1:]) for r in ew]
+
 src = open(os.path.join(ROOT, "collab", "runs_043a", "make_runs.py")).read()
 ns = {"os": os, "SIM": os.path.join(ROOT, "simulator"), "E3": "designs/revF_design.json", "chr": chr}
 exec(src[src.index("PY = r"):src.index("Y4, Y4W, TR")], ns)

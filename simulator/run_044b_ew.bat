@@ -14,48 +14,48 @@ echo  Run 044 part 2: Mindelo windows and BVI holds, five winters, Rev F: 8 runs
 echo ------------------------------------------------------------
 echo Run 044 part 2: Mindelo windows and BVI holds, five winters, Rev F, started %date% %time% >> "%LOG%"
 echo.
-echo RUN 1 of 8: Mindelo 15 Nov-10 Dec -> Norman ESE30   (started !time!)
+echo RUN 1 of 8: Mindelo 15 Nov-10 Dec to Norman ESE30   (started !time!)
 if exist ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json (
   echo   already finished, skipping
-  echo ==== RUN: Mindelo 15 Nov-10 Dec -> Norman ESE30 already finished, skipped ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 15 Nov-10 Dec to Norman ESE30 already finished, skipped ==== >> "%LOG%"
 ) else (
-  echo ==== RUN: Mindelo 15 Nov-10 Dec -> Norman ESE30 ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 15 Nov-10 Dec to Norman ESE30 ==== >> "%LOG%"
   .venv\Scripts\python.exe -m drone_sim.cli mc --design ..\designs\revF_design.json --scenario ..\collab\runs_044\ew_mindelo__norman_offing_ESE30.json --runs 1250 --from 2021-11-15 --to 2021-12-10 --years 2021,2022,2023,2024,2025 --out ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json .venv\Scripts\python.exe ..\collab\summarize_mc.py ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json .venv\Scripts\python.exe -m drone_sim.cli stormcheck --mc ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json --storm-csv ..\docs\data\hurdat2_atlantic_1981-2025_tropics.csv --out ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2_storms.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_nov__norman_offing_ESE30_v2.json (echo   finished !time!) else (echo   FAILED: see ..\collab\run_log_044b_ew.txt)
 )
 echo.
-echo RUN 2 of 8: Mindelo 11 Dec-10 Jan -> Norman ESE30   (started !time!)
+echo RUN 2 of 8: Mindelo 11 Dec-10 Jan to Norman ESE30   (started !time!)
 if exist ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json (
   echo   already finished, skipping
-  echo ==== RUN: Mindelo 11 Dec-10 Jan -> Norman ESE30 already finished, skipped ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 11 Dec-10 Jan to Norman ESE30 already finished, skipped ==== >> "%LOG%"
 ) else (
-  echo ==== RUN: Mindelo 11 Dec-10 Jan -> Norman ESE30 ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 11 Dec-10 Jan to Norman ESE30 ==== >> "%LOG%"
   .venv\Scripts\python.exe -m drone_sim.cli mc --design ..\designs\revF_design.json --scenario ..\collab\runs_044\ew_mindelo__norman_offing_ESE30.json --runs 1250 --from 2021-12-11 --to 2022-01-10 --years 2021,2022,2023,2024,2025 --out ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json .venv\Scripts\python.exe ..\collab\summarize_mc.py ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json .venv\Scripts\python.exe -m drone_sim.cli stormcheck --mc ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json --storm-csv ..\docs\data\hurdat2_atlantic_1981-2025_tropics.csv --out ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2_storms.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_dec__norman_offing_ESE30_v2.json (echo   finished !time!) else (echo   FAILED: see ..\collab\run_log_044b_ew.txt)
 )
 echo.
-echo RUN 3 of 8: Mindelo 11 Jan-5 Feb -> Norman ESE30 (119-day cap)   (started !time!)
+echo RUN 3 of 8: Mindelo 11 Jan-5 Feb to Norman ESE30, 119-day cap   (started !time!)
 if exist ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json (
   echo   already finished, skipping
-  echo ==== RUN: Mindelo 11 Jan-5 Feb -> Norman ESE30 (119-day cap) already finished, skipped ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 11 Jan-5 Feb to Norman ESE30, 119-day cap already finished, skipped ==== >> "%LOG%"
 ) else (
-  echo ==== RUN: Mindelo 11 Jan-5 Feb -> Norman ESE30 (119-day cap) ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 11 Jan-5 Feb to Norman ESE30, 119-day cap ==== >> "%LOG%"
   .venv\Scripts\python.exe -m drone_sim.cli mc --design ..\designs\revF_design.json --scenario ..\collab\runs_044\ew_mindelo__norman_offing_ESE30_cap119.json --runs 1250 --from 2022-01-11 --to 2022-02-05 --years 2022,2023,2024,2025,2026 --out ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json .venv\Scripts\python.exe ..\collab\summarize_mc.py ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json .venv\Scripts\python.exe -m drone_sim.cli stormcheck --mc ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json --storm-csv ..\docs\data\hurdat2_atlantic_1981-2025_tropics.csv --out ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2_storms.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2022-2026_revF_mindelo_jan__norman_offing_ESE30_cap119_v2.json (echo   finished !time!) else (echo   FAILED: see ..\collab\run_log_044b_ew.txt)
 )
 echo.
-echo RUN 4 of 8: Mindelo 15 Nov-10 Dec -> Anegada N45   (started !time!)
+echo RUN 4 of 8: Mindelo 15 Nov-10 Dec to Anegada N45   (started !time!)
 if exist ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2.json (
   echo   already finished, skipping
-  echo ==== RUN: Mindelo 15 Nov-10 Dec -> Anegada N45 already finished, skipped ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 15 Nov-10 Dec to Anegada N45 already finished, skipped ==== >> "%LOG%"
 ) else (
-  echo ==== RUN: Mindelo 15 Nov-10 Dec -> Anegada N45 ==== >> "%LOG%"
+  echo ==== RUN: Mindelo 15 Nov-10 Dec to Anegada N45 ==== >> "%LOG%"
   .venv\Scripts\python.exe -m drone_sim.cli mc --design ..\designs\revF_design.json --scenario ..\collab\runs_044\ew_mindelo__anegada_west_N45.json --runs 1250 --from 2021-11-15 --to 2021-12-10 --years 2021,2022,2023,2024,2025 --out ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2.json .venv\Scripts\python.exe ..\collab\summarize_mc.py ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2.json >> "%LOG%" 2>&1
   if exist ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2.json .venv\Scripts\python.exe -m drone_sim.cli stormcheck --mc ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2.json --storm-csv ..\docs\data\hurdat2_atlantic_1981-2025_tropics.csv --out ..\results\ew044_2021-2025_revF_mindelo_nov__anegada_west_N45_v2_storms.json >> "%LOG%" 2>&1
