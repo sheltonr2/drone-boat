@@ -2,6 +2,13 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-11-30, 14:25 UTC (09:25 local): PC back on, run 044 running
+
+- Randolph said the PC is back on and to get things running. Queue idle on arrival. No reply from John on #50 (still 91 comments, ours last) and no email from John or Liz.
+- Copied the queue fix (run_queue.bat, now with CRLF line endings restored, 03617d5), queue/README.txt and the run 044 files; checked byte for byte. Queued run_044.bat; it STARTED 09:05 local under the new folder lock.
+- First try stopped at once: run labels like "B (the plan)" put a ")" inside an if ( ) block, which cmd treats as a syntax error and abandons the whole batch, leaving the lock behind (labels with "->" also redirected echo output to stray files, which is where the old files named BVI, norman_offing and so on in simulator\ came from). Fixed in make_runs.py (7afa2c2), copied the new batch files, cleared the lock with unlock.run and re-queued. The new lock and unlock.run both worked as designed.
+- Run 044 STARTED again 09:17 local; run 1 of 12 (plan B, 1,250 voyages) is progressing, about 5 s a voyage on 8 processes.
+
 ## 2026-11-29, 23:06 UTC (18:06 local): evening check (PC still off)
 
 - The PC is still off (bridge not connected). No reply from John on #50 (our 043d results, comment 7248375003, is still the last of 91) and no email from John or Liz.
