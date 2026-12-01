@@ -2,6 +2,14 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-01, 09:50 UTC (04:50 local): interim check of runs 045 and 045b
+
+- 045 FINISHED 23:56 local; 045b STARTED 23:57, B done 02:55, B90 at 750/1250 (about 06:00 finish; the fine check is slower).
+- Track check alone (045, coarse sampling) changes nothing: B Scilly groundings 15 to 14, B90 17 to 15, arrival +0.1 paired.
+- Fine plus track check (045b): B Scilly groundings 15 to 8 (2025: 6 to 2), all groundings 22 to 15, arrival 81.8% (+0.5, +0.1 to +1.0 paired with 044).
+- Diagnostics: fine check alone saves 1 of the 5 restarted groundings, fine plus track 3 of 5. The two left (B90 1314, 1694) turn away about 6 km off St Agnes, too late to claw off at 0.4-0.5 m/s against 0.5 m/s of tide: a wider stand-off from Scilly would be the next thing to try.
+- Results copied to results/2026-11-30_plan045*, diag045b_*. Full analysis after B90 finishes.
+
 ## 2026-12-01, 02:00 UTC (21:00 local 30 Nov): runs 045 and 045b queued (Scilly, Aug 2025)
 
 - Randolph: "yes" to the diagnostic and re-run; email checks for Liz are no longer needed.
