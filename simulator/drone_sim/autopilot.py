@@ -83,7 +83,12 @@ class Autopilot:
         return ((lon - w[1])*c*(n[1] - w[1])*c + (lat - w[0])*(n[0] - w[0])) > 0
 
     def blocked(self, lat, lon, hdg, km):
-        if self.land.land_ahead(lat, lon, hdg, km, steps=4):
+        # Autopilot key "land_check_step_km" (off by default; added 30 Nov 2026 after run 045): sample the look-ahead
+        # line every this many km instead of at 4 points. At 4 points over 15 km the samples are 3.75 km apart and
+        # step over small islands and reefs such as the Western Rocks at Scilly.
+        sk = self.ap.get("land_check_step_km")
+        steps = max(4, int(math.ceil(km/sk))) if sk else 4
+        if self.land.land_ahead(lat, lon, hdg, km, steps=steps):
             return True
         for la, lo, r in self.geofences:
             for f in (0.25, 0.5, 0.75, 1.0):
