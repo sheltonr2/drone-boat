@@ -2,6 +2,13 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-01, 02:00 UTC (21:00 local 30 Nov): runs 045 and 045b queued (Scilly, Aug 2025)
+
+- Randolph: "yes" to the diagnostic and re-run; email checks for Liz are no longer needed.
+- Run 045 STARTED 20:17 local. Its diagnostic (six 044 voyages restarted 3-4 days before grounding, failures off, 30-minute track) reproduced all five B90/B groundings and the one arrival, with and without the new track land check (land_check_track, 4a0c4d7). The tracks: a steady easterly, about 10 m/s, Hs 1.5-2.5 m; the boat beats at 0.3-0.45 m/s through the water while tidal streams of 0.3-0.6 m/s and leeway carry it north onto the Western Rocks and St Agnes over 2-3 days.
+- Why the check did not catch it: the look-ahead line is sampled at 4 points over 15 km, 3.75 km apart, and steps over the rocks (from 49.81N 6.40W due north: clear at 4 points, blocked at 60). New option land_check_step_km (3abb4aa), off by default, regression bit-identical.
+- 045's B and B90 Monte Carlo runs (track check, coarse sampling) are running to about 23:30 local; run 045b (diagnostic with the fine check and fine+track, then B and B90 with both) is queued behind it, about 3.5 h.
+
 ## 2026-12-01, 01:30 UTC (20:30 local 30 Nov): run 044 finished and analysed
 
 - Run 044 FINISHED 20:05 local, 12 of 12 runs, no errors. collab/runs_044/analysis.py and .json; results in results/2026-11-30_*044*. No reply from John on #50 (still 91 comments, ours last) and no email from John or Liz.
