@@ -147,13 +147,22 @@ class Autopilot:
             hdg = b; self.tack = 1 if twa_direct > 0 else -1
         # land / geofence avoidance
         clear_km = self.ap["land_clearance_km"]
-        if self.blocked(s["lat"], s["lon"], hdg, clear_km):
+        # Track land check (autopilot key "land_check_track", off by default; added 30 Nov 2026 after run 044): also
+        # look for land along the track the boat would make good on a heading, i.e. the heading turned by the angle
+        # current, Stokes drift and leeway set it off its heading on the last step (cog - heading).
+        setoff = 0.0
+        if self.ap.get("land_check_track") and s.get("cog") is not None and s.get("sog", 0) > 0.05:
+            setoff = wrap180(s["cog"] - s["heading"])
+        def bad(h):
+            return self.blocked(s["lat"], s["lon"], h, clear_km) or \
+                (setoff != 0.0 and self.blocked(s["lat"], s["lon"], (h + setoff) % 360, clear_km))
+        if bad(hdg):
             found = False
             for off in range(15, 181, 15):
                 for sgn in (1, -1):
                     h2 = (hdg + sgn*off) % 360
                     if abs(wrap180(twd - h2)) < up*0.9: continue
-                    if not self.blocked(s["lat"], s["lon"], h2, clear_km):
+                    if not bad(h2):
                         hdg = h2; found = True; break
                 if found: break
             if not found:

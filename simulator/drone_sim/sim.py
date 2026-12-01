@@ -216,6 +216,7 @@ class Voyage:
             else:
                 nlat, nlon = st["lat"], st["lon"]
             st.update(stw=res["u"], sog=sog, heel=res["heel"])
+            if sog > 0.05: st["cog"] = math.degrees(math.atan2(ve, vn)) % 360   # read only by the track land check (off by default)
             st["distance_km"] += dist/1000
             for wk, wl in self.watch.items():
                 if abs(nlat - wl[0][0]) < 1.0 and abs(nlon - wl[0][1]) < 1.5:
