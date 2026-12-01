@@ -275,10 +275,32 @@ On Natural Earth the plan scored 81.6% (run 034). The plan's approach passes abo
 
 - **2021-2024 look as they did in 043.** On those four years B90 has 5 groundings in 1,000 against B's 15 (Scilly 3 against 9) and arrives within the noise of B (-0.8, -3.2 to +1.6, paired).
 - **2025 adds one bad spell at Scilly.** Boats launched 2-11 May 2025 reach the approach in mid-August, and on 17-19 August 2025 fourteen B90 boats sailed north onto the Isles of Scilly from the approach to its south (five B boats did the same). Ten of the fourteen had no failure at all and the rest only minor ones. Winds were moderate (14-16 m/s at most) and batteries above 80%. That is why B90 comes out level with B over five years: in 2025 alone B90 had 15 groundings against B's 7 (-3.6 points, -9.2 to +2.0).
-- **Why, most likely:** the simulated autopilot checks for land 15 km ahead along the boat's *heading*, not along its track over the ground. When current, waves and leeway set the boat sideways, it can be heading clear of Scilly while its track runs onto it. This is a gap in the autopilot (ours and the simulator's) rather than something B90 does wrong, and the real mission software should check the track over the ground and keep a wide fence round Scilly. Not yet proven: the next step is a short diagnostic run of those August 2025 days with an hourly track (heading, track and wind), then the same voyages with the land check on the track (a new simulator option, off by default).
+- **Why (runs 045 and 045b, 30 Nov-1 Dec):** a steady easterly of about 10 m/s blew for days. Beating into it, the boat makes 0.3-0.45 m/s through the water while tidal streams of 0.3-0.6 m/s and leeway carry it north onto the Western Rocks and St Agnes over 2-3 days. The autopilot looks 15 km ahead but tests only 4 points on that line, 3.75 km apart, which step over the rocks (from 49.81N 6.40W the line due north is clear at 4 points and blocked at 60), and it looks along its heading rather than its track. See *Autopilot land checks* below.
 - **Cornwall hold on the point** is unchanged with 2025 added: 0.3% aground, and 74% of boats picked up a week after arrival (B90).
 - **Late May** again matches May on arrivals with three times the storm exposure, so 1-20 May stays.
-- **Recommendation, for Randolph to decide:** hold off on choosing between B and B90 until the August 2025 check is done; the B90 recommendation rests on the Scilly margin, and this spell is the one case where it didn't help.
+- **Recommendation, for Randolph to decide:** superseded by *Autopilot land checks* below.
+
+**Autopilot land checks (runs 045 and 045b, 30 Nov-1 Dec 2026).** Two new simulator options, both off by default: check for land along the track the boat is making good, not only its heading (*track check*), and test the look-ahead line every 0.5 km instead of at 4 points (*fine check*). Six of the August 2025 voyages were restarted 3-4 days before they grounded, then B and B90 were re-run on 2021-2025 with the checks, paired with 044 on the same seeds. Analysis: [`collab/runs_045b/analysis.py`](../collab/runs_045b/analysis.py).
+
+| Restarted August 2025 voyages (5 grounded in 044, 1 arrived) | Still aground |
+|---|---|
+| 044 autopilot | 5 of 5 |
+| Track check only | 5 of 5 |
+| Fine check only | 4 of 5 |
+| **Fine and track checks** | **2 of 5** |
+
+| Rev F, 2021-2025, 1,250 voyages | Arrive (95% range) | Compared with 044 (paired) | Aground | Scilly, 2021-2024 / 2025 |
+|---|---|---|---|---|
+| B, 044 autopilot | 81.4% (79.2-83.5) | | 22 | 9 / 6 |
+| B, track check | 81.4% | +0.1 (-0.3 to +0.5) | 22 | 8 / 6 |
+| **B, fine and track checks** | **81.8%** (79.7-83.9) | **+0.5 (+0.1 to +1.0)** | **15** | **6 / 2** |
+| B90, 044 autopilot | 80.0% (77.8-82.2) | | 20 | 3 / 14 |
+| B90, track check | 80.1% | +0.1 (-0.2 to +0.4) | 18 | 3 / 12 |
+| **B90, fine and track checks** | **80.6%** (78.3-82.6) | **+0.6 (0.0 to +1.1)** | **12** | **4 / 5** |
+
+- **The two checks work together.** Neither alone does much; together they cut Scilly groundings roughly in half on both routes and add about half a point of arrivals. The two restarted boats that still ground do turn away, but only about 6 km off St Agnes, too late to claw off against 0.5 m/s of tide. A wider stand-off round Scilly would be the next thing to test.
+- **B90 no longer has a Scilly margin.** With the checks, B has 8 Scilly groundings and B90 9, and B arrives slightly more often (B90 - B -1.3, -3.5 to +0.8, paired; -1.0 on 2021-2024 alone). B90's lower total groundings (12 against 15) come from the Azores, not the approach.
+- **Recommendation, for Randolph to decide:** stay with plan B (the approach already adopted) and drop the B90 proposal. Put the fine and track land checks in the boat's mission software, and plan its route to keep well clear of Scilly in an easterly.
 
 ## Launch window on four years of weather (15 Nov 2026, runs 019a–c)
 

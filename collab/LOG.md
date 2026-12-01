@@ -2,6 +2,13 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-01, 12:50 UTC (07:50 local): runs 045 and 045b analysed
+
+- 045b FINISHED 05:56 local, no errors. collab/runs_045b/analysis.py and .json; docs/Launch_Plan.md (new section "Autopilot land checks"). No reply from John on #50 (still 91 comments, ours last) and no email from John.
+- Restarted Aug 2025 voyages still aground: 5/5 with the 044 autopilot, 5/5 track check only, 4/5 fine check only, 2/5 fine plus track.
+- Monte Carlo, 2021-2025, paired with 044: B with fine plus track 81.8% (+0.5, +0.1 to +1.0), Scilly groundings 15 to 8; B90 80.6% (+0.6, 0.0 to +1.1), Scilly 17 to 9. With the checks B90 - B is -1.3 (-3.5 to +0.8): B90 no longer has a Scilly margin.
+- Recommended (Randolph to decide): stay with plan B and drop the B90 proposal; put the fine and track land checks in the mission software; test a wider stand-off round Scilly next.
+
 ## 2026-12-01, 09:50 UTC (04:50 local): interim check of runs 045 and 045b
 
 - 045 FINISHED 23:56 local; 045b STARTED 23:57, B done 02:55, B90 at 750/1250 (about 06:00 finish; the fine check is slower).
