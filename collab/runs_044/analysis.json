@@ -1,0 +1,517 @@
+{
+ "east": {
+  "B": {
+   "n": 1250,
+   "arrive": [
+    81.4,
+    79.2,
+    83.5
+   ],
+   "aground": 1.8,
+   "groundings": {
+    "Isles of Scilly / west of Land's End": 15,
+    "Azores": 5,
+    "Newfoundland": 1,
+    "Lizard peninsula": 1
+   },
+   "days_median": 116.36,
+   "storm_p_any": 0.0407,
+   "by_year": {
+    "2021": {
+     "n": 250,
+     "arrive": 78.4
+    },
+    "2022": {
+     "n": 250,
+     "arrive": 82.0
+    },
+    "2023": {
+     "n": 250,
+     "arrive": 81.6
+    },
+    "2024": {
+     "n": 250,
+     "arrive": 84.8
+    },
+    "2025": {
+     "n": 250,
+     "arrive": 80.0
+    }
+   }
+  },
+  "B90": {
+   "n": 1250,
+   "arrive": [
+    80.0,
+    77.8,
+    82.2
+   ],
+   "aground": 1.6,
+   "groundings": {
+    "Isles of Scilly / west of Land's End": 17,
+    "Azores": 2,
+    "Lizard peninsula": 1
+   },
+   "days_median": 117.51,
+   "storm_p_any": 0.0411,
+   "vs_twin": [
+    -1.4,
+    -3.7,
+    0.7
+   ],
+   "by_year": {
+    "2021": {
+     "n": 250,
+     "arrive": 78.4
+    },
+    "2022": {
+     "n": 250,
+     "arrive": 80.0
+    },
+    "2023": {
+     "n": 250,
+     "arrive": 81.6
+    },
+    "2024": {
+     "n": 250,
+     "arrive": 83.6
+    },
+    "2025": {
+     "n": 250,
+     "arrive": 76.4
+    }
+   }
+  },
+  "B90_latemay": {
+   "n": 1250,
+   "arrive": [
+    82.3,
+    80.2,
+    84.4
+   ],
+   "aground": 0.6,
+   "groundings": {
+    "Devon / Dorset": 3,
+    "Lizard peninsula": 2,
+    "US coast (Hatteras to New Jersey)": 1,
+    "Azores": 1,
+    "Manacles to Falmouth": 1
+   },
+   "days_median": 114.1,
+   "storm_p_any": 0.1228,
+   "twin_arrive": [
+    80.0,
+    77.8,
+    82.2
+   ],
+   "by_year": {
+    "2021": {
+     "n": 250,
+     "arrive": 81.6
+    },
+    "2022": {
+     "n": 250,
+     "arrive": 80.0
+    },
+    "2023": {
+     "n": 250,
+     "arrive": 82.4
+    },
+    "2024": {
+     "n": 250,
+     "arrive": 81.6
+    },
+    "2025": {
+     "n": 250,
+     "arrive": 86.0
+    }
+   }
+  }
+ },
+ "cornwall": {
+  "lizard_deep_on_point": {
+   "percent": {
+    "at_sea_timeout": 85.8,
+    "lost": 13.9,
+    "aground": 0.3
+   },
+   "afloat": {
+    "1": 98.9,
+    "3": 97.0,
+    "7": 92.0,
+    "14": 85.8
+   },
+   "groundings": {
+    "Lizard peninsula": 2
+   },
+   "end_km_from_pickup": {
+    "median": 10.8,
+    "p90": 49.7
+   },
+   "max_km_from_pickup": {
+    "median": 29.9,
+    "p90": 69.1
+   },
+   "days_to_aground": {
+    "p10": 4.9,
+    "median": 14.0,
+    "p90": 14.0
+   }
+  },
+  "pickup_B90": {
+   "1": 79.1,
+   "3": 77.6,
+   "7": 73.6
+  }
+ },
+ "mindelo": {
+  "nov__ESE30": {
+   "n": 1250,
+   "arrive": [
+    88.3,
+    86.6,
+    90.0
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 81.71,
+   "storm_p_any": 0.0032,
+   "by_winter": {
+    "2021-22": {
+     "n": 250,
+     "arrive": 92.0
+    },
+    "2022-23": {
+     "n": 250,
+     "arrive": 92.0
+    },
+    "2023-24": {
+     "n": 250,
+     "arrive": 86.0
+    },
+    "2024-25": {
+     "n": 250,
+     "arrive": 86.4
+    },
+    "2025-26": {
+     "n": 250,
+     "arrive": 85.2
+    }
+   }
+  },
+  "nov__ESE30_by_day119": {
+   "arrive": [
+    84.2,
+    82.2,
+    86.2
+   ],
+   "late": 4.1,
+   "by_winter": {
+    "2021-22": {
+     "n": 250,
+     "arrive": 88.4
+    },
+    "2022-23": {
+     "n": 250,
+     "arrive": 89.6
+    },
+    "2023-24": {
+     "n": 250,
+     "arrive": 80.8
+    },
+    "2024-25": {
+     "n": 250,
+     "arrive": 79.6
+    },
+    "2025-26": {
+     "n": 250,
+     "arrive": 82.8
+    }
+   }
+  },
+  "dec__ESE30": {
+   "n": 1250,
+   "arrive": [
+    84.9,
+    82.8,
+    86.8
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 86.72,
+   "storm_p_any": 0.0026,
+   "by_winter": {
+    "2021-22": {
+     "n": 250,
+     "arrive": 86.0
+    },
+    "2022-23": {
+     "n": 250,
+     "arrive": 88.0
+    },
+    "2023-24": {
+     "n": 250,
+     "arrive": 83.6
+    },
+    "2024-25": {
+     "n": 250,
+     "arrive": 79.2
+    },
+    "2025-26": {
+     "n": 250,
+     "arrive": 87.6
+    }
+   }
+  },
+  "dec__ESE30_by_day119": {
+   "arrive": [
+    82.6,
+    80.5,
+    84.7
+   ],
+   "late": 2.2,
+   "by_winter": {
+    "2021-22": {
+     "n": 250,
+     "arrive": 84.4
+    },
+    "2022-23": {
+     "n": 250,
+     "arrive": 84.8
+    },
+    "2023-24": {
+     "n": 250,
+     "arrive": 80.8
+    },
+    "2024-25": {
+     "n": 250,
+     "arrive": 76.8
+    },
+    "2025-26": {
+     "n": 250,
+     "arrive": 86.4
+    }
+   }
+  },
+  "jan__ESE30_cap119": {
+   "n": 1250,
+   "arrive": [
+    81.1,
+    79.0,
+    83.3
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 74.43,
+   "storm_p_any": 0.0001,
+   "by_winter": {
+    "2021-22": {
+     "n": 250,
+     "arrive": 84.0
+    },
+    "2022-23": {
+     "n": 250,
+     "arrive": 71.2
+    },
+    "2023-24": {
+     "n": 250,
+     "arrive": 77.2
+    },
+    "2024-25": {
+     "n": 250,
+     "arrive": 88.8
+    },
+    "2025-26": {
+     "n": 250,
+     "arrive": 84.4
+    }
+   }
+  },
+  "nov__anegada_N45": {
+   "n": 1250,
+   "arrive": [
+    79.5,
+    77.2,
+    81.7
+   ],
+   "aground": 0.0,
+   "groundings": {},
+   "days_median": 83.95,
+   "storm_p_any": 0.0053,
+   "by_winter": {
+    "2021-22": {
+     "n": 250,
+     "arrive": 91.6
+    },
+    "2022-23": {
+     "n": 250,
+     "arrive": 88.0
+    },
+    "2023-24": {
+     "n": 250,
+     "arrive": 62.4
+    },
+    "2024-25": {
+     "n": 250,
+     "arrive": 78.8
+    },
+    "2025-26": {
+     "n": 250,
+     "arrive": 76.8
+    }
+   }
+  }
+ },
+ "holds": {
+  "norman_offing_on_point": {
+   "percent": {
+    "at_sea_timeout": 60.2,
+    "aground": 29.1,
+    "lost": 10.7
+   },
+   "afloat": {
+    "1": 99.2,
+    "3": 96.2,
+    "7": 80.5,
+    "14": 60.2
+   },
+   "groundings": {
+    "St Thomas": 99,
+    "St John": 55,
+    "Culebra / Vieques": 23,
+    "Jost Van Dyke": 3,
+    "St Croix": 2
+   },
+   "end_km_from_pickup": {
+    "median": 29.0,
+    "p90": 75.8
+   },
+   "max_km_from_pickup": {
+    "median": 31.4,
+    "p90": 77.3
+   },
+   "days_to_aground": {
+    "p10": 3.3,
+    "median": 7.2,
+    "p90": 11.9
+   }
+  },
+  "norman_offing_ESE30": {
+   "percent": {
+    "at_sea_timeout": 77.1,
+    "lost": 9.9,
+    "aground": 13.0
+   },
+   "afloat": {
+    "1": 99.8,
+    "3": 98.2,
+    "7": 91.4,
+    "14": 77.1
+   },
+   "groundings": {
+    "St Thomas": 26,
+    "St John": 24,
+    "St Croix": 16,
+    "Culebra / Vieques": 8,
+    "Norman / Peter Islands": 4,
+    "Jost Van Dyke": 2,
+    "Cooper / Salt / Ginger": 1
+   },
+   "end_km_from_pickup": {
+    "median": 28.9,
+    "p90": 63.9
+   },
+   "max_km_from_pickup": {
+    "median": 32.7,
+    "p90": 70.8
+   },
+   "days_to_aground": {
+    "p10": 5.2,
+    "median": 9.4,
+    "p90": 12.7
+   }
+  },
+  "anegada_west_on_point": {
+   "percent": {
+    "at_sea_timeout": 77.4,
+    "aground": 8.8,
+    "lost": 13.8
+   },
+   "afloat": {
+    "1": 98.7,
+    "3": 95.5,
+    "7": 88.8,
+    "14": 77.4
+   },
+   "groundings": {
+    "Anegada / Horseshoe Reef": 14,
+    "Virgin Gorda": 12,
+    "Tortola": 10,
+    "St John": 8,
+    "Jost Van Dyke": 6,
+    "St Thomas": 5
+   },
+   "end_km_from_pickup": {
+    "median": 17.1,
+    "p90": 57.9
+   },
+   "max_km_from_pickup": {
+    "median": 29.4,
+    "p90": 60.7
+   },
+   "days_to_aground": {
+    "p10": 2.5,
+    "median": 7.1,
+    "p90": 12.8
+   }
+  },
+  "anegada_west_N45": {
+   "percent": {
+    "at_sea_timeout": 87.7,
+    "lost": 12.3
+   },
+   "afloat": {
+    "1": 98.7,
+    "3": 97.1,
+    "7": 93.6,
+    "14": 87.7
+   },
+   "groundings": {},
+   "end_km_from_pickup": {
+    "median": 57.6,
+    "p90": 178.4
+   },
+   "max_km_from_pickup": {
+    "median": 71.8,
+    "p90": 179.5
+   },
+   "days_to_aground": null
+  }
+ },
+ "pickup": {
+  "norman_offing_on_point": {
+   "1": 87.6,
+   "3": 84.9,
+   "7": 71.1
+  },
+  "norman_offing_ESE30": {
+   "1": 88.1,
+   "3": 86.7,
+   "7": 80.7
+  },
+  "anegada_west_on_point": {
+   "1": 78.5,
+   "3": 75.9,
+   "7": 70.6
+  },
+  "anegada_west_N45": {
+   "1": 78.5,
+   "3": 77.2,
+   "7": 74.4
+  }
+ },
+ "arrival_used": {
+  "norman_offing": 88.3,
+  "anegada_west": 79.5
+ }
+}

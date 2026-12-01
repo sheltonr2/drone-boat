@@ -1,0 +1,44 @@
+{
+ "radius_km": 200.0,
+ "table": {
+  "01": {
+   "voyages": 1009,
+   "seasons": 35,
+   "p_any": 0.0001,
+   "p_TS": 0.0001,
+   "p_C1-2": 0.0,
+   "p_C3-5": 0.0,
+   "ci95_any": [
+    0.0,
+    0.0002
+   ],
+   "seasons_with_any": 2
+  },
+  "02": {
+   "voyages": 241,
+   "seasons": 35,
+   "p_any": 0.0,
+   "p_TS": 0.0,
+   "p_C1-2": 0.0,
+   "p_C3-5": 0.0,
+   "ci95_any": [
+    0.0,
+    0.0
+   ],
+   "seasons_with_any": 0
+  },
+  "all": {
+   "voyages": 1250,
+   "seasons": 35,
+   "p_any": 0.0001,
+   "p_TS": 0.0001,
+   "p_C1-2": 0.0,
+   "p_C3-5": 0.0,
+   "ci95_any": [
+    0.0,
+    0.0002
+   ],
+   "seasons_with_any": 2
+  }
+ }
+}

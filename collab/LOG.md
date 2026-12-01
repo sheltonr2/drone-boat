@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-01, 01:30 UTC (20:30 local 30 Nov): run 044 finished and analysed
+
+- Run 044 FINISHED 20:05 local, 12 of 12 runs, no errors. collab/runs_044/analysis.py and .json; results in results/2026-11-30_*044*. No reply from John on #50 (still 91 comments, ours last) and no email from John or Liz.
+- Eastbound, 2021-2025: B 81.4%, B90 80.0% (B90 - B -1.4, -3.7 to +0.7, paired), late May 82.3% with 12.3% storm exposure; Cornwall hold on the point 0.3% aground. On 2021-2024 B90 still has a third of B's groundings (5 against 15), but on 17-19 Aug 2025 fourteen B90 boats (five B boats) sailed north onto Scilly from the approach, most with no failure, in winds of 14-16 m/s at most. Likely cause: the autopilot's land check looks along the heading, not the track over the ground. Proposed: an hourly diagnostic run of those days, then a land check on the track (new simulator option, off by default) and a re-run of B and B90. Needs Randolph's go-ahead; B vs B90 on hold until then. docs/Launch_Plan.md.
+- East-west, five winters: Mindelo 15 Nov-10 Dec to Norman ESE30 88.3% (84.2% within 119 days); 11 Dec-10 Jan 84.9% (82.6%); 11 Jan-5 Feb capped at 119 days 81.1%, the most variable by winter (71-89%). Holds 2022-2026: Norman ESE30 13.0% aground, pickup 87/81% at 3/7 days; on the point 29.1%; Anegada W 8.8%, N45 0%. The BVI recommendation (Norman ESE30, leave 15 Nov-10 Dec) stands. docs/East_West_Study.md section 13.
+
 ## 2026-11-30, 14:25 UTC (09:25 local): PC back on, run 044 running
 
 - Randolph said the PC is back on and to get things running. Queue idle on arrival. No reply from John on #50 (still 91 comments, ours last) and no email from John or Liz.

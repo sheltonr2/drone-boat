@@ -264,6 +264,22 @@ On Natural Earth the plan scored 81.6% (run 034). The plan's approach passes abo
 - **The 90 km approach holds up.** On Rev F it cuts the groundings from 1.2% to 0.4% (3 at Scilly against 6). Its launch windows come out as B's did in 043a: April a little lower, and late May as good but with three times the storm exposure. The 70 km drop is a little worse (-2.1, within the noise), so it stays only a fallback for a rough Gulf Stream edge on launch day.
 - The recommendation stands: B90, launched 1-20 May from the 45 km drop.
 
+**Five years of weather (run 044, 30 Nov 2026).** The same plans on Rev F with 2025 added (launches 2021-2025, 1,250 voyages each; B90 paired with B on the same seeds). Analysis: [`collab/runs_044/analysis.py`](../collab/runs_044/analysis.py).
+
+| Run 044, Rev F, 2021-2025 | Arrive (95% range) | Compared with | Aground | By year 2021 / 22 / 23 / 24 / 25 | Median days | Storm within 200 km |
+|---|---|---|---|---|---|---|
+| Plan B | 81.4% (79.2-83.5) | | 1.8% (Scilly 15) | 78 / 82 / 82 / 85 / 80 | 116.4 | 4.1% |
+| B90 | 80.0% (77.8-82.2) | B: -1.4 (-3.7 to +0.7), paired | 1.6% (Scilly 17) | 78 / 80 / 82 / 84 / **76** | 117.5 | 4.1% |
+| B90, launched 21 May-15 Jun | 82.3% (80.2-84.4) | B90 in May: 80.0% | 0.6% | 82 / 80 / 82 / 82 / 86 | 114.1 | **12.3%** |
+| Cornwall hold on the point, 14 days | | 043a (Rev E3, 4 years): 0.4% aground | 0.3% | afloat after 1 / 3 / 7 days: 99 / 97 / 92% | | |
+
+- **2021-2024 look as they did in 043.** On those four years B90 has 5 groundings in 1,000 against B's 15 (Scilly 3 against 9) and arrives within the noise of B (-0.8, -3.2 to +1.6, paired).
+- **2025 adds one bad spell at Scilly.** Boats launched 2-11 May 2025 reach the approach in mid-August, and on 17-19 August 2025 fourteen B90 boats sailed north onto the Isles of Scilly from the approach to its south (five B boats did the same). Ten of the fourteen had no failure at all and the rest only minor ones. Winds were moderate (14-16 m/s at most) and batteries above 80%. That is why B90 comes out level with B over five years: in 2025 alone B90 had 15 groundings against B's 7 (-3.6 points, -9.2 to +2.0).
+- **Why, most likely:** the simulated autopilot checks for land 15 km ahead along the boat's *heading*, not along its track over the ground. When current, waves and leeway set the boat sideways, it can be heading clear of Scilly while its track runs onto it. This is a gap in the autopilot (ours and the simulator's) rather than something B90 does wrong, and the real mission software should check the track over the ground and keep a wide fence round Scilly. Not yet proven: the next step is a short diagnostic run of those August 2025 days with an hourly track (heading, track and wind), then the same voyages with the land check on the track (a new simulator option, off by default).
+- **Cornwall hold on the point** is unchanged with 2025 added: 0.3% aground, and 74% of boats picked up a week after arrival (B90).
+- **Late May** again matches May on arrivals with three times the storm exposure, so 1-20 May stays.
+- **Recommendation, for Randolph to decide:** hold off on choosing between B and B90 until the August 2025 check is done; the B90 recommendation rests on the Scilly margin, and this spell is the one case where it didn't help.
+
 ## Launch window on four years of weather (15 Nov 2026, runs 019a–c)
 
 Rev E1, 45 km off Hatteras → Cornwall, 500 voyages per window on 2021–2024 weather. The same seeds were used in each window, so the differences are paired. Analysis: [`window_analysis.py`](data/window_analysis.py).

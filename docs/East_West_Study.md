@@ -317,6 +317,26 @@ No crossing went aground on the way in to any point. A dead boat at any point dr
 - **Mindelo 15 Nov-10 Dec on Rev F:** 89.0% (87.0-91.0) reach the Norman offing's holding point in a median 83 days, and 83.0% (80.6-85.5) reach Anegada W's. None went aground on the way, and storm exposure was 0.4-0.5%.
 - **Recommendation, for Randolph to decide (replaces the one above):** hold 30 km ESE of the Norman offing (18.07N 64.32W) and leave Mindelo between 15 Nov and 10 Dec. Keep Anegada W, held 45 km north, as the alternative for a pickup that may slip past a week.
 
+**Five winters, and the January window (run 044, 30 Nov 2026).** Rev F, v2 coasts, 1,250 crossings per window, 625 holds per point. Crossings to the holding points: 2021-22 to 2025-26 winters (the 11 Jan-5 Feb window runs January 2022-2026 and is capped at 119 days, because the weather data ends each June). Holds: February-April 2022-2026. P(pickup) uses the 15 Nov-10 Dec crossing to each holding point (88.3% Norman ESE30, 79.5% Anegada N45). Analysis: [`collab/runs_044/analysis.py`](../collab/runs_044/analysis.py).
+
+| Mindelo to Norman ESE30 | Arrive (95% range) | Arrive within 119 days | By winter 21-22 / 22-23 / 23-24 / 24-25 / 25-26 (within 119 days) | Median days |
+|---|---|---|---|---|
+| **15 Nov-10 Dec** | **88.3%** (86.6-90.0) | **84.2%** (82.2-86.2) | 88 / 90 / 81 / 80 / 83 | 82 |
+| 11 Dec-10 Jan | 84.9% (82.8-86.8) | 82.6% (80.5-84.7) | 84 / 85 / 81 / 77 / 86 | 87 |
+| 11 Jan-5 Feb (capped at 119 days) | | 81.1% (79.0-83.3) | 84 / **71** / 77 / 89 / 84 | 74 |
+| 15 Nov-10 Dec to Anegada N45 | 79.5% (77.2-81.7) | | 92 / 88 / **62** / 79 / 77 | 84 |
+
+| 14 days station-keeping, 2022-2026 | Aground | Afloat and with us after 3 / 7 / 14 days | Ends from the pickup point, median (p90) | Pickup 3 / 7 days after arrival |
+|---|---|---|---|---|
+| Norman offing, on the point | 29.1% | 96 / 81 / 60% | 29 (76) km | 85 / 71% |
+| **Norman offing, 30 km ESE** | **13.0%** | **98 / 91** / 77% | 29 (64) km | **87 / 81%** |
+| Anegada W, on the point | 8.8% | 96 / 89 / 77% | 17 (58) km | 76 / 71% |
+| Anegada W, 45 km N | 0% | 97 / 94 / 88% | 58 (178) km | 77 / 74% |
+
+- **The January window is no better.** Crossings are shorter (median 74 days) but fewer arrive within the 119 days the data allows (81.1% against 84.2% for 15 Nov-10 Dec on the same rule), and it swings most from winter to winter (71-89%). The years are the same winters but not the same seeds, so the comparison is unpaired.
+- **15 Nov-10 Dec stays the best window** on five winters, and **30 km ESE of the Norman offing stays the best hold**: 13.0% aground in two weeks (11.8% on four winters), with 87% / 81% picked up 3 / 7 days after arrival. Anegada W held 45 km north still never goes aground, but its crossing is lower (79.5%, with one poor winter, 2023-24) and the boat ends up far out.
+- The recommendation above stands, with five winters behind it.
+
 ## 8. Earlier questions (14 Nov)
 
 1. **Is westbound a second option or a candidate for the first attempt?** The answer decides how much of the build plan's test schedule should cover downwind sailing and weed.
