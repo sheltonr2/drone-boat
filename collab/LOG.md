@@ -2,6 +2,11 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-13, 01:10 UTC (20:10 local 12 Dec): asked John's team to meet
+
+- Still no reply from John's team on #50 (last comment ours, 29 Nov) or to Randolph's 23 Nov email.
+- At Randolph's request, emailed John (not posted on #50, which needs the PC link): thanks for the work, the gaps in communication since 23 Nov, a request to meet for a drink at a bar of his choosing before 29 Dec, a reply asked for by Wed 16 Dec; without one, we carry on with the plan on our own.
+
 ## 2026-12-01, 12:50 UTC (07:50 local): runs 045 and 045b analysed
 
 - 045b FINISHED 05:56 local, no errors. collab/runs_045b/analysis.py and .json; docs/Launch_Plan.md (new section "Autopilot land checks"). No reply from John on #50 (still 91 comments, ours last) and no email from John.
