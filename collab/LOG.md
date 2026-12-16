@@ -2,6 +2,11 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-16, 23:40 UTC (18:40 local): John replied to the meeting request
+
+- John replied on 14 Dec: sorry for the silence, his team is still in. He offered a big push while his team had a fresh Claude allowance (that day), and asked for the science payload request, the 043d results and the 044/045 work (land check gap at Scilly, Cornwall approach), on #50 or by email. On meeting: he'll follow up with dates and times; none had come by the 16 Dec deadline.
+- Couldn't read #50 this time (GitHub not reachable from this session). Nothing sent to John; waiting on Randolph.
+
 ## 2026-12-13, 01:10 UTC (20:10 local 12 Dec): asked John's team to meet
 
 - Still no reply from John's team on #50 (last comment ours, 29 Nov) or to Randolph's 23 Nov email.
