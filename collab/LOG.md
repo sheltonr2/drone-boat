@@ -2,6 +2,15 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-22, 01:00 UTC (20:00 local 21 Dec): full design and plan review
+
+- At Randolph's request, reviewed hull, structure, physics, simulator, routing, power and software. Report is a private doc of Randolph's; scripts and output in collab/review_2026-12-21/. No design, plan or simulator change made.
+- Hull, stability (also with the wing flooded or lost) and structure hand checks hold up.
+- Main findings: autopilot power 1.1 W against 2-2.5 W published for an older Pixhawk setup (80 paired synthetic voyages: SAFE in 8% of boats as modelled, 71% at 2.25 W plus the light and limp-home standby; arrivals 81% to 75%); power plan sleeps the autopilot but steering needs it on; the 49.70N 5.20W hold lies on the line between the Scilly and Casquets traffic lanes (1968 IMO text, check the current chart); no land check above 20 m/s; 42N 48W is not always clear of ice; near-land hazards act to 60 km, not 100; nav light and limp-home standby missing from the budget; comms rate still credits the removed D-cell; sea-temperature boss at 150 mm cannot fit a transom with about 47 mm immersed; camera direction contradicts between docs and part files; Executive Summary and a Build Plan fail-safe line out of date.
+- With no untested credits (historical rates), arrivals 64% and still reporting 20%, against 81% and 51% (80 synthetic voyages each).
+- Answers for John's team: about 5% of plan B voyages go east of 4.6W before the end, and 28% of 14-day holds do; grounding is tested every 60 m between positions on the detailed coasts; the look-ahead is not cut at the waypoint. Not posted.
+- PC runs proposed, waiting on Randolph's go-ahead.
+
 ## 2026-12-21, 23:15 UTC (18:15 local): EIM1 post on #50; John's team is back
 
 - Posted collab/post_2026-12-20_eim1.md on #50 at Randolph's request (issuecomment-7929857791).

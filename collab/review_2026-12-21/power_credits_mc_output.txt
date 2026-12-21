@@ -1,0 +1,8 @@
+base 80 arrive 81.2% reporting 51.2% SAFE 7.5% {'arrived_reporting': 41, 'arrived_tracked': 24, 'lost': 11, 'at_sea_timeout': 3, 'arrived_silent': 1} in/out Wh/d 63/27
+load 80 arrive 81.2% reporting 50.0% SAFE 11.2% {'arrived_reporting': 40, 'arrived_tracked': 25, 'lost': 11, 'at_sea_timeout': 3, 'arrived_silent': 1} in/out Wh/d 63/31
+av25 80 arrive 75.0% reporting 45.0% SAFE 71.2% {'lost': 15, 'arrived_reporting': 36, 'arrived_tracked': 24, 'at_sea_timeout': 5} in/out Wh/d 62/50
+av25s 80 arrive 71.2% reporting 41.2% SAFE 75.0% {'lost': 19, 'arrived_reporting': 33, 'arrived_tracked': 24, 'at_sea_timeout': 4} in/out Wh/d 52/48
+nodcell 80 arrive 81.2% reporting 50.0% SAFE 7.5% {'arrived_reporting': 40, 'arrived_tracked': 25, 'lost': 11, 'at_sea_timeout': 3, 'arrived_silent': 1} in/out Wh/d 63/27
+historical 80 arrive 71.2% reporting 37.5% SAFE 6.2% {'arrived_reporting': 30, 'arrived_tracked': 27, 'lost': 15, 'at_sea_timeout': 4, 'arrived_silent': 3, 'arrived_adrift': 1} in/out Wh/d 56/24
+nocredit 80 arrive 63.8% reporting 20.0% SAFE 17.5% {'at_sea_timeout': 12, 'arrived_reporting': 16, 'arrived_tracked': 35, 'lost': 12, 'arrived_adrift': 3, 'arrived_silent': 2} in/out Wh/d 50/22
+s 2004.9585387706757
