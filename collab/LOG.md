@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-21, 23:15 UTC (18:15 local): EIM1 post on #50; John's team is back
+
+- Posted collab/post_2026-12-20_eim1.md on #50 at Randolph's request (issuecomment-7929857791).
+- John's team has posted since 14 Dec (their model, not our simulator): science ranking (barometer with a baffled static port first, then SST, IMU waves, camera survey; hydrophone only if simple; no AIS as science). Approach study, 260 voyages a case: plan B 83.5% reach the hold, 15 aground; old plan 78.8%, 25; B90 78.1%, 19. Core payload free if faired; a proud hydrophone costs 100 to 67 finishes of 230. They suggest a land check in hours to land, shedding science by date, and matched failure draws.
+- Open questions from them: do our boats drift past the hold and up-Channel; where is the sea-temperature boss (150 mm below the waterline against a 106 mm draught); is our grounding test made between positions; does our look-ahead keep firing past the next waypoint. Not answered yet.
+
 ## 2026-12-16, 23:40 UTC (18:40 local): John replied to the meeting request
 
 - John replied on 14 Dec: sorry for the silence, his team is still in. He offered a big push while his team had a fresh Claude allowance (that day), and asked for the science payload request, the 043d results and the 044/045 work (land check gap at Scilly, Cornwall approach), on #50 or by email. On meeting: he'll follow up with dates and times; none had come by the 16 Dec deadline.
