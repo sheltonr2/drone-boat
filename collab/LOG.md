@@ -2,6 +2,16 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-22, 11:45 UTC (06:45 local): simulator and documents corrected; run 046 started
+
+- Randolph approved both: fix the simulator and the out-of-date documents, then queue the corrected plan B runs.
+- Simulator, all off by default, 50 regression fingerprints identical (`collab/regress.py`): `autopilot.storm_land_check`, `autopilot.land_check_hours`, `power.nav_light_w`, `power.limp_standby_w`, `power.panel_shading`, `model_options.foil_fouling`, `model_options.near_land_inclusive`. The loader now accepts Rev F files (no change to any saved design). Storm headings at land: 70 to 8 of 1,332 test positions; the other 8 have no clear heading.
+- Assumed, to be measured: the panels lose twice the share of area that is shaded.
+- Documents: Executive Summary and README rewritten for Rev F; Build Plan, Launch Plan, route, failure-rate and science notes corrected. The camera faces aft in the source, drawings (D00, D01, D07, D23, D24) and 3D model; no printed part changed. No plan decision changed; designs/revF_design.json is untouched.
+- Small mismatch seen, not fixed: D07 draws the main GPS aft of the stern post, the 3D model has it forward.
+- Trial on made-up weather, 60 paired voyages a case (collab/runs_046/trial_synthetic_output.txt; too few to compare small differences): Rev F as before 75% arrive, 8% reach SAFE; corrected 72%, 20%; autopilot at 2.25 W 60%, 77%; no untested credits 45%, 27%; wider Scilly pass 67%, 28%; 12 h look-ahead 72%, 20%.
+- Run 046 STARTED 06:32 local: five runs of 1,250 voyages (corrected; autopilot 2.25 W; no untested credits; approach 60-70 km south of Scilly; 12 h land look-ahead). About 11-15 h.
+
 ## 2026-12-22, 01:00 UTC (20:00 local 21 Dec): full design and plan review
 
 - At Randolph's request, reviewed hull, structure, physics, simulator, routing, power and software. Report is a private doc of Randolph's; scripts and output in collab/review_2026-12-21/. No design, plan or simulator change made.

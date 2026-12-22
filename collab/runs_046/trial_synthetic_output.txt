@@ -1,0 +1,7 @@
+revF 60 arrive 75% SAFE 8% {'arrived_tracked': 22, 'arrived_reporting': 23, 'at_sea_timeout': 4, 'lost': 6, 'arrived_silent': 5} days 167 Wh/d in/out 63/27
+corrected 60 arrive 72% SAFE 20% {'arrived_tracked': 20, 'arrived_reporting': 23, 'at_sea_timeout': 5, 'lost': 8, 'arrived_silent': 3, 'arrived_adrift': 1} days 167 Wh/d in/out 59/31
+ap225 60 arrive 60% SAFE 77% {'arrived_tracked': 18, 'arrived_reporting': 18, 'arrived_silent': 4, 'at_sea_timeout': 6, 'lost': 13, 'arrived_adrift': 1} days 174 Wh/d in/out 58/49
+nocredit 60 arrive 45% SAFE 27% {'arrived_tracked': 15, 'arrived_reporting': 12, 'arrived_silent': 4, 'at_sea_timeout': 14, 'lost': 13, 'arrived_adrift': 2} days 176 Wh/d in/out 50/26
+wide 60 arrive 67% SAFE 28% {'arrived_tracked': 18, 'arrived_reporting': 22, 'lost': 14, 'at_sea_timeout': 3, 'arrived_silent': 2, 'arrived_adrift': 1} days 171 Wh/d in/out 58/31
+hours12 60 arrive 72% SAFE 20% {'arrived_tracked': 20, 'arrived_reporting': 23, 'at_sea_timeout': 5, 'lost': 8, 'arrived_silent': 3, 'arrived_adrift': 1} days 167 Wh/d in/out 59/31
+s 2560.084737300873
