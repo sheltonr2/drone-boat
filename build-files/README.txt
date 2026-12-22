@@ -156,3 +156,8 @@ Rev F (2026-11-27)  docs/Design_RevF.md  -  daily photo by satellite
   The nav-light cable W3 becomes a 6-core carrying the light and the camera; the camera gets its own 5 V load switch.
   Sheets changed: D00, D01, D07, D30; new parts sheet D24 (P29; P28 shares D23 with P27). BOM about +$127. Mass about +0.18 kg.
   Hull, rig, foils and templates unchanged (the template PDF still carries the Rev E3 title block).
+
+Correction, 2026-12-22  -  the camera faces AFT
+  The drawings, part notes and 3D model had the camera pod forward of the stern post, looking at the wing. It goes on the aft side,
+  looking aft (docs/Design_RevF.md). P28 is the same part turned 180 degrees on the post, so no STL changed: nothing to reprint.
+  Sheets changed: D00, D01, D07, D23, D24.

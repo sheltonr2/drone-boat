@@ -515,11 +515,11 @@ FIT_SOCKETS = [12.2, 16.2, 20.4]                                        # horizo
 # ---------------------------------------------------------------- Rev F camera
 @part("P28", "Camera pod clamp", 1, "ASA, 5 walls, 40% infill",
       ["Rev F: clamps the stern post at z 472-522, just above the radar reflector and below the GPS platform P05.",
-       "The flat front face carries housing P29: two M3 heat-set inserts (D4.0 holes), M3 x 10 316 screws from inside P29.",
+       "The flat face points AFT on the boat (ears forward) and carries housing P29: two M3 heat-set inserts (D4.0 holes), M3 x 10 316 screws from inside P29.",
        "Camera cable (4-core: 5 V switched, GND, UART TX/RX) runs from P29 through the D5.5 hole into the post through a",
        "6 mm hole drilled in the tube at z 487, then down the post with the nav-light and GPS cables. Pot the hole round the cable.",
        "Squeeze the slot closed with an M4 bolt through the ears. Print collar-down."],
-      {"Collar": "OD32, ID20.3 x 50", "Front face": "48 wide x 50 high, 34 forward of the post axis", "Inserts": "2 x D4.0, 14 off centre at z 25",
+      {"Collar": "OD32, ID20.3 x 50", "Flat face": "48 wide x 50 high, 34 aft of the post axis", "Inserts": "2 x D4.0, 14 off centre at z 25",
        "Cable hole": "D5.5 at z 15"})
 def p28():
     C = D.CAMERA
@@ -535,7 +535,7 @@ def p28():
     return diff(solid, bore, slit, bolt, cable, *ins), ((-C['plate_x'] - 1, 31), (-25, 25), (0, C['collar_h']))
 
 @part("P29", "Camera housing with window seat and hood", 1, "ASA, 5 walls, 100% infill on the floor",
-      ["Rev F: a cup printed floor-down; on the boat its axis points forward and its floor bolts to P28 (2 x M3, D3.4 holes).",
+      ["Rev F: a cup printed floor-down; on the boat its axis points aft and its floor bolts to P28 (2 x M3, D3.4 holes).",
        "The camera board (XIAO ESP32S3 Sense, 21 x 17.5 mm, with its OV3660 camera and microSD card) bonds with silicone to",
        "the 10 deg wedge on the floor, so the camera looks 10 deg below the horizon. Cable through the D5.5 hole, potted.",
        "Window: 40 x 3 mm borosilicate disc (sapphire if the budget allows: it shrugs off salt-crystal scratches), bedded in",

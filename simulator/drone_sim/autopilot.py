@@ -96,6 +96,24 @@ class Autopilot:
                 if haversine_km(p[0], p[1], la, lo) < r: return True
         return False
 
+    def _land_test(self, s, wp_km):
+        """The land test for a heading, shared by the normal and storm rules: look along the heading and, with
+        "land_check_track", along the track made good. "land_check_hours" (off by default; added 22 Dec 2026, John's
+        team's suggestion) lengthens the track look-ahead to that many hours at the speed over the ground, but never
+        past the current waypoint, so a coast behind the holding point does not turn the boat away."""
+        clear_km = self.ap["land_clearance_km"]; setoff = 0.0; track_km = clear_km
+        moving = s.get("cog") is not None and s.get("sog", 0) > 0.05
+        if self.ap.get("land_check_track") and moving:
+            setoff = wrap180(s["cog"] - s["heading"])
+        hrs = self.ap.get("land_check_hours")
+        if hrs and moving:
+            setoff = wrap180(s["cog"] - s["heading"])
+            track_km = max(clear_km, min(hrs*3.6*s["sog"], wp_km))
+        def bad(h):
+            return self.blocked(s["lat"], s["lon"], h, clear_km) or \
+                ((setoff != 0.0 or track_km > clear_km) and self.blocked(s["lat"], s["lon"], (h + setoff) % 360, track_km))
+        return bad
+
     # ---------------- main decision
     def decide(self, t, s, env):
         """s: state dict (lat, lon, heading, soc, ...); env: dict with tws, twd (from, deg), hs, df.
@@ -128,6 +146,15 @@ class Autopilot:
             hdg_a, hdg_b = (twd + 180 - 40) % 360, (twd + 180 + 40) % 360
             b = bearing_deg(s["lat"], s["lon"], *tgt)
             hdg = hdg_a if abs(wrap180(hdg_a - b)) < abs(wrap180(hdg_b - b)) else hdg_b
+            # Autopilot key "storm_land_check" (off by default; added 22 Dec 2026 after the review): the storm rule used
+            # to return before any land check. With the key on, a gybe that leads to land is dropped for the other one,
+            # then for headings that swing round to a beam reach on either side; if all lead to land, the first stands.
+            if self.ap.get("storm_land_check"):
+                bad = self._land_test(s, haversine_km(s["lat"], s["lon"], *tgt))
+                other = hdg_b if hdg == hdg_a else hdg_a
+                for h2 in [hdg, other] + [(twd + 180 + k) % 360 for k in (0, 20, -20, 60, -60, 80, -80)]:
+                    if not bad(h2):
+                        hdg = h2; break
             out.update(heading=hdg, alpha_mode="feather")
             return out
         b = bearing_deg(s["lat"], s["lon"], *tgt)
@@ -151,16 +178,10 @@ class Autopilot:
         else:
             hdg = b; self.tack = 1 if twa_direct > 0 else -1
         # land / geofence avoidance
-        clear_km = self.ap["land_clearance_km"]
         # Track land check (autopilot key "land_check_track", off by default; added 30 Nov 2026 after run 044): also
         # look for land along the track the boat would make good on a heading, i.e. the heading turned by the angle
         # current, Stokes drift and leeway set it off its heading on the last step (cog - heading).
-        setoff = 0.0
-        if self.ap.get("land_check_track") and s.get("cog") is not None and s.get("sog", 0) > 0.05:
-            setoff = wrap180(s["cog"] - s["heading"])
-        def bad(h):
-            return self.blocked(s["lat"], s["lon"], h, clear_km) or \
-                (setoff != 0.0 and self.blocked(s["lat"], s["lon"], (h + setoff) % 360, clear_km))
+        bad = self._land_test(s, haversine_km(s["lat"], s["lon"], *tgt))
         if bad(hdg):
             found = False
             for off in range(15, 181, 15):

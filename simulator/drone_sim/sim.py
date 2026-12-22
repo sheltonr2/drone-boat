@@ -378,15 +378,39 @@ class Voyage:
         temp = max(0.0, 1.0 + P.get("temp_coeff_per_c", 0.0)*(t_cell - 25.0))
         return P.get("soiling_salt", 0.9)*P.get("mppt_eff", 1.0)*P.get("wiring_eff", 1.0)*temp
 
+    def wing_shade(self, st, e, t):
+        """Share of the panels' power lost to the wing's shadow (power key "panel_shading", off by default).
+        table: [[sun height in deg, shaded share of panel area], ...] averaged over headings and wing angles
+        (collab/review_2026-12-21/shade_table.py). factor: power lost per share of area shaded; cells in series lose
+        more than their area. Only direct sun is shaded; the diffuse share is Erbs's, from the clearness index."""
+        ps = self.d["power"]["panel_shading"]
+        day = t/86400.0; doy = day % 365.2425               # days since 1 January, to within a day
+        dec = math.radians(23.44)*math.sin(2*math.pi*(doy - 80)/365.2425)
+        ha = 2*math.pi*(day % 1.0 - 0.5) + math.radians(st["lon"]); la = math.radians(st["lat"])
+        sa = math.sin(la)*math.sin(dec) + math.cos(la)*math.cos(dec)*math.cos(ha)
+        if sa <= 0.02: return 0.0
+        kt = min(e["sw_rad"]/(1361.0*sa), 1.0)
+        diffuse = 1 - 0.09*kt if kt <= 0.22 else (0.165 if kt > 0.8 else
+                  0.9511 - 0.1604*kt + 4.388*kt**2 - 16.638*kt**3 + 12.336*kt**4)
+        el = math.degrees(math.asin(min(sa, 1.0))); T = ps["table"]
+        share = float(np.interp(el, [r[0] for r in T], [r[1] for r in T]))
+        return min(1.0, share*ps.get("factor", 1.0))*(1 - diffuse)
+
     def power_step(self, st, e, dec, res, dt, t):
         P = self.d["power"]
         cap = P["battery_wh"]
         heel = math.radians(min(abs(res["heel"]), 90))
         sun = 0.0 if (st["inverted"] or st["knocked"]) else e["sw_rad"]*P["panel_area_m2"]*P["panel_eff"]*math.cos(heel)
+        if P.get("panel_shading") and sun > 0:
+            sun *= 1.0 - self.wing_shade(st, e, t)
         sun = min(sun, P["solar_peak_w"])*self.solar_derate(e)
         if e["sst"] + 1.0 < P["cold_charge_cutoff_c"]:
             sun = 0.0
-        load = P["sleep_w"]
+        # Two loads left out until the review of 21 Dec 2026 (off by default: keys absent = 0). nav_light_w burns while
+        # the sun is down, in every mode; limp_standby_w is the limp-home controller waiting, day and night.
+        load = P["sleep_w"] + P.get("limp_standby_w", 0.0)
+        if e["sw_rad"] < 5.0 and not st["brownout"]:
+            load += P.get("nav_light_w", 0.0)
         if not st["brownout"]:
             if dec["steering"] and self.ap.mode not in ("safe", "drift"):
                 load += P["autopilot_w"]
@@ -478,12 +502,15 @@ class Voyage:
         rnd = self.rng.random
         hs = e["hs"]
         dland = None
+        near_incl = (self.d.get("model_options") or {}).get("near_land_inclusive")
         def near(km):
             nonlocal dland
             if dland is None:
                 dland = self.land.dist_to_land_km(st["lat"], st["lon"], max_km=220) if (self.rng.random() < 0.05 or not hasattr(self, "_dl")) else self._dl
                 self._dl = dland
-            return dland < km
+            # model_options.near_land_inclusive (off by default; added 22 Dec 2026): the distance comes back as the
+            # ring 5, 15, 30, 60, 100, 150 ..., so "< 100" stopped at the 60 km ring. On: the 100 km ring counts.
+            return dland <= km if near_incl else dland < km
         # fouling (continuous)
         if self.rate("fouling_growth") > 0:
             st["df"] = min(st["df"] + self.rate("fouling_growth")*max(e["sst"], 0)/20*dt/86400, 3.0)

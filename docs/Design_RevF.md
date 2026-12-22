@@ -22,7 +22,7 @@ The RockBLOCK Plus 9704 is the IMT version of the puck we already use: the same 
 
 ## Camera pod (P28, P29)
 
-- The pod clamps to the stern post at z 472–522 mm, below the nav light and above the vane, looking aft and 10° down. Aft is the one view that never has the wing in it, and shows the wake, the sea state and the rudders.
+- The pod clamps to the stern post at z 472–522 mm, below the nav light and above the vane, looking aft and 10° down. Aft is the one view that never has the wing in it, and shows the wake, the sea state and the rudders. (The drawings and 3D model had it facing forward until 22 Dec 2026; the parts are the same, with P28 turned 180° on the post.)
 - P29 is a printed cup: 46 mm OD, 62 mm long, with a 40 × 3 mm borosilicate window bonded into a seat, a 12 mm hood over it and a drain slot in the bottom.
 - The camera board is conformal-coated and potted except the lens, with a silica gel pack in the cup. The cable runs down the post inside W3.
 - Drawings: D01 (general arrangement), D07 (stern post), D23 and D24 (P28, P29), and D30 (wiring) are updated. The cover sheet lists Rev F.

@@ -9,7 +9,7 @@ All numbers come from the simulator's **synthetic (invented) weather**, because 
 ## Route
 
 - **Launch:** **near the coast, about 10 km (5.5 nm) east of Ocean City Inlet (38.32°N, 74.97°W)**, from a small boat. Decided 10 Nov 2026 to keep the boat trip as short as practicable. The risk is a boat that dies in its first days drifting ashore; the launch plan handles it with an offshore-wind rule, an escort for the first hours and early recovery ([Launch_Plan.md](Launch_Plan.md)). The simulator results below were run from 100 km (8–10 Nov); the near-coast run is next. Virginia Beach and Cape May are the alternatives.
-- **Waypoint:** 42°N, 48°W. This keeps the boat south of the Grand Banks and its fishing fleets, fog and spring icebergs.
+- **Waypoint:** 42°N, 48°W. This keeps the boat south of the Grand Banks and its fishing fleets and fog, and of the icebergs in most years. **Not every year:** the iceberg limit reached 40°15'N in April 2017 and 39°30'N in 2014. May launches pass 48°W between about 5 and 27 June. Check the International Ice Patrol's daily chart before launch and on the way there, and send a more southerly waypoint if the limit is near 42°N.
 - **Target:** off Mizen Head, south-west Ireland (51.35°N, 9.7°W). Any landfall in Europe counts, judged against Natural Earth country borders. Iceland and the Faroes count. The Azores, Madeira and the Canaries count only if you switch that option on.
 - **Launch month:** May. That gets most of the crossing done before hurricane season peaks (mid-August to mid-October).
 

@@ -28,8 +28,8 @@ radar,Radar reflector,Stern post,False,white,96,D07,"Davis Emergency Radar Refle
 P06,P06 Transom bracket,Stern post,False,asa,5916,D07,Bolted through the transom with 4 x M5; two M4 set screws grip the post.
 P05,P05 Antenna platform,Stern post,False,asa,7324,D07,Main GPS + compass (Holybro Micro M10) bonded under the plate.
 gps,Main GPS (Micro M10),Stern post,False,black,128,"D07, D30","Holybro Micro M10 GPS + IST8310 compass, potted in soft silicone."
-P28,P28 Camera pod clamp,Stern post,False,asa,14218,D07,Rev F: clamps the post above the radar reflector; carries the camera housing P29 on its front face.
-P29,P29 Camera housing,Stern post,False,asa,13236,D07,"Rev F: holds the XIAO ESP32S3 Sense camera board behind a 40 mm glass window, looking forward and 10 deg down."
+P28,P28 Camera pod clamp,Stern post,False,asa,14218,D07,Rev F: clamps the post above the radar reflector; carries the camera housing P29 on its aft face.
+P29,P29 Camera housing,Stern post,False,asa,13236,D07,"Rev F: holds the XIAO ESP32S3 Sense camera board behind a 40 mm glass window, looking aft and 10 deg down."
 camwindow,Camera window,Stern post,False,glass,192,D07,40 x 3 mm borosilicate disc with a hydrophobic coating.
 camboard,Camera (XIAO ESP32S3 Sense),Stern post,True,black,192,"D07, D30",ESP32-S3 with an OV3660 camera (2048 x 1536) and a microSD card; switched 5 V and a UART from the companion ESP32-S3.
 P20,P20 Nav light clamp,Stern post,False,asa,6390,D07,All-round white light on a 45 mm arm.

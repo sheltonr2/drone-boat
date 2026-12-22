@@ -1,20 +1,20 @@
 # Solar-Sail Ocean Drone: Build Plan
 
-Nov 1, 2026 · @Randolph
+Nov 1, 2026 · brought up to Rev F on Dec 22, 2026 · @Randolph
 
 ## Mission and design targets
 
-The plan is a 1.5 m sealed, self-righting sailboat. It sails west to east across the North Atlantic, then keeps roaming for as long as it survives. It reports by Iridium satellite and accepts commands from shore, and the hardware budget is under $2,000.
+The plan is a 1.5 m sealed, self-righting sailboat. It sails west to east across the North Atlantic, then keeps roaming for as long as it survives. It reports by Iridium satellite and accepts commands from shore. The first budget was under $2,000; the Rev F parts list comes to about $5,040.
 
 | Target | Value |
 | --- | --- |
 | Length overall | \~1.5 m (under the 2.4 m Microtransat small class) |
-| Displacement | 15–25 kg, at least 35–40% of it in a ballast bulb (Rev C: about 25 kg, 36% in a 9.2 kg bulb) |
+| Displacement | 28.7 kg (Rev F), 32% of it in a 9.2 kg ballast bulb |
 | Primary propulsion | Rigid wing sail (no cloth to tear) |
 | Backup propulsion | None (Rev C, 10 Nov 2026: sail-only, no thruster provision) |
-| Solar | 40–60 W of flexible panels on deck |
+| Solar | 20 W: two stock 380 × 250 mm panels on deck (Rev E3; the first plan was 40–60 W) |
 | Battery | \~200 Wh LiFePO4 (12.8 V, 15–20 Ah) |
-| Average power draw | Under 1.5 W while sailing |
+| Average power draw | Under 1.5 W while sailing: **a target, not yet measured.** The autopilot alone may draw 2–2.5 W (see Power manager, below) |
 | Comms | Iridium IMT (Rev F), two-way, a report every 1–6 h and a photo a day (docs/Design_RevF.md; was Iridium SBD) |
 | Endurance goal | 6+ months, no maintenance |
 | Route | Off Hatteras, North Carolina, to Europe, aiming for Cornwall and the Isles of Scilly; launch in May (changed 13 Nov 2026; docs/Launch_Plan.md) |
@@ -33,7 +33,7 @@ The boat is designed so nothing needs to open at sea: every penetration is eithe
 
 **Thruster.** Removed in Rev C. It was never in the sail-only budget, the simulator never used it, and it was one more fitting to leak.
 
-**Power.** Laminate flexible 12 V panels into the deck and wing faces. Route them through an MPPT charge controller (Victron 75/10 or a Genasun GV-5) into a LiFePO4 pack with a cold-charge cutoff. (Rev C drops the separate backup lithium cell: the independent YB3 backup tracker now covers a main-power failure.)
+**Power.** Fit two flexible 12 V panels in the deck bays (none on the wing). Route them through an MPPT charge controller (Victron 75/10 or a Genasun GV-5) into a LiFePO4 pack with a cold-charge cutoff. (Rev C drops the separate backup lithium cell: the independent YB3 backup tracker now covers a main-power failure.)
 
 **Electronics.** Mount everything in a sealed IP68 box potted to the hull, with desiccant packs and a humidity sensor. The parts are a Pixhawk-class autopilot, a GPS with a compass, a wind vane with an angle encoder, an ESP32 companion computer. Rev D: every board is conformal-coated and the sensors, power boards and wire joints are potted (docs/Potting_Spec.md); the modem is a factory-encapsulated RockBLOCK Plus in the hatch lid, outside the box; the main GPS sits on the stern post, clear of the solar panels; and a separate potted limp-home controller with its own GPS, compass and power feed takes over the starboard rudder and the tail if the main box dies (docs/Limp_Home_Spec.md).
 
@@ -59,18 +59,17 @@ Time, latitude/longitude, speed and heading, apparent wind angle and speed, batt
 | --- | --- |
 | `SET_ROUTE` | Replace the waypoint list (up to \~20 points per message) |
 | `GOTO` | Go to one point, then hold station |
-| `MODE` | Switch between sail, sail+thrust, station-keep, drift/heave-to, and safe |
+| `MODE` | Switch between sail, station-keep, drift/heave-to, and safe |
 | `SET_REPORT` | Change the reporting interval (30 min to 24 h) |
-| `THRUSTER_POLICY` | Set the battery threshold and maximum run time for the thruster |
 | `GEOFENCE` | Add or clear keep-out zones (shipping lanes, coastlines) |
 | `DIAG` | Request one detailed diagnostics packet |
 | `REBOOT` | Restart the companion computer or the autopilot |
 
 **Security and fail-safes**
 
-- Each command carries an increasing sequence number and a 4-byte truncated HMAC-SHA256 signature made with a secret stored on the boat. If someone gets into your Ground Control account, they still can't steer the boat.
+- Each command carries an increasing sequence number and a truncated HMAC-SHA256 signature (length and layout in [`software/`](../software/README.md)) made with a secret stored on the boat. If someone gets into your Ground Control account, they still can't steer the boat.
 - The boat range-checks every value. A waypoint on land, or a report interval under 30 minutes, is rejected and flagged in the next report.
-- The boat never depends on you. With no commands it keeps flying its last route. It goes to safe mode (heave-to, reports every 12 h) when the battery falls below 25% or a leak is detected.
+- The boat never depends on you. With no commands it keeps flying its last route. It goes to safe mode (heave-to, reports every 12 h) when the battery falls below 25%. A leak alone no longer stops it: since Rev E the pump starts and the boat sails on, and it goes to safe mode only if the water passes 1 kg with the pump running.
 
 **Rev F (adopted 27 Nov 2026): a photo a day.** A RockBLOCK Plus 9704 (Iridium IMT) replaces the RockBLOCK Plus in the same bowl, and a camera on the stern post sends one ~10 KB still a day with a report. Commands work as above, but the shore server takes Ground Control's IMT webhook instead of the SBD one, and a message can be up to 100 KB instead of 270 or 340 bytes. A new `PHOTO` command asks for more. Details in docs/Design_RevF.md.
 
@@ -96,9 +95,9 @@ Use ArduPilot Rover's built-in sailboat mode for steering and sail trim. Your cu
 | Layer | Runs on | Source | What it does |
 | --- | --- | --- | --- |
 | Autopilot | Pixhawk | ArduPilot Rover (stock, sailboat mode) | Steering, tacking, wing trim, waypoint following |
-| Mission manager | ESP32 (MAVLink to the Pixhawk) | Custom, built with Claude Code | Route, weather avoidance, thruster policy, safe mode, watchdog |
+| Mission manager | ESP32 (MAVLink to the Pixhawk) | Custom, built with Claude Code | Route, weather avoidance, safe mode, watchdog. **Not written yet** |
 | Comms | ESP32 + RockBLOCK | Custom | Packing reports, unpacking and verifying commands, scheduling |
-| Power manager | ESP32 | Custom | Switches the Pixhawk, sensors and modem off between tasks; deep-sleep budget |
+| Power manager | ESP32 | Custom | Switches the sensors, camera and modem off between tasks. **Open problem:** this line used to switch the Pixhawk off too, but the boat has to steer the whole time ([Fatigue_Review.md](Fatigue_Review.md)), so the Pixhawk must stay on. The simulator allows it 1.1 W; published figures for an older Pixhawk setup are 2–2.5 W, which 20 W of panels can't always carry. Measure it on the bench before buying anything that depends on it. **Not written yet** |
 | Limp-home (Rev D) | Second ESP32, potted, in P21 | Custom, about 600 lines | Listens for the main box's heartbeat; after 10 silent minutes steers for the next waypoint with the starboard rudder and tail; hands back after 30 minutes of heartbeat |
 | Shore server | Small cloud service | Custom | Webhook receiver, decoder, command signer, database |
 | Dashboard | Web page | Custom | Map track, charts, command form, alerts by email or text |
@@ -231,12 +230,12 @@ The boat is most likely to be lost to water getting in, steering failure, or fou
 
 | Risk | Likelihood | Mitigation |
 | --- | --- | --- |
-| Water ingress through seals or the enclosure | High | Rev C: foam-filled hull behind two bulkheads (3 L or less can flood), sealed battery box; one bolted, O-ringed hatch; WetLink cable glands; leak sensors trigger safe mode; pressure and submersion tests |
+| Water ingress through seals or the enclosure | High | Rev C: foam-filled hull behind two bulkheads (3 L or less can flood), sealed battery box; one bolted, O-ringed hatch; WetLink cable glands; Rev E: leak sensors start a bilge pump and the boat sails on; pressure and submersion tests |
 | Rudder or wing-tail actuator failure | High | Rev C: twin rudders with separate servos; oversized bushings. Rev E: sealed magnetic-encoder rudder servos, wave-filtered steering, and a tail detent so a failed tail holds ±8° instead of feathering |
 | Fouling by weed, fishing line or barnacles | High | Swept-back leading edges; antifouling paint; no propeller |
 | Knockdown or rollover in a gale | Medium | Self-righting from 180°; rigid wing with no sheets; everything strapped down |
 | Hurricane, or a gale against the Gulf Stream | Medium | Launch in May; follow the National Hurricane Center outlook and send a new route away from forecast tracks; self-righting with no sheets |
-| Power starvation in a long overcast spell | Medium | Deep-sleep budget under 1.5 W; safe mode below 25%; the navigation light runs only at night (about 0.3 W) |
+| Power starvation in a long overcast spell | **High until the autopilot's draw is measured** | Budget under 1.5 W; safe mode below 25%; the navigation light runs only at night (about 0.3 W) |
 | Collision with a ship | Low–medium | Hi-vis paint and radar reflector; avoid shipping lanes with geofences; consider an AIS transponder later |
 | Software hang | Medium | Hardware watchdog; boots into safe mode; autopilot keeps sailing if the ESP32 dies; Rev D limp-home controller steers if the whole main box stops |
 | Theft or capture by fishers | Low | ID plate with contact details and a "research vessel" notice |

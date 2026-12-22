@@ -105,7 +105,8 @@ def sheet_cover(pdf, index):
         "   was ~40 W custom); wing spar 30 x 26 stock tube with a 26 x 22 sleeve bonded full length inside (same 30 x 22 section). D01, D08, D30.",
         "Rev F (2026-11-27; a new letter: it adds a system and changes the comms, docs/Design_RevF.md): RockBLOCK Plus 9704 (Iridium IMT, messages to",
         "   100 KB) in bowl P23 in place of the RockBLOCK Plus (same 137 x 40 puck); camera pod on the stern post: clamp P28 and housing P29 with a",
-        f"   40 mm window, XIAO ESP32S3 Sense camera, one photo a day by satellite; W3 becomes a 6-core (light + camera). D01, D07, D30. {D.MASS_KG:.1f} kg."]
+        f"   40 mm window, XIAO ESP32S3 Sense camera, one photo a day by satellite; W3 becomes a 6-core (light + camera). D01, D07, D30. {D.MASS_KG:.1f} kg.",
+        "   Corrected 22 Dec 2026: the camera pod faces aft, not forward (D01, D07, P28/P29 notes). The printed parts are unchanged."]
     k = next(i for i, ln in enumerate(NOTES) if ln.startswith("Rev C4"))
     notes(bg, 20, y - 5, "General notes", NOTES[:k], fs=5.2, lh=2.95)
     notes(bg, 170, yp - 5, "Revision history (continued)", NOTES[k:], fs=5.2, lh=2.95)
@@ -115,7 +116,7 @@ def sheet_cover(pdf, index):
 def sheet_ga(pdf):
     fig, bg = new_sheet("D01", "General arrangement", "Scale 1:8.5 on tabloid")
     s = 8.5
-    ax = view(fig, 16, 45, (-30, 1620), (-530, 1340), s, "PROFILE (starboard side, wing feathered aft)")
+    ax = view(fig, 16, 45, (-30, 1650), (-530, 1340), s, "PROFILE (starboard side, wing feathered aft)")
     poly(ax, hull_profile(), lw=THICK)
     poly(ax, fin_poly()); poly(ax, bulb_profile(), fc="#555", fill=True, ec=INK)
     poly(ax, rudder_poly())
@@ -162,8 +163,8 @@ def sheet_ga(pdf):
     leader(ax, (1440, -80), (1050, -330), "Twin spade rudders, 100 mm\neither side of centre  (D05)")
     leader(ax, (Y['x'], zy - 10), (60, 420), "C3: YB3 backup tracker in a\nforedeck well on P19  (D07)", ha="left")
     CM = D.CAMERA
-    ax.add_patch(Rectangle((S['x'] - CM['plate_x'] - CM['housing_len'], CM['z0'] + CM['axis_dz'] - CM['housing_od'] / 2), CM['housing_len'], CM['housing_od'], fc="#e8a070", ec=INK, lw=THIN))
-    leader(ax, (S['x'] - CM['plate_x'] - 30, CM['z0'] + CM['axis_dz']), (1425, 690), "Rev F: camera pod\nP28 + P29  (D07)", ha="right")
+    ax.add_patch(Rectangle((S['x'] + CM['plate_x'], CM['z0'] + CM['axis_dz'] - CM['housing_od'] / 2), CM['housing_len'], CM['housing_od'], fc="#e8a070", ec=INK, lw=THIN))
+    leader(ax, (S['x'] + CM['plate_x'] + 30, CM['z0'] + CM['axis_dz']), (1425, 690), "Rev F: camera pod\nP28 + P29  (D07)", ha="right")
     leader(ax, (D.STUB['x'] + NL['reach'], NL['z'] + 20), (1640, 820), "All-round white\nlight P20", ha="left")
     leader(ax, (D.BULKHEADS[1], 150), (1050, 60), "Watertight bulkheads x 300, 1260;\nhull foam-filled  (D09)")
     leader(ax, (te, 900), (1000, 1000), "Rigid wing sail\nNACA 0015  (D06)")
@@ -745,15 +746,15 @@ def sheet_mast(pdf):
     ax2.add_patch(Rectangle((S['x'] - 16, NL['z']), 32 + NL['reach'], 9, fill=False, lw=THIN))
     ax2.add_patch(Rectangle((S['x'] + NL['reach'] - 15, NL['z'] + 9), 30, 10, fc="white", ec=INK, lw=THIN))
     leader(ax2, (S['x'] + NL['reach'], NL['z'] + 15), (1610, 630), "All-round white light on P20")
-    CM = D.CAMERA; zc = CM['z0'] + CM['axis_dz']; xf0 = S['x'] - CM['plate_x']
-    ax2.add_patch(Rectangle((S['x'] - 16, CM['z0']), 46, CM['collar_h'], fill=False, lw=THIN))
-    ax2.add_patch(Rectangle((xf0, CM['z0']), 22, CM['collar_h'], fill=False, lw=THIN))
-    ax2.add_patch(Rectangle((xf0 - CM['housing_len'], zc - CM['housing_od'] / 2), CM['housing_len'], CM['housing_od'], fc="#f3d9c6", ec=INK, lw=MED))
-    xwin = xf0 - (CM['housing_len'] - CM['hood'] - CM['window_t'])
-    ax2.add_patch(Rectangle((xwin - CM['window_t'], zc - CM['window_d'] / 2), CM['window_t'], CM['window_d'], fc="#7fb8e0", ec=INK, lw=THIN))
+    CM = D.CAMERA; zc = CM['z0'] + CM['axis_dz']; xf0 = S['x'] + CM['plate_x']   # looks aft
+    ax2.add_patch(Rectangle((S['x'] - 30, CM['z0']), 46, CM['collar_h'], fill=False, lw=THIN))
+    ax2.add_patch(Rectangle((xf0 - 22, CM['z0']), 22, CM['collar_h'], fill=False, lw=THIN))
+    ax2.add_patch(Rectangle((xf0, zc - CM['housing_od'] / 2), CM['housing_len'], CM['housing_od'], fc="#f3d9c6", ec=INK, lw=MED))
+    xwin = xf0 + (CM['housing_len'] - CM['hood'] - CM['window_t'])
+    ax2.add_patch(Rectangle((xwin, zc - CM['window_d'] / 2), CM['window_t'], CM['window_d'], fc="#7fb8e0", ec=INK, lw=THIN))
     import math as _m
-    ax2.plot([xwin - 4, xwin - 70], [zc, zc - 66 * _m.tan(_m.radians(CM['tilt_deg']))], color=BLUE, lw=0.5, ls="--")
-    leader(ax2, (xf0 - 30, zc - CM['housing_od'] / 2), (1553, 288), "Rev F: camera P29 on\nclamp P28, z 472-522;\nwindow 40 x 3, looks\n10 deg down; cable in\nat z 487 (6 mm), W3", fs=5.2, ha="left")
+    ax2.plot([xwin + 4, xwin + 70], [zc, zc - 66 * _m.tan(_m.radians(CM['tilt_deg']))], color=BLUE, lw=0.5, ls="--")
+    leader(ax2, (xf0 + 30, zc - CM['housing_od'] / 2), (1553, 288), "Rev F: camera P29 on\nclamp P28, z 472-522;\nwindow 40 x 3, looks\naft, 10 deg down; cable in\nat z 487 (6 mm), W3", fs=5.2, ha="left")
     notes(bg, 260, 250, "Notes", [
         f"Spar: 30 x 22 carbon tube, {D.WING_TOP_Z - D.SPAR_BOT_Z:.0f} long (z {D.SPAR_BOT_Z:.0f} to {D.WING_TOP_Z}). Rev C3:",
         "1.6 x the strength of 30 x 26. Bearings 130 apart in the",

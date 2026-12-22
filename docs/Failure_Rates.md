@@ -52,7 +52,7 @@ These are the planning values (the default set). "Historical" is the fit to the 
 | Mode | Factor | Earned by | Confirmed by |
 |---|---|---|---|
 | Electronics | ×0.7 | IP68 box potted to the hull, desiccant, humidity sensor | 72-hour submersion of the sealed box; humidity log flat for 14 days of shakedown |
-| Comms silent | ×0.5 | Backup Saft D-cell on the comms rail, hardware watchdog | Pull the main battery on the bench: the RockBLOCK keeps reporting for the cell's rated life |
+| Comms silent | ×0.5, **no longer earned** | Backup Saft D-cell on the comms rail, hardware watchdog. Rev C removed the D-cell, and the planning rate was never put back. Runs from 046 on use the historical 0.0022/day (a scenario override; the default table is unchanged so old runs repeat). In 80 paired test voyages it made no visible difference | Nothing: the cell is gone |
 | Rig damage | ×0.5 | Buoyant, balanced wing on a self-righting hull | Test C (self-righting), plus a mast-in-water knockdown load test |
 | Capture | ×0.5 | Large "research vessel – do not remove" labels with a contact number, notice through the fishery council, offshore drop point | No direct test. Only experience will confirm it |
 | Early life | 14-day shakedown | The 3-week unattended coastal trial in the build plan | Field Test F's pass criteria: 14 days in a row with no unexplained reboot, leak or comms gap |

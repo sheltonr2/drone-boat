@@ -53,7 +53,7 @@ Satellite data is not a constraint on Rev F. A 40-byte science block in each of 
 
 **What it captures:** water temperature along the track: the Gulf Stream edge on the way out, then fronts and eddies. In the Caribbean it is a ground check on satellite sea-surface temperature.
 
-**Hardware:** a Blue Robotics Celsius sensor. The current TMP119 version is ±0.03 °C typical at 0-45 °C and draws 10 µA at one sample a second; the TSYS01 version is ±0.1 °C and costs $76. Fit it flush in a faired boss on the transom, about 150 mm below the waterline, with its cable up the outside of the stern post into W3. It sits behind the keel and rudders, so it catches no weed, and it needs no hole in the hull.
+**Hardware:** a Blue Robotics Celsius sensor. The current TMP119 version is ±0.03 °C typical at 0-45 °C and draws 10 µA at one sample a second; the TSYS01 version is ±0.1 °C and costs $76. Fit it flush in a faired boss on the transom, about 25 mm below the waterline, with its cable up the outside of the stern post into W3. (Corrected 22 Dec 2026: this said 150 mm, but the hull draws only 107 mm and only the bottom 47 mm or so of the transom is under water. At 25 mm the sensor will come out of the water at times in a sea, so sample for a few minutes and drop the readings that jump. A rudder or keel mount would stay wet but needs a cable through a moving or loaded part.) It sits behind the keel and rudders, so it catches no weed, and it needs no hole in the hull.
 
 **Cost:** about 50 g and $76; negligible energy. Biofouling slows the response a little but barely changes the reading.
 

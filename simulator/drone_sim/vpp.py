@@ -120,6 +120,7 @@ class VPP:
         self.lwl, self.bwl = max(ref["lwl"], 0.3), max(ref["bwl"], 0.05)
         self.a_lat = ref["hull_lat_area"]; self.a_wind = ref["hull_windage_area"] + 0.08
         self.bulb_frontal = ref["bulb_frontal"]
+        self.foil_fouling = bool((d.get("model_options") or {}).get("foil_fouling"))
         h = d["hydro"]; self.k = h["form_factor"]; self.ws = h["wave_resistance_scale"]
         self.aws = h["added_resistance_scale"]; self.cd_lat = h["hull_lateral_cd"]
         self.dmax = math.radians(d["rudder"]["max_angle_deg"])
@@ -153,12 +154,15 @@ class VPP:
         Fhx = qh*hx*0.35; Fhy = qh*hy                     # streamlined fore-aft, bluff side-on
         # ---- water
         wx, wy = -u, -v*cphi
-        Fkx, Fky = _foil(wx, wy, self.a_keel, self.ar_keel, RHO_W)
+        # Design key model_options.foil_fouling (off by default; added 22 Dec 2026): growth raises the friction drag of
+        # the fin and rudders by the same factor as the hull. Off: only the hull and bulb feel it.
+        cdf = 0.009*df if self.foil_fouling else 0.009
+        Fkx, Fky = _foil(wx, wy, self.a_keel, self.ar_keel, RHO_W, cdf)
         cd_, sd_ = np.cos(delta), np.sin(delta)
         rwx, rwy = -u, -v*cphi*0.75 + 0*self.x_rud
         # rudder chord rotated by delta (positive delta = trailing edge to port -> bow turns starboard)
         lx = rwx*cd_ + rwy*sd_; ly = -rwx*sd_ + rwy*cd_
-        frx, fry = _foil(lx, ly, self.a_rud, self.ar_rud, RHO_W)
+        frx, fry = _foil(lx, ly, self.a_rud, self.ar_rud, RHO_W, cdf)
         Frx = frx*cd_ - fry*sd_; Fry = frx*sd_ + fry*cd_
         Vw2 = u*u + v*v
         beta = np.arctan2(v, np.abs(u) + 1e-6)

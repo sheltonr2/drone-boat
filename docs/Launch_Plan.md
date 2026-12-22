@@ -2,6 +2,13 @@
 
 *Rewritten 13 November 2026, when Randolph changed the plan from Ocean City → south-west Ireland to Hatteras → Cornwall ([Launch_Point_Study.md](Launch_Point_Study.md)). The earlier Ocean City plan is in the repo history. Contact details and rules change, so confirm each one when you act on it. Items marked **(confirm)** are ones I couldn't verify.*
 
+> **Review of 21 Dec 2026.** A full check of the design and plan found four points that touch this page. None of the decisions below has changed.
+>
+> - **The hold at 49.70°N 5.20°W may lie in ship traffic.** It is close to the direct line between the traffic lanes south of Scilly and those off the Casquets. Check the current chart (Admiralty 1123 and 2649) and ship-density data before settling it.
+> - **Icebergs.** 42°N 48°W is not always clear of them ([Route_MidAtlantic.md](Route_MidAtlantic.md)). Check the International Ice Patrol chart before launch.
+> - **The autopilot had no land check in storms** (wind over 20 m/s). The simulator now has one as an option; the boat's software must have it too.
+> - **The simulator left out some power use,** the wing's shadow on the panels and growth on the keel and rudders. Run 046 repeats plan B with these corrected. Until it is in, treat the figures below as a little high.
+
 ## Why these choices
 
 | Decision | Choice | Evidence |

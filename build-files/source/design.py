@@ -109,8 +109,9 @@ LHC = dict(x0=302, x1=332, w=96, z0=150, z1=216)      # P21 on the aft face of b
 MUXPOD = dict(x0=1236, x1=1258, y=-60, w=50, z0=150, z1=190)   # P22 on the forward face of bulkhead x 1260, starboard
 RBPLUS = dict(x=430.0, dia=137, h=40, bowl_od=146, flange_od=166, depth=38)   # P23 in the hatch lid; puck top 2 proud of the flange
 # Rev F (27 Nov 2026): RockBLOCK Plus 9704 (Iridium IMT, messages to 100 KB) replaces the RockBLOCK Plus (SBD) in the
-# same bowl P23: the same 137 x 40 puck. Camera pod on the stern post: clamp P28 at z 472-522, housing P29 forward of the
-# post, its axis horizontal at z 497, looking forward; the camera board sits on a 10 deg wedge so it looks 10 deg down.
+# same bowl P23: the same 137 x 40 puck. Camera pod on the stern post: clamp P28 at z 472-522, housing P29 aft of the
+# post, its axis horizontal at z 497, looking aft (corrected 22 Dec 2026: the source had it forward, facing the wing); the
+# camera board sits on a 10 deg wedge so it looks 10 deg down. The printed parts are unchanged: P28 goes on turned 180 deg.
 CAMERA = dict(z0=472.0, collar_h=50, plate_x=34, axis_dz=25, housing_od=46, housing_len=62, bore=38, window_d=40, window_t=3,
               hood=12, tilt_deg=10, board="Seeed XIAO ESP32S3 Sense (OV3660, microSD)", modem="RockBLOCK Plus 9704")
 LIMP_RUDDER_Y = -100.0                               # the starboard rudder (y to port) is the one the limp-home controller can drive

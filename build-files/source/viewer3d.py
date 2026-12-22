@@ -468,18 +468,18 @@ def main():
     gv, gf = cylinder(12.5, -9, 0, 32)
     add_geom("gps", xf(gv, T(np.eye(3), (S['x'] - 50, 0, 548))), gf, 40)
     put("gps", "Main GPS (Micro M10)", G, "black", "gps", explode=EXS, info="Holybro Micro M10 GPS + IST8310 compass, potted in soft silicone.", ref="D07, D30")
-    C = D.CAMERA; RCAM = np.array([[0., 0., -1.], [0., 1., 0.], [1., 0., 0.]])   # P29 local z (cup axis) -> forward, local x -> up
-    put("P28", "P28 Camera pod clamp", G, "asa", stl_geom("P28_camera_pod_clamp"), T(np.eye(3), (S['x'], 0, C['z0'])), explode=EXS, part="P28",
-        info="Rev F: clamps the post above the radar reflector; carries the camera housing P29 on its front face.", ref="D07")
+    C = D.CAMERA; RCAM = np.array([[0., 0., 1.], [0., -1., 0.], [1., 0., 0.]])   # P29 local z (cup axis) -> aft, local x -> up
+    put("P28", "P28 Camera pod clamp", G, "asa", stl_geom("P28_camera_pod_clamp"), T(Rz(180), (S['x'], 0, C['z0'])), explode=EXS, part="P28",
+        info="Rev F: clamps the post above the radar reflector; carries the camera housing P29 on its aft face.", ref="D07")
     zc_ax = C['z0'] + C['axis_dz']
-    put("P29", "P29 Camera housing", G, "asa", stl_geom("P29_camera_housing"), T(RCAM, (S['x'] - C['plate_x'], 0, zc_ax)), explode=EXS, part="P29",
-        info="Rev F: holds the XIAO ESP32S3 Sense camera board behind a 40 mm glass window, looking forward and 10 deg down.", ref="D07")
-    xw = S['x'] - C['plate_x'] - (C['housing_len'] - C['hood'] - C['window_t'])
+    put("P29", "P29 Camera housing", G, "asa", stl_geom("P29_camera_housing"), T(RCAM, (S['x'] + C['plate_x'], 0, zc_ax)), explode=EXS, part="P29",
+        info="Rev F: holds the XIAO ESP32S3 Sense camera board behind a 40 mm glass window, looking aft and 10 deg down.", ref="D07")
+    xw = S['x'] + C['plate_x'] + (C['housing_len'] - C['hood'] - C['window_t'])
     wv, wf = cylinder(C['window_d'] / 2, 0, C['window_t'], 48)
     add_geom("camwindow", xf(wv, T(RCAM, (xw, 0, zc_ax))), wf, 30)
     put("camwindow", "Camera window", G, "glass", "camwindow", explode=EXS, info="40 x 3 mm borosilicate disc with a hydrophobic coating.", ref="D07")
     cbv, cbf = merge(box_mesh(-11, 11, -9, 9, 8, 16) if 'box_mesh' in globals() else cylinder(10, 8, 16, 24), cylinder(4, 16, 22, 24))
-    add_geom("camboard", xf(cbv, T(RCAM, (S['x'] - C['plate_x'], 0, zc_ax))), cbf, 30)
+    add_geom("camboard", xf(cbv, T(RCAM, (S['x'] + C['plate_x'], 0, zc_ax))), cbf, 30)
     put("camboard", "Camera (XIAO ESP32S3 Sense)", G, "black", "camboard", explode=EXS, interior=True,
         info="ESP32-S3 with an OV3660 camera (2048 x 1536) and a microSD card; switched 5 V and a UART from the companion ESP32-S3.", ref="D07, D30")
     put("P20", "P20 Nav light clamp", G, "asa", stl_geom("P20_nav_light_clamp"), T(np.eye(3), (S['x'], 0, 585)), explode=EXS, part="P20",
