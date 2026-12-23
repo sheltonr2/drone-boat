@@ -7,7 +7,7 @@
 > - **The hold at 49.70°N 5.20°W may lie in ship traffic.** It is close to the direct line between the traffic lanes south of Scilly and those off the Casquets. Check the current chart (Admiralty 1123 and 2649) and ship-density data before settling it.
 > - **Icebergs.** 42°N 48°W is not always clear of them ([Route_MidAtlantic.md](Route_MidAtlantic.md)). Check the International Ice Patrol chart before launch.
 > - **The autopilot had no land check in storms** (wind over 20 m/s). The simulator now has one as an option; the boat's software must have it too.
-> - **The simulator left out some power use,** the wing's shadow on the panels and growth on the keel and rudders. Run 046 repeats plan B with these corrected. Until it is in, treat the figures below as a little high.
+> - **The simulator left out some power use,** the wing's shadow on the panels and growth on the keel and rudders. Run 046 repeated plan B with these corrected: 81.9% arrive, no real change from 81.4%, but fewer are still reporting (52.6% against 56.6%). See [the section below](#plan-b-with-the-corrected-simulator-run-046-22-dec-2026).
 
 ## Why these choices
 
@@ -308,6 +308,27 @@ On Natural Earth the plan scored 81.6% (run 034). The plan's approach passes abo
 - **The two checks work together.** Neither alone does much; together they cut Scilly groundings roughly in half on both routes and add about half a point of arrivals. The two restarted boats that still ground do turn away, but only about 6 km off St Agnes, too late to claw off against 0.5 m/s of tide. A wider stand-off round Scilly would be the next thing to test.
 - **B90 no longer has a Scilly margin.** With the checks, B has 8 Scilly groundings and B90 9, and B arrives slightly more often (B90 - B -1.3, -3.5 to +0.8, paired; -1.0 on 2021-2024 alone). B90's lower total groundings (12 against 15) come from the Azores, not the approach.
 - **Recommendation, for Randolph to decide:** stay with plan B (the approach already adopted) and drop the B90 proposal. Put the fine and track land checks in the boat's mission software, and plan its route to keep well clear of Scilly in an easterly.
+
+## Plan B with the corrected simulator (run 046, 22 Dec 2026)
+
+Five cases of 1,250 voyages each on 2021–2025 weather, with the corrections from the 21 December review switched on: navigation light and limp-home standby power, wing shadow on the panels (power lost assumed to be twice the area shaded), growth on the keel and rudders, near-land hazards out to 100 km, the historical radio failure rate, and the fine, track and storm land checks. Each comparison is paired by seed. Analysis: [`collab/runs_046`](../collab/runs_046/).
+
+| Case | Arrive (95% range) | Still reporting | Battery fell below 25% | Aground (on Scilly) | Arrivals against corrected |
+|---|---|---|---|---|---|
+| Rev F before the corrections (run 044) | 81.4% (79.2–83.5) | 56.6% | 3.4% | 22 (15) | |
+| **Corrected** | **81.9%** (79.7–84.1) | **52.6%** | **4.3%** | **23 (15)** | |
+| Autopilot at 2.25 W instead of 1.1 W | 80.3% (78.2–82.6) | 51.6% | **28.0%** | 27 (17) | −1.6 (−3.0 to −0.2) |
+| **No credit for untested parts** | **64.0%** (61.4–66.6) | **33.6%** | 17.0% | 25 (9) | **−17.9 (−20.6 to −15.2)** |
+| Approach 60–70 km south of Scilly | 82.8% (80.6–84.8) | 53.0% | 5.4% | **13 (6)** | +0.9 (−1.2 to +2.9) |
+| 12-hour land look-ahead | 82.2% (80.0–84.3) | 53.1% | 4.1% | 20 (14) | +0.2 (−0.3 to +0.8) |
+
+- **The corrections don't change the arrival figure.** They do cut the share still reporting by 4.0 points (−7.0 to −1.0), mostly because the radio failure rate went back up: modem failures among boats that arrived on the backup tracker alone rose from 76 to 155.
+- **The credits matter most.** Potted electronics, sealed servos, the weed-shedding keel and the measured wing shape are worth 18 points of arrivals and 19 of reporting between them, and none has been tested.
+- **A thirsty autopilot is a smaller problem than the review said.** At 2.25 W the battery falls below 25% at least once in 28% of voyages, but most recover and arrive. The review's figure of about 7 in 10 came from made-up weather, not the real record. It still leaves little margin, so measure it. Heavy autopilot draw and no credits have not been run together.
+- **Passing wider of Scilly cuts groundings** from 23 to 13 (−0.8 points, −1.6 to 0.0) for about 4 hours more at sea. Arrivals don't change measurably. Waypoints tested: 49.20°N 7.20°W and 49.30°N 6.30°W.
+- **The 12-hour look-ahead adds nothing worth having.** It changed the outcome of 31 voyages in 1,250.
+- **The 045b land-check gain didn't repeat here.** Scilly groundings were 15 with the checks on, against 8 in run 045b. The corrected boat meets different weather, and the difference is within chance (+0.6 points, −0.2 to +1.3).
+- **Recommendation, for Randolph to decide:** move the two approach waypoints to the wider pair. Nothing has been changed.
 
 ## Launch window on four years of weather (15 Nov 2026, runs 019a–c)
 

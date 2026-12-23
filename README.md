@@ -31,8 +31,8 @@ This is a 1.5 m self-righting sailboat with a rigid wing sail, solar power and t
 
 ## Where things stand
 
-- **Simulator:** 81.4% of plan B voyages arrive (1,250 voyages, 2021–2025 weather; [Launch_Plan.md](docs/Launch_Plan.md)). That number compares designs; it isn't the real odds. For the first boat, plan on 10–20% ([Executive_Summary.md](docs/Executive_Summary.md)).
-- **Review of 21 Dec 2026:** the hull, stability and structure hold up. The autopilot's power draw is the biggest open question, and the holding point needs a check against ship traffic. Corrections are being run as run 046.
+- **Simulator:** 81.9% of plan B voyages arrive, or 64.0% with no credit for untested parts (run 046: 1,250 voyages each, 2021–2025 weather; [Launch_Plan.md](docs/Launch_Plan.md)). That number compares designs; it isn't the real odds. For the first boat, plan on 10–20% ([Executive_Summary.md](docs/Executive_Summary.md)).
+- **Review of 21 Dec 2026:** the hull, stability and structure hold up. The biggest gap is testing the parts the simulator gives credit for. The autopilot's power draw needs measuring, and the holding point needs a check against ship traffic.
 - **Earlier findings** are in the docs for each revision, from [Rev B](docs/Simulation_RevB.md) and [Rev C](docs/Design_RevC.md) on, and in [`collab/LOG.md`](collab/LOG.md).
 
 ## Ideas borrowed from other projects

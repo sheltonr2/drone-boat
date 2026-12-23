@@ -1,0 +1,584 @@
+{
+ "cases": {
+  "044 Rev F": {
+   "voyages": 1250,
+   "arrive": [
+    81.4,
+    79.2,
+    83.5
+   ],
+   "reporting": [
+    56.6,
+    53.8,
+    59.4
+   ],
+   "battery under 25% (SAFE)": [
+    3.4,
+    2.4,
+    4.4
+   ],
+   "aground": [
+    1.8,
+    1.1,
+    2.5
+   ],
+   "aground on Scilly": [
+    1.2,
+    0.6,
+    1.8
+   ],
+   "median_days": 116.36,
+   "lowest_charge": {
+    "median": 0.853,
+    "worst 5%": 0.723,
+    "worst 1%": 0.231
+   },
+   "outcomes": {
+    "arrived_tracked": 309,
+    "arrived_reporting": 708,
+    "lost": 119,
+    "aground": 22,
+    "at_sea_timeout": 62,
+    "arrived_silent": 26,
+    "arrived_adrift": 4
+   },
+   "aground_by_place": {
+    "Scilly": 15,
+    "Azores": 5,
+    "Newfoundland and Labrador": 1,
+    "Lizard and Cornwall": 1
+   },
+   "arrive_by_year": {
+    "2021": 78.4,
+    "2022": 82.0,
+    "2023": 81.6,
+    "2024": 84.8,
+    "2025": 80.0
+   },
+   "safe_and_arrived": 14.3
+  },
+  "045b fine + track": {
+   "voyages": 1250,
+   "arrive": [
+    81.8,
+    79.7,
+    84.0
+   ],
+   "reporting": [
+    56.9,
+    54.1,
+    59.6
+   ],
+   "battery under 25% (SAFE)": [
+    3.4,
+    2.5,
+    4.6
+   ],
+   "aground": [
+    1.2,
+    0.6,
+    1.8
+   ],
+   "aground on Scilly": [
+    0.6,
+    0.2,
+    1.1
+   ],
+   "median_days": 116.32,
+   "lowest_charge": {
+    "median": 0.853,
+    "worst 5%": 0.724,
+    "worst 1%": 0.231
+   },
+   "outcomes": {
+    "arrived_tracked": 312,
+    "arrived_reporting": 711,
+    "lost": 119,
+    "at_sea_timeout": 62,
+    "arrived_silent": 27,
+    "arrived_adrift": 4,
+    "aground": 15
+   },
+   "aground_by_place": {
+    "Azores": 5,
+    "Scilly": 8,
+    "Newfoundland and Labrador": 1,
+    "Lizard and Cornwall": 1
+   },
+   "arrive_by_year": {
+    "2021": 78.4,
+    "2022": 82.0,
+    "2023": 82.0,
+    "2024": 84.8,
+    "2025": 82.0
+   },
+   "safe_and_arrived": 16.3
+  },
+  "corrected": {
+   "voyages": 1250,
+   "arrive": [
+    81.9,
+    79.7,
+    84.1
+   ],
+   "reporting": [
+    52.6,
+    49.9,
+    55.4
+   ],
+   "battery under 25% (SAFE)": [
+    4.3,
+    3.2,
+    5.4
+   ],
+   "aground": [
+    1.8,
+    1.1,
+    2.6
+   ],
+   "aground on Scilly": [
+    1.2,
+    0.6,
+    1.8
+   ],
+   "median_days": 117.75,
+   "lowest_charge": {
+    "median": 0.825,
+    "worst 5%": 0.326,
+    "worst 1%": 0.211
+   },
+   "outcomes": {
+    "arrived_tracked": 366,
+    "arrived_reporting": 658,
+    "arrived_silent": 33,
+    "lost": 110,
+    "aground": 23,
+    "at_sea_timeout": 55,
+    "arrived_adrift": 5
+   },
+   "aground_by_place": {
+    "Scilly": 15,
+    "Lizard and Cornwall": 4,
+    "Azores": 3,
+    "other": 1
+   },
+   "arrive_by_year": {
+    "2021": 75.6,
+    "2022": 86.0,
+    "2023": 78.8,
+    "2024": 85.6,
+    "2025": 83.6
+   },
+   "safe_and_arrived": 37.0
+  },
+  "ap225": {
+   "voyages": 1250,
+   "arrive": [
+    80.3,
+    78.2,
+    82.6
+   ],
+   "reporting": [
+    51.6,
+    48.9,
+    54.3
+   ],
+   "battery under 25% (SAFE)": [
+    28.0,
+    25.4,
+    30.5
+   ],
+   "aground": [
+    2.2,
+    1.4,
+    3.0
+   ],
+   "aground on Scilly": [
+    1.4,
+    0.7,
+    2.0
+   ],
+   "median_days": 117.32,
+   "lowest_charge": {
+    "median": 0.45,
+    "worst 5%": 0.212,
+    "worst 1%": 0.206
+   },
+   "outcomes": {
+    "at_sea_timeout": 58,
+    "arrived_tracked": 359,
+    "arrived_reporting": 645,
+    "arrived_silent": 33,
+    "aground": 27,
+    "lost": 123,
+    "arrived_adrift": 5
+   },
+   "aground_by_place": {
+    "Lizard and Cornwall": 4,
+    "Scilly": 17,
+    "Azores": 3,
+    "other": 3
+   },
+   "arrive_by_year": {
+    "2021": 74.0,
+    "2022": 87.6,
+    "2023": 75.2,
+    "2024": 82.4,
+    "2025": 82.4
+   },
+   "safe_and_arrived": 72.9
+  },
+  "nocredit": {
+   "voyages": 1250,
+   "arrive": [
+    64.0,
+    61.4,
+    66.6
+   ],
+   "reporting": [
+    33.6,
+    31.0,
+    36.2
+   ],
+   "battery under 25% (SAFE)": [
+    17.0,
+    15.0,
+    19.2
+   ],
+   "aground": [
+    2.0,
+    1.3,
+    2.8
+   ],
+   "aground on Scilly": [
+    0.7,
+    0.3,
+    1.2
+   ],
+   "median_days": 123.17,
+   "lowest_charge": {
+    "median": 0.814,
+    "worst 5%": 0.212,
+    "worst 1%": 0.0
+   },
+   "outcomes": {
+    "arrived_tracked": 380,
+    "arrived_reporting": 420,
+    "at_sea_timeout": 212,
+    "arrived_silent": 26,
+    "lost": 175,
+    "aground": 25,
+    "arrived_adrift": 12
+   },
+   "aground_by_place": {
+    "Scilly": 9,
+    "Newfoundland and Labrador": 1,
+    "Lizard and Cornwall": 6,
+    "Azores": 7,
+    "other": 2
+   },
+   "arrive_by_year": {
+    "2021": 56.0,
+    "2022": 70.0,
+    "2023": 63.6,
+    "2024": 61.6,
+    "2025": 68.8
+   },
+   "safe_and_arrived": 31.5
+  },
+  "wide": {
+   "voyages": 1250,
+   "arrive": [
+    82.8,
+    80.6,
+    84.8
+   ],
+   "reporting": [
+    53.0,
+    50.2,
+    55.8
+   ],
+   "battery under 25% (SAFE)": [
+    5.4,
+    4.2,
+    6.7
+   ],
+   "aground": [
+    1.0,
+    0.6,
+    1.7
+   ],
+   "aground on Scilly": [
+    0.5,
+    0.2,
+    0.9
+   ],
+   "median_days": 117.97,
+   "lowest_charge": {
+    "median": 0.825,
+    "worst 5%": 0.243,
+    "worst 1%": 0.215
+   },
+   "outcomes": {
+    "arrived_tracked": 372,
+    "arrived_reporting": 663,
+    "lost": 107,
+    "arrived_adrift": 4,
+    "at_sea_timeout": 60,
+    "aground": 13,
+    "arrived_silent": 31
+   },
+   "aground_by_place": {
+    "Lizard and Cornwall": 3,
+    "Azores": 4,
+    "Scilly": 6
+   },
+   "arrive_by_year": {
+    "2021": 77.2,
+    "2022": 86.0,
+    "2023": 84.0,
+    "2024": 82.8,
+    "2025": 84.0
+   },
+   "safe_and_arrived": 29.4
+  },
+  "hours12": {
+   "voyages": 1250,
+   "arrive": [
+    82.2,
+    80.0,
+    84.3
+   ],
+   "reporting": [
+    53.1,
+    50.3,
+    55.9
+   ],
+   "battery under 25% (SAFE)": [
+    4.1,
+    3.0,
+    5.3
+   ],
+   "aground": [
+    1.6,
+    1.0,
+    2.3
+   ],
+   "aground on Scilly": [
+    1.1,
+    0.6,
+    1.8
+   ],
+   "median_days": 117.91,
+   "lowest_charge": {
+    "median": 0.826,
+    "worst 5%": 0.449,
+    "worst 1%": 0.211
+   },
+   "outcomes": {
+    "arrived_tracked": 363,
+    "arrived_reporting": 664,
+    "arrived_silent": 34,
+    "lost": 108,
+    "aground": 20,
+    "at_sea_timeout": 55,
+    "arrived_adrift": 6
+   },
+   "aground_by_place": {
+    "Scilly": 14,
+    "Azores": 3,
+    "Lizard and Cornwall": 3
+   },
+   "arrive_by_year": {
+    "2021": 76.0,
+    "2022": 86.0,
+    "2023": 79.2,
+    "2024": 86.0,
+    "2025": 83.6
+   },
+   "safe_and_arrived": 41.2
+  }
+ },
+ "paired": {
+  "corrected minus 044 Rev F": {
+   "n": 1250,
+   "arrive": [
+    0.6,
+    -2.0,
+    3.0
+   ],
+   "reporting": [
+    -4.0,
+    -7.0,
+    -1.0
+   ],
+   "battery under 25% (SAFE)": [
+    1.0,
+    -0.4,
+    2.3
+   ],
+   "aground": [
+    0.1,
+    -1.0,
+    1.0
+   ],
+   "aground on Scilly": [
+    0.0,
+    -0.8,
+    0.8
+   ],
+   "extra_days": 0.55,
+   "voyages_changed": 515
+  },
+  "corrected minus 045b fine + track": {
+   "n": 1250,
+   "arrive": [
+    0.1,
+    -2.3,
+    2.6
+   ],
+   "reporting": [
+    -4.2,
+    -7.2,
+    -1.2
+   ],
+   "battery under 25% (SAFE)": [
+    0.9,
+    -0.5,
+    2.2
+   ],
+   "aground": [
+    0.6,
+    -0.2,
+    1.5
+   ],
+   "aground on Scilly": [
+    0.6,
+    -0.2,
+    1.3
+   ],
+   "extra_days": 0.55,
+   "voyages_changed": 511
+  },
+  "ap225 minus corrected": {
+   "n": 1250,
+   "arrive": [
+    -1.6,
+    -3.0,
+    -0.2
+   ],
+   "reporting": [
+    -1.0,
+    -2.4,
+    0.2
+   ],
+   "battery under 25% (SAFE)": [
+    23.7,
+    21.2,
+    26.0
+   ],
+   "aground": [
+    0.3,
+    -0.2,
+    1.0
+   ],
+   "aground on Scilly": [
+    0.2,
+    -0.2,
+    0.6
+   ],
+   "extra_days": 0.0,
+   "voyages_changed": 106
+  },
+  "nocredit minus corrected": {
+   "n": 1250,
+   "arrive": [
+    -17.9,
+    -20.6,
+    -15.2
+   ],
+   "reporting": [
+    -19.0,
+    -21.8,
+    -16.3
+   ],
+   "battery under 25% (SAFE)": [
+    12.7,
+    10.6,
+    14.8
+   ],
+   "aground": [
+    0.2,
+    -0.8,
+    1.1
+   ],
+   "aground on Scilly": [
+    -0.5,
+    -1.2,
+    0.2
+   ],
+   "extra_days": 0.0,
+   "voyages_changed": 523
+  },
+  "wide minus corrected": {
+   "n": 1250,
+   "arrive": [
+    0.9,
+    -1.2,
+    2.9
+   ],
+   "reporting": [
+    0.4,
+    -2.1,
+    2.8
+   ],
+   "battery under 25% (SAFE)": [
+    1.1,
+    -0.1,
+    2.3
+   ],
+   "aground": [
+    -0.8,
+    -1.6,
+    0.0
+   ],
+   "aground on Scilly": [
+    -0.7,
+    -1.4,
+    -0.1
+   ],
+   "extra_days": 0.15,
+   "voyages_changed": 340
+  },
+  "hours12 minus corrected": {
+   "n": 1250,
+   "arrive": [
+    0.2,
+    -0.3,
+    0.8
+   ],
+   "reporting": [
+    0.5,
+    -0.2,
+    1.3
+   ],
+   "battery under 25% (SAFE)": [
+    -0.2,
+    -0.6,
+    0.1
+   ],
+   "aground": [
+    -0.2,
+    -0.6,
+    0.1
+   ],
+   "aground on Scilly": [
+    -0.1,
+    -0.4,
+    0.2
+   ],
+   "extra_days": 0.0,
+   "voyages_changed": 31
+  }
+ }
+}

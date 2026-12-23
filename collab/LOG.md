@@ -2,6 +2,14 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-23, 01:30 UTC (22 Dec, 20:30 local): run 046 finished; the power risk was overstated
+
+- Run 046 ran 06:32 to 20:06 local, 5 x 1,250 voyages, no errors. Results in results/2026-12-22_plan046_*, analysis in collab/runs_046.
+- Corrected plan B: 81.9% arrive (044: 81.4%), 52.6% still reporting (56.6%). No untested credits: 64.0% and 33.6%.
+- Autopilot at 2.25 W: 80.3% arrive, 28% drop below 25% battery at least once (4.3% at 1.1 W). The review said about 7 in 10, from 80 voyages on made-up weather. That was wrong for real weather; corrected in the Executive Summary, README, Build Plan and the review document.
+- Wider pass south of Scilly: groundings 23 to 13, arrivals +0.9 (-1.2 to +2.9). 12 h land look-ahead: +0.2 (-0.3 to +0.8), not worth having.
+- For Randolph to decide: the wider approach waypoints (49.20N 7.20W, 49.30N 6.30W). Nothing changed, nothing queued, nothing posted.
+
 ## 2026-12-22, 11:45 UTC (06:45 local): simulator and documents corrected; run 046 started
 
 - Randolph approved both: fix the simulator and the out-of-date documents, then queue the corrected plan B runs.

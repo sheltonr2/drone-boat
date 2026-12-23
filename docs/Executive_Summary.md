@@ -8,7 +8,7 @@ The plan is a 1.5 m, self-righting autonomous sailboat with a rigid wing sail (R
 
 - **Parts:** about $5,040, including the $630 YB3 backup tracker and spares. Satellite airtime is about $42 a month, plus the tracker's own.
 - **Build time:** 9–13 months through five test gates, then a launch in the 1–20 May 2028 window.
-- **Odds:** for the first boat, plan on **10–20%** that it reaches Europe still sailing and reporting. The simulator gives about 81%, but that figure relies on parts and tests that don't exist yet (see [Odds](#odds-of-success)).
+- **Odds:** for the first boat, plan on **10–20%** that it reaches Europe still sailing and reporting. The simulator gives about 82%, or 64% with no credit for untested parts. The higher figure relies on parts and tests that don't exist yet (see [Odds](#odds-of-success)).
 - **Biggest risks:** water getting in, steering failure, weed or fishing line, and running short of power.
 
 ## Boat at a glance
@@ -84,10 +84,10 @@ A full review on 21 Dec 2026 found the hull, stability and structure sound, and 
 
 | Problem | What to do |
 | --- | --- |
-| **Autopilot power.** The budget allows 1.1 W. Published figures for an older Pixhawk setup are 2–2.5 W. In the review's test runs, that much draw put about 7 boats in 10 into safe mode at least once | Measure it on the bench first. If it's well over 1.1 W, change the autopilot board, the panels or both |
+| **Autopilot power.** The budget allows 1.1 W. Published figures for an older Pixhawk setup are 2–2.5 W. At 2.25 W, 28% of simulated voyages drop into safe mode at least once, against 4% at 1.1 W. Most recover: arrivals fall only from 82% to 80% | Measure it on the bench first. If it's well over 1.1 W, change the autopilot board, the panels or both |
 | **Steering all the time.** The power plan turns the autopilot off between tasks, but the boat needs it on to hold a course | Settle it with the measurement above |
 | **The holding point may lie in ship traffic,** between the Scilly and Casquets traffic lanes | Check the current chart and ship-density data; move the hold if it's busy |
-| **Credits not yet earned.** The simulator's 81% assumes potting, sealed servos and a weed-shedding keel all work. At the record's own rates it was 64%, and 20% still reporting | Run the bench and coastal tests that earn each credit |
+| **Credits not yet earned.** The simulator's 82% assumes potting, sealed servos and a weed-shedding keel all work. Without them it is 64%, and only 34% are still reporting on arrival. **This is the biggest gap** | Run the bench and coastal tests that earn each credit |
 | **Software still to write:** mission manager, power manager and limp-home code | Before the lake trials |
 
 ## Things to watch out for
@@ -114,7 +114,7 @@ A full review on 21 Dec 2026 found the hull, stability and structure sound, and 
 
 These are judgements, not calculations. They rest on the record: more than 30 teams tried the Microtransat crossing over 16 years and [only two finished](https://www.sciencetimes.com/articles/62633/20260922/robotic-sailboat-crosses-atlantic-after-traveling-5400-kilometers-without-human-intervention.htm), a base rate of about 5–7%. This boat should beat that because the winds and currents push it east even when it drifts, it can be commanded from shore, and it has a second tracker.
 
-The simulator gives 81.4% arrivals for this plan (1,250 voyages on 2021–2025 weather, [run 044](Launch_Plan.md)). Use it to compare designs and routes, not as the real odds.
+The simulator gives 81.9% arrivals for this plan, with 52.6% still reporting (1,250 voyages on 2021–2025 weather, [run 046](Launch_Plan.md)). Use it to compare designs and routes, not as the real odds.
 
 **What raises the odds most:** passing every gate, above all the 3-week coastal trial, and building a second hull that learns from the first.
 
