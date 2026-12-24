@@ -2,6 +2,11 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-24, 19:00 UTC (14:00 local): the run queue's check no longer opens a window
+
+- Randolph asked to stop a black window that kept popping up. It was the scheduled task DroneBoatRunQueue opening run_queue.bat every 5 minutes.
+- The task now starts simulator/run_queue_quiet.vbs, which has no window and starts run_queue.bat only when a request is waiting. Jobs still open their own window. Applied on the PC at 13:57 through the queue (run_queue_quiet_setup.bat); setup_run_queue.bat now does the same for a new PC.
+
 ## 2026-12-23, 01:30 UTC (22 Dec, 20:30 local): run 046 finished; the power risk was overstated
 
 - Run 046 ran 06:32 to 20:06 local, 5 x 1,250 voyages, no errors. Results in results/2026-12-22_plan046_*, analysis in collab/runs_046.
