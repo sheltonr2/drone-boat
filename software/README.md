@@ -59,7 +59,8 @@ ArduPilot steers, trims the wing and tacks. Every 10 minutes the mission manager
 
 **What the tests showed (25 Dec 2026)**
 
-- **Same decisions as the simulator's autopilot** with matching settings: identical in 20,000 random situations and in 40 of 40 whole voyages. So the simulator's results apply to this code (`collab/runs_047/match_test.py`).
+- **Same decisions as the simulator's autopilot** with matching settings: identical in 20,000 random situations and in 59 of 60 whole voyages; the other had the same outcome and ended about 200 m away after 182 days, most likely rounding. So the simulator's results apply to that core (`collab/runs_047/match_test.py`).
+- **With the boat's own settings** (3 km margin, its own mask, one gybe in storms) 39 of 60 arrived against 42 on made-up weather: too few to tell apart. It needs a full run on real weather.
 - **Against ArduPilot 4.8-dev's sailboat simulator:** it beat upwind to a mark, dropped to HOLD on a low battery and recovered, ran off in a storm, stopped at the end of its leg when the companion died, and went round the Isles of Scilly when the route led straight through them.
 - **Three faults found and fixed:** the boat passed Scilly at 200 m, because a bare line of sight grazes the coast (now about 3 km); in a storm with the target dead upwind it kept gybing; and a sharp corner in a route was cut. The simulator's own autopilot still has all three.
 
