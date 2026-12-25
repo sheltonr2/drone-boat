@@ -95,14 +95,14 @@ Use ArduPilot Rover's built-in sailboat mode for steering and sail trim. Your cu
 | Layer | Runs on | Source | What it does |
 | --- | --- | --- | --- |
 | Autopilot | Pixhawk | ArduPilot Rover (stock, sailboat mode) | Steering, tacking, wing trim, waypoint following |
-| Mission manager | ESP32 (MAVLink to the Pixhawk) | Custom, built with Claude Code | Route, weather avoidance, safe mode, watchdog. **Not written yet** |
+| Mission manager | ESP32 (MAVLink to the Pixhawk) | Custom, built with Claude Code | Route, land checks, storm rule, safe mode, leak pump, watchdog. Written 25 Dec 2026 ([`software/`](../software/README.md)), tested on a PC and against ArduPilot's simulator, not yet on hardware. Weather avoidance is a new route sent from shore |
 | Comms | ESP32 + RockBLOCK | Custom | Packing reports, unpacking and verifying commands, scheduling |
 | Power manager | ESP32 | Custom | Switches the sensors, camera and modem off between tasks. **Open problem:** this line used to switch the Pixhawk off too, but the boat has to steer the whole time ([Fatigue_Review.md](Fatigue_Review.md)), so the Pixhawk must stay on. The simulator allows it 1.1 W; published figures for an older Pixhawk setup are 2–2.5 W, which 20 W of panels can't always carry (28% of simulated voyages dropped below 25% battery at 2.25 W, run 046). Measure it on the bench before buying anything that depends on it. **Not written yet** |
 | Limp-home (Rev D) | Second ESP32, potted, in P21 | Custom, about 600 lines | Listens for the main box's heartbeat; after 10 silent minutes steers for the next waypoint with the starboard rudder and tail; hands back after 30 minutes of heartbeat |
 | Shore server | Small cloud service | Custom | Webhook receiver, decoder, command signer, database |
 | Dashboard | Web page | Custom | Map track, charts, command form, alerts by email or text |
 
-**Rev F, started 28 Nov 2026:** the comms, camera and shore parts are in [`software/`](../software/README.md): the message format (it replaces the SBD layout above), the shore server and dashboard, and the companion's comms and camera firmware, tested on a PC. The mission manager, power manager and limp-home code are still to write.
+**Rev F, started 28 Nov 2026:** the comms, camera and shore parts are in [`software/`](../software/README.md): the message format (it replaces the SBD layout above), the shore server and dashboard, and the companion's comms and camera firmware, tested on a PC. The mission manager followed on 25 Dec 2026. The power manager and limp-home code are still to write.
 
 **Build order with Claude Code**
 

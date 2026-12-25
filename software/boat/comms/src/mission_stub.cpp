@@ -1,6 +1,7 @@
 // Bench stand-in for the mission manager: no GPS, no autopilot. The clock is set by hand on the console
 // ("time <unix seconds>"), the report carries that time and a fixed position, and commands are printed.
-// Replace with the real mission manager; nothing here goes to sea.
+// Built only with -DMISSION_STUB; nothing here goes to sea.
+#ifdef MISSION_STUB
 #include <Arduino.h>
 #include <sys/time.h>
 #include "mission.h"
@@ -30,3 +31,6 @@ bool mission_point_at_sea(int32_t, int32_t) { return true; }
 void mission_apply(const dronemsg::Command& c) { Serial.printf("mission stub: would apply command op %u\n", c.op); }
 
 void mission_log(const char* line) { (void)line; }
+
+bool mission_console(const char*) { return false; }
+#endif

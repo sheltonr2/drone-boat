@@ -1,0 +1,16 @@
+# ArduPilot Rover settings the mission manager relies on (25 Dec 2026). Loaded by sitl_test.py. Not a full setup: calibration,
+# steering gains and servo ranges come from the bench and the lake.
+FRAME_CLASS 2
+SAIL_ENABLE 1
+# our legs stay at least 50 deg off the wind, so ArduPilot sails them directly and only tacks when a leg changes side
+SAIL_NO_GO_ANGLE 45
+# the mission manager moves this one: 25 normally, 3 in a storm to ease the wing
+SAIL_HEEL_MAX 25
+# after a leg runs out with no new one, stay near its end
+LOIT_TYPE 1
+SAIL_LOIT_RADIUS 50
+WP_RADIUS 50
+# no radio transmitter and no ground station at sea: neither may stop the boat
+FS_THR_ENABLE 0
+FS_GCS_ENABLE 0
+FS_CRASH_CHECK 0

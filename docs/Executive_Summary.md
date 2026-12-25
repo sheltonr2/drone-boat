@@ -62,7 +62,7 @@ Tools aren't included. The original target was $2,000. Each revision since has a
 ## Route and timing
 
 - **Launch:** 1–20 May 2028, from a charter boat about 45 km out on the Gulf Stream's inshore edge, clear of Diamond Shoals.
-- **Track:** the Gulf Stream, then south of the Grand Banks at 42°N 48°W, then in 40–45 km south of Scilly. The typical crossing in the simulator is 116 days.
+- **Track:** the Gulf Stream, then south of the Grand Banks at 42°N 48°W, then in 60–70 km south of Scilly. The typical crossing in the simulator is 116 days.
 - **Hold and pickup:** 49.70°N 5.20°W, about 50 km from Falmouth. The boat can't hold still there against the tide, so the pickup boat should meet it on arrival.
 - **Ice:** 42°N 48°W isn't always clear of icebergs. The ice limit came south of it in April 2017. Check the daily chart before and after launch.
 
@@ -88,7 +88,7 @@ A full review on 21 Dec 2026 found the hull, stability and structure sound, and 
 | **Steering all the time.** The power plan turns the autopilot off between tasks, but the boat needs it on to hold a course | Settle it with the measurement above |
 | **The holding point may lie in ship traffic,** between the Scilly and Casquets traffic lanes | Check the current chart and ship-density data; move the hold if it's busy |
 | **Credits not yet earned.** The simulator's 82% assumes potting, sealed servos and a weed-shedding keel all work. Without them it is 64%, and only 34% are still reporting on arrival. **This is the biggest gap** | Run the bench and coastal tests that earn each credit |
-| **Software still to write:** mission manager, power manager and limp-home code | Before the lake trials |
+| **Software still to write:** the power manager and the limp-home code. The mission manager was written on 25 Dec 2026 and passes its tests on a PC and against ArduPilot's own simulator; it has not run on the boat's hardware | Before the lake trials |
 
 ## Things to watch out for
 
@@ -120,7 +120,7 @@ The simulator gives 81.9% arrivals for this plan, with 52.6% still reporting (1,
 
 ## Decisions
 
-- **Made:** sail-only; Hatteras to Cornwall; 1–20 May 2028; the holding point south of the Lizard; Rev F with the camera and IMT modem.
+- **Made:** sail-only; Hatteras to Cornwall; 1–20 May 2028; an approach 60–70 km south of Scilly; the holding point south of the Lizard; Rev F with the camera and IMT modem.
 - **Open:** the autopilot board and panels, once the power is measured; a science sensor package; whether to move the holding point; who recovers the boat after the coastal trial.
 
 ## Related documents

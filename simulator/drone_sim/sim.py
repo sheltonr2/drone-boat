@@ -79,7 +79,10 @@ class Voyage:
                                      detail=sc.get("detail_coast"))
         self.rng = np.random.default_rng(sc["seed"])
         self.events = []
-        self.ap = Autopilot(design, sc, self.polar, self.land, self.event)
+        if design["autopilot"].get("mission_core"):          # the boat's own code steers (mission_bridge.py); off by default
+            from .mission_bridge import MissionAutopilot as AP
+        else: AP = Autopilot
+        self.ap = AP(design, sc, self.polar, self.land, self.event)
         self.fr = rates_for(sc)
         from .structure import load_tables
         self.struct = load_tables(design)     # structural failures in knockdowns (None = off)

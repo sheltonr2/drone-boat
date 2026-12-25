@@ -10,6 +10,8 @@ The simulator's default coastline is Natural Earth 1:50m. Near the launch and pi
 
 `make_detail_coast.py` rebuilds them from the raw downloads in this folder (`osm_coast_*.json`, `osm_reef_carib.json`, `noaa_enc_*.json`). The rules for what counts as a hazard for a 0.6 m-draft boat are in its `enc_hazards()`.
 
+**Rocks missing from every detailed Cornwall file (checked 25 Dec 2026):** Wolf Rock, the Seven Stones and the Runnelstone. The simulator logs how close boats come to them (the watch lines) but never grounds a boat on them. In run 046, 4 or 5 voyages in 1,250 passed within 1 km of one. The boat's own mask (`software/boat/lib/mission_core`) has them added by hand.
+
 **Coverage gaps.** NOAA's charts cover the US Virgin Islands at harbour scale, but the BVI only on the 1:100,000 coastal chart, and nothing east of 64.42W (eastern Virgin Gorda and Anegada). There, the hazards come from OpenStreetMap's shoreline and reefs only. Cornwall has no free official vector charts. Its rocks come from OpenStreetMap, which maps most drying rocks as islets, plus the existing watch lines (Manacles, Runnelstone, Wolf Rock, Seven Stones). Free seabed depth grids that could fill these gaps: EMODnet DTM (about 115 m, European waters and parts of the Caribbean) and the UKHO ADMIRALTY Marine Data Portal (UK survey bathymetry and wrecks, Open Government Licence). GEBCO (about 450 m, global) is too coarse for shoals.
 
 ## v2: depth data added (26 Nov 2026, runs 040 and 040c)

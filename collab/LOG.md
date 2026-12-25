@@ -2,6 +2,16 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-25, 22:45 UTC (17:45 local): mission manager written; approach moved out; run 047 started
+
+- Randolph approved four things ("yes to all"): write the mission manager, move the approach to 60-70 km south of Scilly, run the worst case, draft a reply to John's team (not posted; it waits for his approval).
+- **Plan decision:** approach waypoints now 49.20N 7.20W and 49.30N 6.30W. Scenario for new runs: collab/plan_current.json.
+- **Mission manager:** software/boat/lib/mission_core (decisions, coastline mask), mission_link (MAVLink), boat/comms/src/mission_main.cpp (firmware, syntax-checked only). All unit checks pass; it decides exactly like the simulator's autopilot with matching settings (20,000 situations); five scenarios pass against ArduPilot 4.8-dev's sailboat simulator (software/sitl_test.py).
+- Found on the way: a bare look-ahead line let the boat pass Scilly at 200 m, now about 3 km (John's team already use a 3 km lane); in a storm it gybed back and forth when the target was dead upwind; sharp corners in a route were cut. The simulator's own autopilot still has all three. Wolf Rock, the Seven Stones and the Runnelstone are not in the detailed Cornwall coast; added to the boat's mask.
+- To prove on the water: easing the wing in a storm through SAIL_HEEL_MAX (Test R), steering gains (Test S).
+- Simulator: autopilot key "mission_core" (off by default) sails it with the boat's code. 50 regression fingerprints identical.
+- **Run 047 STARTED 16:22 local:** the worst case, 2.25 W autopilot and no untested credits together, 1,250 voyages, on the old approach so it pairs with run 046. About 4 h.
+
 ## 2026-12-24, 19:00 UTC (14:00 local): the run queue's check no longer opens a window
 
 - Randolph asked to stop a black window that kept popping up. It was the scheduled task DroneBoatRunQueue opening run_queue.bat every 5 minutes.

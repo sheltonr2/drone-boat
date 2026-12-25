@@ -132,3 +132,10 @@ Any failure resets the 14-day count after the fix. Record the start date and the
 - **Test B (Rev E):** the model now expects about 28.5 kg and GM 0.18 m.
 - **Test I (Rev E): tune the wave filter.** On the lake in a chop, sail the gate course with the steering filter at 0 (off), 2, 4 and 6 s. Log the heading and count rudder movements from the servo commands. Pick the longest time constant that holds the course within about 5° RMS. The 6-DOF model expects 3–6 s, about 1,000 movements an hour, against several thousand unfiltered.
 - **Test G (Rev E): measure the sump.** With the boat level, pour water into the sump from a measuring jug until it shows above the rim at the probe. The drawings give about 1.2 L ([Flooded_Stability.md](Flooded_Stability.md)); the leak policy's SAFE limit should sit below what is measured.
+
+## Additions for the mission manager (25 Dec 2026)
+
+- **Test R, storm depower:** ArduPilot can't feather the wing and steer at the same time. In a storm the mission manager sets `SAIL_HEEL_MAX` to 3°, which should make ArduPilot ease the wing whenever the boat heels past that. On the lake in 12 m/s or more, set it by hand and check that the wing eases, the boat still steers at 140° to the wind, and waves rolling the boat don't make the tail servo hunt. ArduPilot's simulator can't show this, because its sailboat doesn't heel.
+- **Test S, steering gains:** in ArduPilot's simulator the stock gains hunt when running fast before a strong wind. Tune them on the lake at 0.5–1.5 m/s before Test I.
+- **Test T, companion failure at sea:** pull the companion's power while sailing a leg. The boat must finish the leg (15 km at most), stay near its end, and the limp-home controller must take over after 10 minutes.
+- **Bench: companion power.** The mission manager keeps the ESP32 awake. Measure its draw; the simulator allows 0.25 W for it and everything else that never sleeps.

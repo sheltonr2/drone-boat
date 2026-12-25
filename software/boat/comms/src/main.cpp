@@ -6,8 +6,8 @@
 //     driven with Ground Control's RockBLOCK-9704 library (JSPR);
 //   - the camera (XIAO ESP32S3 Sense) on UART1 behind the fifth load switch, spoken to with lib/camlink;
 //   - settings and the command key in flash (Preferences).
-// The mission manager (route, wind, autopilot over MAVLink) is not written yet: mission.h is its interface, and
-// mission_stub.cpp stands in for it on the bench.
+// The mission manager (route, land checks, safe mode, autopilot over MAVLink) runs in its own task, mission_main.cpp, because a
+// satellite session can block this loop for ten minutes. mission.h is its interface; -DMISSION_STUB swaps in the bench stand-in.
 //
 // Bench console on USB (115200): "key <64 hex digits>" stores the command key; "now" runs a session at once;
 // "status" prints the settings. The key never appears in this repository or in the console's replies.
@@ -150,7 +150,7 @@ static void console() {
       Serial.printf("key %s; last seq %lu; session %u; reports every %u min; photos %u a day from %02u UTC, %u bytes\n",
                     have_key ? "set" : "NOT SET", (unsigned long)settings.last_seq, settings.session, settings.report_min,
                     settings.photos_per_day, settings.photo_hour_utc, settings.photo_max);
-    }
+    } else mission_console(line);
   }
 }
 
