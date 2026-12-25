@@ -7,3 +7,4 @@ result_*.json
 .DS_Store
 .venv-bulk/
 build-files/source/out/
+software/boat/lib/mission_core/bin/

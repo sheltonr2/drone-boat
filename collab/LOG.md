@@ -2,6 +2,11 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-25, 22:50 UTC (17:50 local): reply posted; run 048 queued
+
+- Randolph approved both. The reply to John's team is on #50 (issuecomment-8078147263). It proposes ten matching launches with failures off, to trace their 39% against our 82%.
+- **Run 048 queued** behind 047: the adopted plan sailed by the boat's own mission manager, 1,250 voyages, paired with run 046 "wide". It checks the Windows build of the mission manager first and stops if it disagrees with the simulator. The build is on the PC only, not in the repo.
+
 ## 2026-12-25, 22:45 UTC (17:45 local): mission manager written; approach moved out; run 047 started
 
 - Randolph approved four things ("yes to all"): write the mission manager, move the approach to 60-70 km south of Scilly, run the worst case, draft a reply to John's team (not posted; it waits for his approval).

@@ -28,10 +28,13 @@ def lib():
     src = [os.path.join(LIB, p) for p in ("mission_core/src/mission_core.cpp", "mission_core/test/mission_capi.cpp", "dronemsg/src/dronemsg.cpp")]
     dep = src + [os.path.join(LIB, "mission_core/src", h) for h in ("mission_core.h", "vmg_table.h")]
     tag = hashlib.sha1(b"".join(open(p, "rb").read() for p in dep)).hexdigest()[:12]
-    so = os.path.join(tempfile.gettempdir(), f"mission_core_{tag}.so")
+    # Windows without a compiler: a copy built elsewhere for exactly these sources (the name carries their hash; not in the repo).
+    #   python -m ziglang c++ -target x86_64-windows-gnu -std=c++17 -O2 -shared -s -D_USE_MATH_DEFINES <sources, -I as below> -o ...
+    dll = os.path.join(LIB, "mission_core", "bin", f"mission_core_{tag}.dll"); win = os.name == "nt" and os.path.exists(dll)
+    so = dll if win else os.path.join(tempfile.gettempdir(), f"mission_core_{tag}.so")
     if not os.path.exists(so):
         cxx = shutil.which("g++") or shutil.which("clang++")
-        if not cxx: raise RuntimeError("the mission manager needs g++ or clang++ to run in the simulator")
+        if not cxx: raise RuntimeError(f"the mission manager needs g++ or clang++, or {dll}")
         tmp = f"{so}.{os.getpid()}"
         subprocess.run([cxx, "-std=c++17", "-O2", "-shared", "-fPIC", *src, "-I" + os.path.join(LIB, "mission_core/src"),
                         "-I" + os.path.join(LIB, "dronemsg/src"), "-o", tmp], check=True); os.replace(tmp, so)

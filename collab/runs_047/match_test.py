@@ -42,6 +42,7 @@ if __name__ == "__main__":
         if not same and diff < 6: print("  differs", {k: round(v, 3) for k, v in s.items() if k != "leak_alarm"}, e, x, y, b.ap.out.why)
     print(f"1. {n} situations, {diff} decided differently; reasons seen {dict(sorted(act.items()))}")
     N = int(sys.argv[1]) if len(sys.argv) > 1 else 6
+    if N == 0: print("OK" if not diff else "FAILED"); sys.exit(diff != 0)      # only the situations (run 048 checks the Windows build this way)
     with ProcessPoolExecutor(2) as ex: res = {(h, i): r for h, i, *r in ex.map(voyage, [(h, i) for i in range(N) for h in ("", "match", "boat")], chunksize=1)}
     near = lambda x, y: x[0] == y[0] and x[1] == y[1] and x[3] == y[3] and all(abs(x[2][k] - y[2][k]) < 1e-9 for k in ("lat", "lon"))
     same = sum(near(res["", i], res["match", i]) for i in range(N)); ok = lambda h: sum(res[h, i][0] in ("arrived_reporting", "arrived_tracked") for i in range(N))
