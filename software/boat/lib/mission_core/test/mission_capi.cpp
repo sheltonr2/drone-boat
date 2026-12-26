@@ -15,6 +15,10 @@ void* mc_new(const double* route, int n, LandFn f, const unsigned char* mask, in
   LatLon r[50]; for (int i = 0; i < n && i < 50; i++) r[i] = {route[2 * i], route[2 * i + 1]};
   b->m->start_new(r, n); return b;
 }
+void mc_margin(void* p, double km) {   // simulator trials of another distance to keep off land; call it straight after mc_new
+  Box* b = (Box*)p; State s; b->m->save(s); delete b->m; b->cfg.margin_km = km;
+  b->m = new Mission(b->cfg, b->mask.ok() ? (const Land&)b->mask : (const Land&)b->fn); b->m->restore(s);
+}
 void mc_free(void* p) { Box* b = (Box*)p; delete b->m; delete b; }
 void mc_mode(void* p, int mode, const CNav* c) { dronemsg::Command k; memset(&k, 0, sizeof k); k.op = dronemsg::MODE; k.a.mode = mode; Nav n; n.gps_ok = c->gps_ok; n.pos = {c->lat, c->lon}; ((Box*)p)->m->apply(k, n); }
 void mc_hold(void* p, double la, double lo, double r) { dronemsg::Command k; memset(&k, 0, sizeof k); k.op = dronemsg::HOLD; k.a.hold.p = {(int)(la * 1e7), (int)(lo * 1e7)}; k.a.hold.radius_m = r; ((Box*)p)->m->apply(k, Nav()); }

@@ -331,6 +331,22 @@ Five cases of 1,250 voyages each on 2021–2025 weather, with the corrections fr
 - **The 045b land-check gain didn't repeat here.** Scilly groundings were 15 with the checks on, against 8 in run 045b. The corrected boat meets different weather, and the difference is within chance (+0.6 points, −0.2 to +1.3).
 - **Decided (Randolph, 25 Dec 2026):** the two approach waypoints move to the wider pair, 49.20°N 7.20°W and 49.30°N 6.30°W.
 
+### The adopted plan sailed by the boat's own mission manager (run 048, 26 Dec 2026)
+
+The same 1,250 voyages as the wide approach above, with the boat's code deciding instead of the simulator's autopilot. Analysis: [`collab/runs_048`](../collab/runs_048/).
+
+| | Simulator's autopilot | Mission manager | Difference (95% range) |
+|---|---|---|---|
+| Arrive | 82.8% | **81.8%** (79.6–83.9) | −1.0 (−3.5 to +1.6) |
+| Still reporting | 53.0% | **53.0%** | 0.0 (−3.2 to +3.3) |
+| Battery fell below 25% | 5.4% | 6.3% | +0.9 (−0.6 to +2.6) |
+| Aground (on Scilly) | 13 (6) | 14 (8) | +0.1 (−0.7 to +0.9) |
+
+- **No measurable difference**, so the plan's figures hold for the code that will be on the boat.
+- **Eleven of the 14 groundings had lost their steering, wing or main box.** Of the other three, one had a rudder out, one was fouled and had been low on battery, and one (seed 2195) had no failures at all: it was carried on to Scilly.
+- **More boats passed within 5 km of Scilly** (32 against 15). We don't know why.
+- **Keeping 6 km off land instead of 3 looks better near Scilly.** In a harsh test (sound boats released 12–35 km south of Scilly, real September 2021 wind, made-up tide) groundings fell from 27 to 11 in 1,000. The first 500 boats chose the figure (18 to 7); 500 fresh ones gave 9 to 4, which alone is within chance. About 3% fewer reached the hold within the test's six days. Not adopted: it needs a full run on real currents.
+
 ## Launch window on four years of weather (15 Nov 2026, runs 019a–c)
 
 Rev E1, 45 km off Hatteras → Cornwall, 500 voyages per window on 2021–2024 weather. The same seeds were used in each window, so the differences are paired. Analysis: [`window_analysis.py`](data/window_analysis.py).

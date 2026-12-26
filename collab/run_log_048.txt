@@ -1,0 +1,266 @@
+Run 048 started Fri 12/25/2026 19:42:03.43 
+1. 20000 situations, 0 decided differently; reasons seen {0: 7465, 1: 4042, 2: 1494, 3: 850, 4: 250, 5: 5897}
+OK
+[19:43:56] Monte Carlo: 1250 voyages, Plan B corrected, approach 60-70 km south of Scilly (run 046); 8 processes
+Building the speed polar for this design (about 10-30 s) ...
+[19:45:39] 10/1250 voyages done, 7 arrived
+[19:46:16] 20/1250 voyages done, 17 arrived
+[19:47:13] 30/1250 voyages done, 24 arrived
+[19:48:03] 40/1250 voyages done, 32 arrived
+[19:48:50] 50/1250 voyages done, 41 arrived
+[19:49:34] 60/1250 voyages done, 49 arrived
+[19:50:27] 70/1250 voyages done, 58 arrived
+[19:51:15] 80/1250 voyages done, 64 arrived
+[19:52:12] 90/1250 voyages done, 74 arrived
+[19:52:57] 100/1250 voyages done, 83 arrived
+[19:54:01] 110/1250 voyages done, 90 arrived
+[19:54:45] 120/1250 voyages done, 97 arrived
+[19:55:42] 130/1250 voyages done, 106 arrived
+[19:56:31] 140/1250 voyages done, 113 arrived
+[19:57:19] 150/1250 voyages done, 122 arrived
+[19:57:58] 160/1250 voyages done, 130 arrived
+[19:58:52] 170/1250 voyages done, 140 arrived
+[19:59:21] 180/1250 voyages done, 148 arrived
+[20:00:17] 190/1250 voyages done, 157 arrived
+[20:01:04] 200/1250 voyages done, 167 arrived
+[20:01:51] 210/1250 voyages done, 176 arrived
+[20:02:32] 220/1250 voyages done, 184 arrived
+[20:03:23] 230/1250 voyages done, 192 arrived
+[20:04:18] 240/1250 voyages done, 199 arrived
+[20:05:02] 250/1250 voyages done, 209 arrived
+[20:05:55] 260/1250 voyages done, 216 arrived
+[20:06:55] 270/1250 voyages done, 224 arrived
+[20:07:44] 280/1250 voyages done, 232 arrived
+[20:08:34] 290/1250 voyages done, 241 arrived
+[20:09:33] 300/1250 voyages done, 250 arrived
+[20:10:18] 310/1250 voyages done, 258 arrived
+[20:11:01] 320/1250 voyages done, 266 arrived
+[20:11:49] 330/1250 voyages done, 275 arrived
+[20:12:40] 340/1250 voyages done, 284 arrived
+[20:13:36] 350/1250 voyages done, 292 arrived
+[20:14:18] 360/1250 voyages done, 298 arrived
+[20:15:05] 370/1250 voyages done, 304 arrived
+[20:16:14] 380/1250 voyages done, 311 arrived
+[20:17:02] 390/1250 voyages done, 320 arrived
+[20:17:42] 400/1250 voyages done, 329 arrived
+[20:18:31] 410/1250 voyages done, 339 arrived
+[20:19:18] 420/1250 voyages done, 348 arrived
+[20:20:04] 430/1250 voyages done, 355 arrived
+[20:20:52] 440/1250 voyages done, 362 arrived
+[20:21:35] 450/1250 voyages done, 369 arrived
+[20:22:22] 460/1250 voyages done, 378 arrived
+[20:23:20] 470/1250 voyages done, 385 arrived
+[20:24:00] 480/1250 voyages done, 395 arrived
+[20:24:49] 490/1250 voyages done, 404 arrived
+[20:25:42] 500/1250 voyages done, 414 arrived
+[20:26:36] 510/1250 voyages done, 421 arrived
+[20:27:26] 520/1250 voyages done, 428 arrived
+[20:28:08] 530/1250 voyages done, 435 arrived
+[20:29:05] 540/1250 voyages done, 444 arrived
+[20:29:46] 550/1250 voyages done, 452 arrived
+[20:30:50] 560/1250 voyages done, 461 arrived
+[20:31:40] 570/1250 voyages done, 469 arrived
+[20:32:22] 580/1250 voyages done, 476 arrived
+[20:33:16] 590/1250 voyages done, 483 arrived
+[20:34:11] 600/1250 voyages done, 492 arrived
+[20:34:59] 610/1250 voyages done, 500 arrived
+[20:35:43] 620/1250 voyages done, 508 arrived
+[20:36:20] 630/1250 voyages done, 518 arrived
+[20:37:23] 640/1250 voyages done, 526 arrived
+[20:38:13] 650/1250 voyages done, 536 arrived
+[20:39:12] 660/1250 voyages done, 542 arrived
+[20:40:12] 670/1250 voyages done, 551 arrived
+[20:41:04] 680/1250 voyages done, 559 arrived
+[20:41:51] 690/1250 voyages done, 567 arrived
+[20:42:46] 700/1250 voyages done, 576 arrived
+[20:43:33] 710/1250 voyages done, 582 arrived
+[20:44:27] 720/1250 voyages done, 591 arrived
+[20:45:15] 730/1250 voyages done, 599 arrived
+[20:46:10] 740/1250 voyages done, 606 arrived
+[20:47:00] 750/1250 voyages done, 614 arrived
+[20:47:48] 760/1250 voyages done, 624 arrived
+[20:48:29] 770/1250 voyages done, 633 arrived
+[20:49:19] 780/1250 voyages done, 641 arrived
+[20:50:06] 790/1250 voyages done, 647 arrived
+[20:51:06] 800/1250 voyages done, 652 arrived
+[20:51:54] 810/1250 voyages done, 659 arrived
+[20:52:45] 820/1250 voyages done, 667 arrived
+[20:53:37] 830/1250 voyages done, 674 arrived
+[20:54:36] 840/1250 voyages done, 683 arrived
+[20:55:13] 850/1250 voyages done, 692 arrived
+[20:55:51] 860/1250 voyages done, 700 arrived
+[20:56:52] 870/1250 voyages done, 710 arrived
+[20:57:36] 880/1250 voyages done, 719 arrived
+[20:58:35] 890/1250 voyages done, 727 arrived
+[21:00:02] 900/1250 voyages done, 735 arrived
+[21:01:01] 910/1250 voyages done, 744 arrived
+[21:01:59] 920/1250 voyages done, 750 arrived
+[21:02:52] 930/1250 voyages done, 759 arrived
+[21:03:34] 940/1250 voyages done, 767 arrived
+[21:04:30] 950/1250 voyages done, 775 arrived
+[21:05:18] 960/1250 voyages done, 783 arrived
+[21:06:23] 970/1250 voyages done, 789 arrived
+[21:07:18] 980/1250 voyages done, 797 arrived
+[21:08:14] 990/1250 voyages done, 805 arrived
+[21:09:06] 1000/1250 voyages done, 811 arrived
+[21:10:11] 1010/1250 voyages done, 820 arrived
+[21:11:03] 1020/1250 voyages done, 828 arrived
+[21:11:49] 1030/1250 voyages done, 837 arrived
+[21:12:28] 1040/1250 voyages done, 846 arrived
+[21:13:20] 1050/1250 voyages done, 854 arrived
+[21:14:15] 1060/1250 voyages done, 863 arrived
+[21:15:15] 1070/1250 voyages done, 873 arrived
+[21:15:59] 1080/1250 voyages done, 881 arrived
+[21:16:48] 1090/1250 voyages done, 889 arrived
+[21:17:33] 1100/1250 voyages done, 898 arrived
+[21:18:43] 1110/1250 voyages done, 904 arrived
+[21:19:29] 1120/1250 voyages done, 912 arrived
+[21:20:39] 1130/1250 voyages done, 920 arrived
+[21:21:23] 1140/1250 voyages done, 930 arrived
+[21:22:06] 1150/1250 voyages done, 939 arrived
+[21:23:00] 1160/1250 voyages done, 946 arrived
+[21:23:45] 1170/1250 voyages done, 954 arrived
+[21:24:35] 1180/1250 voyages done, 963 arrived
+[21:25:28] 1190/1250 voyages done, 973 arrived
+[21:26:15] 1200/1250 voyages done, 979 arrived
+[21:27:13] 1210/1250 voyages done, 987 arrived
+[21:27:59] 1220/1250 voyages done, 996 arrived
+[21:29:03] 1230/1250 voyages done, 1005 arrived
+[21:29:48] 1240/1250 voyages done, 1014 arrived
+[21:30:23] 1250/1250 voyages done, 1023 arrived
+{
+ "runs": 1250,
+ "errors": 0,
+ "counts": {
+  "arrived_reporting": 663,
+  "arrived_tracked": 360,
+  "arrived_silent": 26,
+  "arrived_adrift": 3,
+  "at_sea_timeout": 73,
+  "aground": 14,
+  "lost": 111
+ },
+ "percent": {
+  "arrived_reporting": 53.0,
+  "arrived_tracked": 28.8,
+  "arrived_silent": 2.1,
+  "arrived_adrift": 0.2,
+  "at_sea_timeout": 5.8,
+  "aground": 1.1,
+  "lost": 8.9
+ },
+ "success_percent": 81.8,
+ "success_ci95": [
+  79.6,
+  83.8
+ ],
+ "by_launch_month": {
+  "05": {
+   "runs": 1250,
+   "arrived": 1023,
+   "success_percent": 81.8,
+   "success_ci95": [
+    79.6,
+    83.8
+   ]
+  }
+ },
+ "success_definition": "arrived_reporting + arrived_tracked",
+ "reporting_percent": 53.0,
+ "any_arrival_percent": 84.1,
+ "position_known_at_end_percent": 88.6,
+ "arrival_days": {
+  "median": 117.605,
+  "p10": 103.944,
+  "p90": 144.53,
+  "all": [
+  ]
+ },
+ "failure_causes": {
+  "Picked up by a fishing boat or passer-by": 64,
+  "Struck by a vessel": 45,
+  "Fouled by weed or fishing line": 21,
+  "Backup tracker failed": 9,
+  "Electronics failure": 9,
+  "Leak started": 8,
+  "One rudder servo jammed": 7,
+  "Companion computer hung": 6,
+  "Wing damaged in a knockdown": 5,
+  "Limp-home controller failed": 5,
+  "Tail servo jammed": 4,
+  "One rudder servo failed limp": 4,
+  "Rudder servo failed limp": 3,
+  "Tail servo failed": 2,
+  "Bilge pump failed": 2,
+  "Satellite modem or antenna failed": 2,
+  "Keel fin or its joint broke in a knockdown": 2,
+  "Collision damage": 1,
+  "aground": 1,
+  "One rudder servo stripped by a wave strike": 1
+ },
+ "mean_airtime_usd": 172.03,
+ "mean_knockdowns": 303.8
+}
+Saved ..\results\plan048_2021-2025_mission_wide_v2.json
+{
+ "runs": 1250,
+ "errors": 0,
+ "success_percent": 81.8,
+ "success_ci95": [
+  79.6,
+  83.8
+ ],
+ "reporting_percent": 53.0,
+ "any_arrival_percent": 84.1,
+ "position_known_at_end_percent": 88.6,
+ "percent": {
+  "arrived_reporting": 53.0,
+  "arrived_tracked": 28.8,
+  "arrived_silent": 2.1,
+  "arrived_adrift": 0.2,
+  "at_sea_timeout": 5.8,
+  "aground": 1.1,
+  "lost": 8.9
+ },
+ "arrival_days": {
+  "median": 117.605,
+  "p10": 103.944,
+  "p90": 144.53
+ },
+ "failure_causes": {
+  "Picked up by a fishing boat or passer-by": 64,
+  "Struck by a vessel": 45,
+  "Fouled by weed or fishing line": 21,
+  "Backup tracker failed": 9,
+  "Electronics failure": 9,
+  "Leak started": 8,
+  "One rudder servo jammed": 7,
+  "Companion computer hung": 6,
+  "Wing damaged in a knockdown": 5,
+  "Limp-home controller failed": 5,
+  "Tail servo jammed": 4,
+  "One rudder servo failed limp": 4,
+  "Rudder servo failed limp": 3,
+  "Tail servo failed": 2,
+  "Bilge pump failed": 2,
+  "Satellite modem or antenna failed": 2,
+  "Keel fin or its joint broke in a knockdown": 2,
+  "Collision damage": 1,
+  "aground": 1,
+  "One rudder servo stripped by a wave strike": 1
+ },
+ "by_launch_month": {
+  "05": {
+   "runs": 1250,
+   "arrived": 1023,
+   "success_percent": 81.8,
+   "success_ci95": [
+    79.6,
+    83.8
+   ]
+  }
+ },
+ "mean_airtime_usd": 172.03,
+ "mean_knockdowns": 303.8
+}
+=== DONE Fri 12/25/2026 21:30:26.57 

@@ -1,0 +1,285 @@
+{
+ "mission manager": {
+  "voyages": 1250,
+  "arrive": [
+   81.8,
+   79.6,
+   83.9
+  ],
+  "reporting": [
+   53.0,
+   50.2,
+   55.8
+  ],
+  "battery under 25% (SAFE)": [
+   6.3,
+   5.0,
+   7.8
+  ],
+  "aground": [
+   1.1,
+   0.6,
+   1.8
+  ],
+  "aground on Scilly": [
+   0.6,
+   0.2,
+   1.1
+  ],
+  "median_days": 117.42,
+  "outcomes": {
+   "arrived_tracked": 360,
+   "lost": 111,
+   "arrived_reporting": 663,
+   "arrived_silent": 26,
+   "arrived_adrift": 3,
+   "at_sea_timeout": 73,
+   "aground": 14
+  },
+  "aground_by_place": {
+   "Scilly": 8,
+   "other": 1,
+   "Azores": 4,
+   "Lizard and Cornwall": 1
+  }
+ },
+ "simulator autopilot (046 wide)": {
+  "voyages": 1250,
+  "arrive": [
+   82.8,
+   80.6,
+   84.8
+  ],
+  "reporting": [
+   53.0,
+   50.2,
+   55.8
+  ],
+  "battery under 25% (SAFE)": [
+   5.4,
+   4.2,
+   6.7
+  ],
+  "aground": [
+   1.0,
+   0.6,
+   1.7
+  ],
+  "aground on Scilly": [
+   0.5,
+   0.2,
+   0.9
+  ],
+  "median_days": 117.97,
+  "outcomes": {
+   "arrived_tracked": 372,
+   "arrived_reporting": 663,
+   "lost": 107,
+   "arrived_adrift": 4,
+   "at_sea_timeout": 60,
+   "aground": 13,
+   "arrived_silent": 31
+  },
+  "aground_by_place": {
+   "Lizard and Cornwall": 3,
+   "Azores": 4,
+   "Scilly": 6
+  }
+ },
+ "paired, mission manager minus simulator autopilot": {
+  "n": 1250,
+  "arrive": [
+   -1.0,
+   -3.5,
+   1.6
+  ],
+  "reporting": [
+   0.0,
+   -3.2,
+   3.3
+  ],
+  "battery under 25% (SAFE)": [
+   0.9,
+   -0.6,
+   2.6
+  ],
+  "aground": [
+   0.1,
+   -0.7,
+   0.9
+  ],
+  "aground on Scilly": [
+   0.2,
+   -0.4,
+   0.7
+  ],
+  "extra_days": 0.02,
+  "arrived_only_with_manager": 127,
+  "arrived_only_with_simulator": 139,
+  "outcome_changes": {
+   "arrived_tracked -> arrived_reporting": 146,
+   "arrived_reporting -> arrived_tracked": 139,
+   "arrived_reporting -> lost": 48,
+   "lost -> arrived_reporting": 38,
+   "lost -> arrived_tracked": 24,
+   "arrived_tracked -> lost": 22,
+   "arrived_tracked -> at_sea_timeout": 20,
+   "arrived_reporting -> at_sea_timeout": 17,
+   "at_sea_timeout -> arrived_reporting": 17,
+   "at_sea_timeout -> arrived_tracked": 14,
+   "arrived_silent -> arrived_tracked": 14,
+   "arrived_tracked -> arrived_silent": 12,
+   "arrived_silent -> arrived_reporting": 10,
+   "arrived_reporting -> arrived_silent": 8,
+   "aground -> arrived_reporting": 6,
+   "arrived_tracked -> aground": 6,
+   "lost -> at_sea_timeout": 5,
+   "arrived_silent -> at_sea_timeout": 5,
+   "arrived_reporting -> aground": 4,
+   "at_sea_timeout -> lost": 3,
+   "arrived_adrift -> arrived_tracked": 2,
+   "aground -> at_sea_timeout": 2,
+   "lost -> aground": 2,
+   "lost -> arrived_silent": 2,
+   "at_sea_timeout -> aground": 2,
+   "aground -> lost": 2,
+   "aground -> arrived_tracked": 2,
+   "arrived_reporting -> arrived_adrift": 1,
+   "arrived_adrift -> at_sea_timeout": 1,
+   "lost -> arrived_adrift": 1,
+   "aground -> arrived_silent": 1,
+   "arrived_silent -> lost": 1,
+   "arrived_tracked -> arrived_adrift": 1,
+   "arrived_adrift -> arrived_silent": 1,
+   "at_sea_timeout -> arrived_silent": 1
+  }
+ },
+ "aground with the manager": [
+  {
+   "seed": 1180,
+   "start": "2021-05-15",
+   "days": 115.5,
+   "lat": 49.92,
+   "lon": -6.36,
+   "place": "Scilly",
+   "simulator": "arrived_reporting"
+  },
+  {
+   "seed": 1197,
+   "start": "2023-05-10",
+   "days": 171.0,
+   "lat": 50.32,
+   "lon": -4.19,
+   "place": "other",
+   "simulator": "arrived_reporting"
+  },
+  {
+   "seed": 1210,
+   "start": "2021-05-02",
+   "days": 193.2,
+   "lat": 49.93,
+   "lon": -6.36,
+   "place": "Scilly",
+   "simulator": "arrived_tracked"
+  },
+  {
+   "seed": 1214,
+   "start": "2025-05-11",
+   "days": 180.3,
+   "lat": 49.87,
+   "lon": -6.39,
+   "place": "Scilly",
+   "simulator": "lost"
+  },
+  {
+   "seed": 1365,
+   "start": "2021-05-14",
+   "days": 168.7,
+   "lat": 49.87,
+   "lon": -6.4,
+   "place": "Scilly",
+   "simulator": "arrived_tracked"
+  },
+  {
+   "seed": 1446,
+   "start": "2022-05-09",
+   "days": 124.7,
+   "lat": 38.57,
+   "lon": -27.9,
+   "place": "Azores",
+   "simulator": "arrived_reporting"
+  },
+  {
+   "seed": 1530,
+   "start": "2021-05-07",
+   "days": 173.6,
+   "lat": 49.9,
+   "lon": -6.3,
+   "place": "Scilly",
+   "simulator": "lost"
+  },
+  {
+   "seed": 1679,
+   "start": "2025-05-18",
+   "days": 170.2,
+   "lat": 49.86,
+   "lon": -6.4,
+   "place": "Scilly",
+   "simulator": "at_sea_timeout"
+  },
+  {
+   "seed": 1787,
+   "start": "2023-05-19",
+   "days": 96.0,
+   "lat": 38.47,
+   "lon": -28.19,
+   "place": "Azores",
+   "simulator": "arrived_reporting"
+  },
+  {
+   "seed": 1878,
+   "start": "2024-05-13",
+   "days": 175.7,
+   "lat": 49.89,
+   "lon": -6.33,
+   "place": "Scilly",
+   "simulator": "at_sea_timeout"
+  },
+  {
+   "seed": 1980,
+   "start": "2021-05-02",
+   "days": 130.6,
+   "lat": 50.07,
+   "lon": -5.75,
+   "place": "Lizard and Cornwall",
+   "simulator": "arrived_tracked"
+  },
+  {
+   "seed": 2192,
+   "start": "2023-05-11",
+   "days": 150.0,
+   "lat": 37.75,
+   "lon": -25.23,
+   "place": "Azores",
+   "simulator": "arrived_tracked"
+  },
+  {
+   "seed": 2195,
+   "start": "2021-05-04",
+   "days": 126.8,
+   "lat": 49.87,
+   "lon": -6.41,
+   "place": "Scilly",
+   "simulator": "arrived_tracked"
+  },
+  {
+   "seed": 2196,
+   "start": "2022-05-03",
+   "days": 83.7,
+   "lat": 39.5,
+   "lon": -31.25,
+   "place": "Azores",
+   "simulator": "arrived_tracked"
+  }
+ ]
+}

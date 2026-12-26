@@ -2,6 +2,15 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-26, morning: run 048, the boat's own code on real weather
+
+- Ran 19:42 to 21:30 local, 25 Dec. Mission manager 81.8% arrive, 53.0% reporting; simulator's autopilot on the same voyages 82.8% and 53.0%. No measurable difference.
+- 14 aground (13 before). 11 had lost steering, wing or main box. One sound boat went on to Scilly (seed 2195), so we looked closer with `collab/runs_048/tide_test.py`: real September 2021 wind, made-up tide.
+  - Sound boats aground out of 1,000 released near Scilly: 27 with the 3 km margin, 11 with 6 km. On the second 500 alone the simulator's autopilot lost 46, against 9 and 4.
+  - Tried and dropped: working out the push of wind and tide as a vector for each heading (14 against 18 in 500 at 3 km, 12 against 7 at 6 km).
+- New simulator option, off by default: autopilot key `mission_margin_km`. Regression 0 of 50 changed; software tests pass. The boat's code is unchanged.
+- No reply yet from John's team on #50.
+
 ## 2026-12-26, 01:35 UTC (25 Dec, 20:35 local): run 047, the two bad cases together
 
 - Ran 16:22 to 19:39 local. 2.25 W autopilot AND no untested credits: 61.0% arrive, 31.9% still reporting, 37.0% drop below 25% battery at least once, 33 aground.

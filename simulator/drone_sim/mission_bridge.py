@@ -42,7 +42,7 @@ def lib():
     L.mc_new.argtypes = [C.POINTER(C.c_double), C.c_int, LANDFN, C.c_char_p, C.c_int, C.c_double, C.c_int, C.c_int]
     L.mc_step.argtypes = [C.c_void_p, C.POINTER(CNav), C.POINTER(COut), C.c_int]
     L.mc_mode.argtypes = [C.c_void_p, C.c_int, C.POINTER(CNav)]; L.mc_hold.argtypes = [C.c_void_p] + [C.c_double]*3
-    L.mc_free.argtypes = [C.c_void_p]; _lib = L
+    L.mc_margin.argtypes = [C.c_void_p, C.c_double]; L.mc_free.argtypes = [C.c_void_p]; _lib = L
     return L
 
 
@@ -54,6 +54,7 @@ class MissionAutopilot(Autopilot):
         self.mask = open(os.path.join(LIB, "mission_core/data/seamask.bin"), "rb").read() if boat else None
         self.h = self.L.mc_new((C.c_double*len(pts))(*pts), len(self.route), self.fn, self.mask, len(self.mask or b""),
                                18.0 if boat else self.ap["storm_tws_ms"], int(boat), 0)
+        if self.ap.get("mission_margin_km") is not None: self.L.mc_margin(self.h, self.ap["mission_margin_km"])   # off by default (26 Dec 2026)
         self.boat = boat; self.out = COut(); self.whys = {}
         if self.mode == "station": self.L.mc_hold(self.h, *self.station, self.station_r*1000)
         elif self.mode != "sail": self.L.mc_mode(self.h, MODES.index(self.mode), C.byref(CNav(gps_ok=1)))
