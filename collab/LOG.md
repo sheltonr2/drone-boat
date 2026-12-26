@@ -2,6 +2,10 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-26, 14:25 UTC (09:25 local): run 049 queued
+
+- Randolph approved it. Run 048's 1,250 voyages again with the mission manager keeping 6 km off land instead of 3. The run first checks the Windows build and that the setting takes effect.
+
 ## 2026-12-26, morning: run 048, the boat's own code on real weather
 
 - Ran 19:42 to 21:30 local, 25 Dec. Mission manager 81.8% arrive, 53.0% reporting; simulator's autopilot on the same voyages 82.8% and 53.0%. No measurable difference.
