@@ -345,7 +345,23 @@ The same 1,250 voyages as the wide approach above, with the boat's code deciding
 - **No measurable difference**, so the plan's figures hold for the code that will be on the boat.
 - **Eleven of the 14 groundings had lost their steering, wing or main box.** Of the other three, one had a rudder out, one was fouled and had been low on battery, and one (seed 2195) had no failures at all: it was carried on to Scilly.
 - **More boats passed within 5 km of Scilly** (32 against 15). We don't know why.
-- **Keeping 6 km off land instead of 3 looks better near Scilly.** In a harsh test (sound boats released 12–35 km south of Scilly, real September 2021 wind, made-up tide) groundings fell from 27 to 11 in 1,000. The first 500 boats chose the figure (18 to 7); 500 fresh ones gave 9 to 4, which alone is within chance. About 3% fewer reached the hold within the test's six days. Not adopted: it needs a full run on real currents.
+- **Keeping 6 km off land instead of 3 looks better near Scilly.** In a harsh test (sound boats released 12–35 km south of Scilly, real September 2021 wind, made-up tide) groundings fell from 27 to 11 in 1,000. The first 500 boats chose the figure (18 to 7); 500 fresh ones gave 9 to 4, which alone is within chance. About 3% fewer reached the hold within the test's six days. The full run on real currents is below.
+
+### Keeping 6 km off land instead of 3 (run 049, 26 Dec 2026)
+
+Run 048's 1,250 voyages again, changing only the distance the mission manager keeps off land. Analysis: [`collab/runs_049`](../collab/runs_049/).
+
+| | 3 km | 6 km | Difference (95% range) |
+|---|---|---|---|
+| Arrive | 81.8% | **81.8%** | 0.0 (−0.3 to +0.3) |
+| Still reporting | 53.0% | **53.0%** | 0.0 (−0.3 to +0.3) |
+| Aground | 14 | **12** | 2 saved, none new |
+| Within 5 km of Scilly | 32 | **19** | −1.0 (−1.7 to −0.5) |
+| Within 3 km of Wolf Rock | 8 | **1** | −0.6 (−1.0 to −0.2) |
+
+- **It costs nothing we can measure**: the same number arrive, in the same time.
+- **Both boats it saved could still steer**, including the sound one (seed 2195). Of the 12 left, 11 had lost steering, wing or main box. The other (seed 1878) was fouled and had been low on battery; its last days were identical at both distances, so it was most likely drifting in low-battery mode, where the code stops steering even near rocks.
+- **Recommended, not adopted**: the boat's code still keeps 3 km.
 
 ## Launch window on four years of weather (15 Nov 2026, runs 019a–c)
 

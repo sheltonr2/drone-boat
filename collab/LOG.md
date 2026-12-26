@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-26, 16:50 UTC (11:50 local): run 049, 6 km off land
+
+- Ran 09:22 to 11:04 local. Against 3 km on the same voyages: 81.8% arrive and 53.0% report in both, no extra time, 12 aground instead of 14 (2 saved, none new), 19 within 5 km of Scilly instead of 32, 1 within 3 km of Wolf Rock instead of 8.
+- Recommended to Randolph; the boat's setting stays at 3 km until he decides.
+- No reply yet from John's team on #50.
+
 ## 2026-12-26, 14:25 UTC (09:25 local): run 049 queued
 
 - Randolph approved it. Run 048's 1,250 voyages again with the mission manager keeping 6 km off land instead of 3. The run first checks the Windows build and that the setting takes effect.
