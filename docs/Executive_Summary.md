@@ -87,7 +87,7 @@ A full review on 21 Dec 2026 found the hull, stability and structure sound, and 
 | **Autopilot power.** The budget allows 1.1 W. Published figures for an older Pixhawk setup are 2–2.5 W. At 2.25 W, 28% of simulated voyages drop into safe mode at least once, against 4% at 1.1 W. Most recover: arrivals fall only from 82% to 80% | Measure it on the bench first. If it's well over 1.1 W, change the autopilot board, the panels or both |
 | **Steering all the time.** The power plan turns the autopilot off between tasks, but the boat needs it on to hold a course | Settle it with the measurement above |
 | **The holding point may lie in ship traffic,** between the Scilly and Casquets traffic lanes | Check the current chart and ship-density data; move the hold if it's busy |
-| **Credits not yet earned.** The simulator's 82% assumes potting, sealed servos and a weed-shedding keel all work. Without them it is 64%, and only 34% are still reporting on arrival. **This is the biggest gap** | Run the bench and coastal tests that earn each credit |
+| **Credits not yet earned.** The simulator's 82% assumes potting, sealed servos and a weed-shedding keel all work. Without them it is 64%, and only 34% are still reporting on arrival; with a thirsty autopilot as well, 61% and 32%. **This is the biggest gap** | Run the bench and coastal tests that earn each credit |
 | **Software still to write:** the power manager and the limp-home code. The mission manager was written on 25 Dec 2026 and passes its tests on a PC and against ArduPilot's own simulator; it has not run on the boat's hardware | Before the lake trials |
 
 ## Things to watch out for

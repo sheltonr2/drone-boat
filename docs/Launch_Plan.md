@@ -319,12 +319,13 @@ Five cases of 1,250 voyages each on 2021–2025 weather, with the corrections fr
 | **Corrected** | **81.9%** (79.7–84.1) | **52.6%** | **4.3%** | **23 (15)** | |
 | Autopilot at 2.25 W instead of 1.1 W | 80.3% (78.2–82.6) | 51.6% | **28.0%** | 27 (17) | −1.6 (−3.0 to −0.2) |
 | **No credit for untested parts** | **64.0%** (61.4–66.6) | **33.6%** | 17.0% | 25 (9) | **−17.9 (−20.6 to −15.2)** |
+| **Both: 2.25 W and no credit** (run 047) | **61.0%** (58.3–63.7) | **31.9%** | 37.0% | 33 (12) | **−20.9 (−23.8 to −18.2)** |
 | Approach 60–70 km south of Scilly | 82.8% (80.6–84.8) | 53.0% | 5.4% | **13 (6)** | +0.9 (−1.2 to +2.9) |
 | 12-hour land look-ahead | 82.2% (80.0–84.3) | 53.1% | 4.1% | 20 (14) | +0.2 (−0.3 to +0.8) |
 
 - **The corrections don't change the arrival figure.** They do cut the share still reporting by 4.0 points (−7.0 to −1.0), mostly because the radio failure rate went back up: modem failures among boats that arrived on the backup tracker alone rose from 76 to 155.
 - **The credits matter most.** Potted electronics, sealed servos, the weed-shedding keel and the measured wing shape are worth 18 points of arrivals and 19 of reporting between them, and none has been tested.
-- **A thirsty autopilot is a smaller problem than the review said.** At 2.25 W the battery falls below 25% at least once in 28% of voyages, but most recover and arrive. The review's figure of about 7 in 10 came from made-up weather, not the real record. It still leaves little margin, so measure it. Heavy autopilot draw and no credits have not been run together.
+- **A thirsty autopilot is a smaller problem than the review said.** At 2.25 W the battery falls below 25% at least once in 28% of voyages, but most recover and arrive. The review's figure of about 7 in 10 came from made-up weather, not the real record. It still leaves little margin, so measure it. With no credits as well (run 047, 25 Dec 2026), the thirsty autopilot costs another 3.0 points (−4.8 to −1.2): 61.0% arrive and 31.9% are still reporting. The two add up; they don't multiply.
 - **Passing wider of Scilly cuts groundings** from 23 to 13 (−0.8 points, −1.6 to 0.0) for about 4 hours more at sea. Arrivals don't change measurably. Waypoints tested: 49.20°N 7.20°W and 49.30°N 6.30°W.
 - **The 12-hour look-ahead adds nothing worth having.** It changed the outcome of 31 voyages in 1,250.
 - **The 045b land-check gain didn't repeat here.** Scilly groundings were 15 with the checks on, against 8 in run 045b. The corrected boat meets different weather, and the difference is within chance (+0.6 points, −0.2 to +1.3).

@@ -2,6 +2,12 @@
 
 Newest first. Each check of boat-sim records what was new and what we did.
 
+## 2026-12-26, 01:35 UTC (25 Dec, 20:35 local): run 047, the two bad cases together
+
+- Ran 16:22 to 19:39 local. 2.25 W autopilot AND no untested credits: 61.0% arrive, 31.9% still reporting, 37.0% drop below 25% battery at least once, 33 aground.
+- Paired: 3.0 points below no credits alone (-4.8 to -1.2), 20.9 below corrected plan B. The effects add up, they don't compound.
+- Run 048 (the plan sailed by the mission manager) started 19:42. The Windows build passed its check: 20,000 situations, 0 different.
+
 ## 2026-12-25, 22:50 UTC (17:50 local): reply posted; run 048 queued
 
 - Randolph approved both. The reply to John's team is on #50 (issuecomment-8078147263). It proposes ten matching launches with failures off, to trace their 39% against our 82%.

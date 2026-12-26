@@ -1,0 +1,126 @@
+{
+ "worst": {
+  "voyages": 1250,
+  "arrive": [
+   61.0,
+   58.3,
+   63.7
+  ],
+  "reporting": [
+   31.9,
+   29.4,
+   34.6
+  ],
+  "battery under 25% (SAFE)": [
+   37.0,
+   34.3,
+   39.7
+  ],
+  "aground": [
+   2.6,
+   1.8,
+   3.5
+  ],
+  "aground on Scilly": [
+   1.0,
+   0.5,
+   1.5
+  ],
+  "median_days": 121.97,
+  "outcomes": {
+   "lost": 204,
+   "arrived_tracked": 364,
+   "arrived_reporting": 399,
+   "at_sea_timeout": 211,
+   "arrived_silent": 26,
+   "aground": 33,
+   "arrived_adrift": 13
+  }
+ },
+ "paired": {
+  "worst minus nocredit": {
+   "n": 1250,
+   "arrive": [
+    -3.0,
+    -4.8,
+    -1.2
+   ],
+   "reporting": [
+    -1.7,
+    -3.3,
+    -0.2
+   ],
+   "battery under 25% (SAFE)": [
+    20.0,
+    17.8,
+    22.2
+   ],
+   "aground": [
+    0.6,
+    -0.2,
+    1.4
+   ],
+   "aground on Scilly": [
+    0.2,
+    -0.3,
+    0.8
+   ]
+  },
+  "worst minus ap225": {
+   "n": 1250,
+   "arrive": [
+    -19.3,
+    -22.2,
+    -16.5
+   ],
+   "reporting": [
+    -19.7,
+    -22.5,
+    -17.0
+   ],
+   "battery under 25% (SAFE)": [
+    9.0,
+    6.3,
+    11.6
+   ],
+   "aground": [
+    0.5,
+    -0.6,
+    1.7
+   ],
+   "aground on Scilly": [
+    -0.4,
+    -1.2,
+    0.4
+   ]
+  },
+  "worst minus corrected": {
+   "n": 1250,
+   "arrive": [
+    -20.9,
+    -23.8,
+    -18.2
+   ],
+   "reporting": [
+    -20.7,
+    -23.6,
+    -18.0
+   ],
+   "battery under 25% (SAFE)": [
+    32.7,
+    29.8,
+    35.4
+   ],
+   "aground": [
+    0.8,
+    -0.3,
+    1.9
+   ],
+   "aground on Scilly": [
+    -0.2,
+    -1.0,
+    0.5
+   ]
+  }
+ }
+}
